@@ -1,5 +1,7 @@
 import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
 
 namespace LQG.Geometry.TetraGrasp
 noncomputable section

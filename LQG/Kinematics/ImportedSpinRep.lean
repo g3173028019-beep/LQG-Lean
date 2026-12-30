@@ -4,7 +4,17 @@ upstream blob 68c1fe8be4131f5c41e25736c3f08b99c99a55b1; local path and proof-aud
 This is reused external work, not a new LQG theorem. -/
 module
 
-public import Mathlib
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.RingTheory.RootsOfUnity.Complex
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Push
+public import Mathlib.Tactic.Ring
 
 /-!
 # Unitary representations of the group SU(2): spin `j = n/2`

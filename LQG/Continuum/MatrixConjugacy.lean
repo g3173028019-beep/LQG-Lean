@@ -1,4 +1,6 @@
 import LQG.Kinematics.ImportedSpinRep
+import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+import Mathlib.Analysis.Complex.Polynomial.Basic
 /- Copyright 2026 The Lightlike contributors; Apache-2.0. See Lightlike-LICENSE.txt.
 Targeted port from SU2Conjugacy.lean (blob 8b1fce52cfc34fb6b81b886d4fda7a7dac02bf20)
 and WeylIntegrationSU2.lean (blob 9850ac500a6b389ace0c797f32faa37a83e75210) at

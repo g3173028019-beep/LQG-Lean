@@ -3,6 +3,7 @@ module
 /- Copyright The Lightlike contributors. Apache-2.0; see LIGHTLIKE-APACHE-2.0.txt.
 Adapted from Lightlike/Lorentz/Cartan.lean @ 0c175f53243fd23cbe8549394c2bfb45fe0f1913, namespaces and import surface adapted. -/
 public import LQG.SpinFoam.PortCartanHaar
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.Analysis.Matrix.PosDef
 
 /-!

@@ -4,6 +4,7 @@ Targeted compatibility port: Lightlike/Lorentz/HaarChart.lean @ 0c175f53243fd23c
 Changed imports, namespace and dependencies for LQG; Lean / Mathlib 4.37.1. -/
 
 public import LQG.SpinFoam.PortMobius
+public import Mathlib.RingTheory.Norm.Transitivity
 
 /-!
 # The Haar measure of SL(2,ℂ) in the Bruhat chart

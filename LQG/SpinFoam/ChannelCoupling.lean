@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import Mathlib.Data.Complex.Basic
-import Mathlib.Tactic
+import Mathlib.Analysis.Complex.Basic
+import Lean.Elab.Tactic.Omega
 
 /-! Weight-level Clebsch–Gordan rule: explicitly decompose the whole rectangle
 of magnetic pairs into strings of n+m−2k+1 weights, with no choice of phases. -/

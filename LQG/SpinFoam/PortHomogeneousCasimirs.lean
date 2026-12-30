@@ -4,6 +4,14 @@ Port of Lightlike/Lorentz/Homogeneous.lean @ 0c175f53243fd23cbe8549394c2bfb45fe0
 Changed imports and namespace; targeted to Lean/Mathlib 4.37.1. -/
 
 public import LQG.SpinFoam.PortUnitarySeries
+public import Mathlib.Analysis.Calculus.Deriv.Prod
+public import Mathlib.Analysis.Calculus.Deriv.Shift
+public import Mathlib.Analysis.Complex.RealDeriv
+public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The homogeneous model, the Lie algebra action and the two Casimirs

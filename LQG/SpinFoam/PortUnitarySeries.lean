@@ -4,6 +4,9 @@ Targeted compatibility port: Lightlike/Lorentz/PrincipalSeries.lean @ 0c175f5324
 Changed imports, namespace and dependencies for LQG; Lean / Mathlib 4.37.1. -/
 
 public import LQG.SpinFoam.PortMobius
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The unitary principal series of SL(2,ℂ) on L²(ℂ)

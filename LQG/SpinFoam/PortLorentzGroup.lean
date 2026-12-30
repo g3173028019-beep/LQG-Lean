@@ -3,7 +3,19 @@ module
 Targeted compatibility port: Lightlike/Lorentz/SL2C.lean @ 0c175f53243fd23cbe8549394c2bfb45fe0f1913.
 Changed imports, namespace and dependencies for LQG; Lean / Mathlib 4.37.1. -/
 
-public import Mathlib
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 
 /-!

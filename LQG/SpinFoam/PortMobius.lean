@@ -4,6 +4,11 @@ Targeted compatibility port: Lightlike/Lorentz/Mobius.lean @ 0c175f53243fd23cbe8
 Changed imports, namespace and dependencies for LQG; Lean / Mathlib 4.37.1. -/
 
 public import LQG.SpinFoam.PortLorentzGroup
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+public import Mathlib.Analysis.Complex.RealDeriv
+public import Mathlib.RingTheory.Complex
+public import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # The Möbius action of SL(2,ℂ) on ℂ and its change of variables

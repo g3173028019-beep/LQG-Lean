@@ -1,5 +1,6 @@
 import LQG.SpinFoam.WedgeCurve
 import LQG.SpinFoam.NodeClosure
+import Mathlib.Analysis.Calculus.Deriv.Star
 
 /-! Noncompact tetrahedral variations. These are derivatives along
 the three true exp(t σ_k/2) ∈ SL₂(ℂ), not compact rotations. The radial

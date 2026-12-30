@@ -1,5 +1,6 @@
 import LQG.SpinFoam.RadialUniformEnvelope
 import LQG.SpinFoam.MagneticPolynomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-! Midpoint Cartan normal form for the actual coherent Lorentzian face,
 including its spin-dependent complex phase. The two opposite boosts

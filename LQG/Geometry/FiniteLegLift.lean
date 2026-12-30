@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Matrix.Hermitian
 import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic
+import Mathlib.Tactic.Ring
 
 namespace LQG.Geometry.FiniteLegLift
 noncomputable section

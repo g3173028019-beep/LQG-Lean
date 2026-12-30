@@ -1,6 +1,7 @@
 import LQG.Kinematics.ImportedSpinRep
 import LQG.Kinematics.HaarRefinement
 import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! Normalized Haar twirl of the actual symmetric-power representations in
 Lightlike. Rectangular matrix integrals are defined entrywise; Haar invariance,

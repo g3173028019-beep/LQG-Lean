@@ -1,5 +1,10 @@
 import Mathlib.LinearAlgebra.CrossProduct
-import Mathlib.Tactic
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Positivity
 
 namespace LQG.Geometry.FluxTetrahedron
 noncomputable section

@@ -3,6 +3,11 @@ module
 Adapted imports and namespace, from Lightlike/Lorentz/Radial.lean @ 0c175f53243fd23cbe8549394c2bfb45fe0f1913. -/
 
 public import LQG.SpinFoam.PortBruhatHaar
+public import Mathlib.MeasureTheory.Function.JacobianOneDim
+public import Mathlib.Analysis.SpecialFunctions.PolarCoord
+public import Mathlib.Analysis.SpecialFunctions.Arcosh
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # The radial formula for the Haar measure of SL(2,ℂ)
