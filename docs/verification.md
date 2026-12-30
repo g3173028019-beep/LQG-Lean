@@ -1,3 +1,11 @@
+# 31 December · 05:40 update
+
+[Manifest](repair-0540/manifest.json) · [Targeted logs by path](repair-0540/logs.json) · [Index](modules.csv)
+
+491 source and log hash pairs matched the supplied ledger. 471 new files and 20 replacements bring the library to 6,613 modules. Two unverified drafts are excluded. Previous CP18 counts below are historical. There was no full rebuild.
+
+[Face-jet draft](../research/EPRLNativeFaceJet.lean) is outside the default imports. Its imports were checked statically. It has no Lean receipt. The register calculation uses a single phase per shared key. LocalAgreement remains a required chart identification for the physical matrix. No unconditional inverse or Schwarzschild theorem is claimed.
+
 # Verification record · CP18
 
 [Home](../README.md) · [Source inventory](modules.csv) · [Local checks](spot-checks.tsv) · [Original receipts](../notes/FINAL-RECEIPT-AUDIT.json)

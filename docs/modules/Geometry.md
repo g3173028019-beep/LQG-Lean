@@ -4,850 +4,884 @@
 
 CP18 evidence is for the original sources. “Current” means a timestamp match at packaging. “Prior” means a historical source-hash match. Local checks are listed separately.
 
-| Module | Lines | CP18 | Local |
-|---|---:|---|---|
-| [ALBrightnessPrism](../../LQG/Geometry/ALBrightnessPrism.lean) | 17 | prior |  |
-| [ALCornerCut](../../LQG/Geometry/ALCornerCut.lean) | 16 | prior |  |
-| [ALDegeneracy](../../LQG/Geometry/ALDegeneracy.lean) | 64 | prior |  |
-| [ALFinite](../../LQG/Geometry/ALFinite.lean) | 126 | prior |  |
-| [ALGauss](../../LQG/Geometry/ALGauss.lean) | 57 | prior |  |
-| [ALM2015AnalyticRayGraphRigidity](../../LQG/Geometry/ALM2015AnalyticRayGraphRigidity.lean) | 286 | prior |  |
-| [ALM2015ArbitraryLoopVolumeBlocks](../../LQG/Geometry/ALM2015ArbitraryLoopVolumeBlocks.lean) | 202 | prior |  |
-| [ALM2015BoundaryRenormalizationObstruction](../../LQG/Geometry/ALM2015BoundaryRenormalizationObstruction.lean) | 64 | prior |  |
-| [ALM2015CollectiveSpinAngularOverlap](../../LQG/Geometry/ALM2015CollectiveSpinAngularOverlap.lean) | 45 | prior |  |
-| [ALM2015CollectiveSpinChannelData](../../LQG/Geometry/ALM2015CollectiveSpinChannelData.lean) | 25 | prior |  |
-| [ALM2015CollectiveSpinChannels0](../../LQG/Geometry/ALM2015CollectiveSpinChannels0.lean) | 7 | prior |  |
-| [ALM2015CollectiveSpinChannels1](../../LQG/Geometry/ALM2015CollectiveSpinChannels1.lean) | 7 | prior |  |
-| [ALM2015CollectiveSpinChannels4](../../LQG/Geometry/ALM2015CollectiveSpinChannels4.lean) | 7 | prior |  |
-| [ALM2015CollectiveSpinChannels5](../../LQG/Geometry/ALM2015CollectiveSpinChannels5.lean) | 7 | prior |  |
-| [ALM2015CollectiveSpinCubic0](../../LQG/Geometry/ALM2015CollectiveSpinCubic0.lean) | 7 | prior |  |
-| [ALM2015CollectiveSpinCubic1](../../LQG/Geometry/ALM2015CollectiveSpinCubic1.lean) | 19 | prior |  |
-| [ALM2015CollectiveSpinCubic2](../../LQG/Geometry/ALM2015CollectiveSpinCubic2.lean) | 19 | prior |  |
-| [ALM2015CollectiveSpinCubic3](../../LQG/Geometry/ALM2015CollectiveSpinCubic3.lean) | 19 | prior |  |
-| [ALM2015CollectiveSpinCubic4](../../LQG/Geometry/ALM2015CollectiveSpinCubic4.lean) | 19 | prior |  |
-| [ALM2015CollectiveSpinCubic5](../../LQG/Geometry/ALM2015CollectiveSpinCubic5.lean) | 19 | prior |  |
-| [ALM2015CollectiveSpinMagneticData](../../LQG/Geometry/ALM2015CollectiveSpinMagneticData.lean) | 74 | prior |  |
-| [ALM2015CollectiveSpinReducedMatrix](../../LQG/Geometry/ALM2015CollectiveSpinReducedMatrix.lean) | 30 | prior |  |
-| [ALM2015CollectiveSpinRootTarget](../../LQG/Geometry/ALM2015CollectiveSpinRootTarget.lean) | 10 | prior |  |
-| [ALM2015CollectiveSpinTarget](../../LQG/Geometry/ALM2015CollectiveSpinTarget.lean) | 10 | prior |  |
-| [ALM2015CommonScreenedVacua](../../LQG/Geometry/ALM2015CommonScreenedVacua.lean) | 106 | current |  |
-| [ALM2015EncapsulatedBlockVolumeMismatch](../../LQG/Geometry/ALM2015EncapsulatedBlockVolumeMismatch.lean) | 84 | prior |  |
-| [ALM2015ExactFiniteVacuumSolution](../../LQG/Geometry/ALM2015ExactFiniteVacuumSolution.lean) | 151 | prior |  |
-| [ALM2015HighConstituentSpinVacuum](../../LQG/Geometry/ALM2015HighConstituentSpinVacuum.lean) | 176 | prior |  |
-| [ALM2015HighSpinPerfectTransferTower](../../LQG/Geometry/ALM2015HighSpinPerfectTransferTower.lean) | 239 | prior |  |
-| [ALM2015PerfectWilsonVolumeProbability](../../LQG/Geometry/ALM2015PerfectWilsonVolumeProbability.lean) | 131 | prior |  |
-| [ALM2015PhysicalBlockShapeBound](../../LQG/Geometry/ALM2015PhysicalBlockShapeBound.lean) | 82 | prior |  |
-| [ALM2015PhysicalBulkColourCode](../../LQG/Geometry/ALM2015PhysicalBulkColourCode.lean) | 166 | current |  |
-| [ALM2015PhysicalRefinementWilson](../../LQG/Geometry/ALM2015PhysicalRefinementWilson.lean) | 170 | prior |  |
-| [ALM2015RigidCoreGraph](../../LQG/Geometry/ALM2015RigidCoreGraph.lean) | 48 | prior |  |
-| [ALM2015ScreenedClosureReadout](../../LQG/Geometry/ALM2015ScreenedClosureReadout.lean) | 83 | current |  |
-| [ALM2015ScreenedCycleNondegenerateLaw](../../LQG/Geometry/ALM2015ScreenedCycleNondegenerateLaw.lean) | 87 | current |  |
-| [ALM2015ScreenedFourFaceResponse](../../LQG/Geometry/ALM2015ScreenedFourFaceResponse.lean) | 116 | current |  |
-| [ALM2015SpinThreeLoopFreeVacuum](../../LQG/Geometry/ALM2015SpinThreeLoopFreeVacuum.lean) | 138 | current |  |
-| [ALM2015SymmetricKernelSeparation](../../LQG/Geometry/ALM2015SymmetricKernelSeparation.lean) | 135 | current |  |
-| [ALM2015ThreeLoopPhysicalTransport](../../LQG/Geometry/ALM2015ThreeLoopPhysicalTransport.lean) | 206 | prior |  |
-| [ALM2015TowerRiggingSchur](../../LQG/Geometry/ALM2015TowerRiggingSchur.lean) | 211 | prior |  |
-| [ALM2015UnboundedCollectiveSpinVacuum](../../LQG/Geometry/ALM2015UnboundedCollectiveSpinVacuum.lean) | 42 | prior |  |
-| [ALMAbsoluteActualClockCollectiveCode](../../LQG/Geometry/ALMAbsoluteActualClockCollectiveCode.lean) | 69 | current |  |
-| [ALMAbsoluteClockCollectiveRefinement](../../LQG/Geometry/ALMAbsoluteClockCollectiveRefinement.lean) | 80 | current |  |
-| [ALMAbsoluteRefinementSpectralOverlap](../../LQG/Geometry/ALMAbsoluteRefinementSpectralOverlap.lean) | 76 | current |  |
-| [ALMActualClockBoundedDepthEscape](../../LQG/Geometry/ALMActualClockBoundedDepthEscape.lean) | 207 | current |  |
-| [ALMActualDecoratedLongMacroFlow](../../LQG/Geometry/ALMActualDecoratedLongMacroFlow.lean) | 97 | current |  |
-| [ALMActualGroupedShapeWeyl](../../LQG/Geometry/ALMActualGroupedShapeWeyl.lean) | 96 | current |  |
-| [ALMActualLongProperTimeMacroscopicFlow](../../LQG/Geometry/ALMActualLongProperTimeMacroscopicFlow.lean) | 96 | current |  |
-| [ALMActualLongScalarMaterialFlow](../../LQG/Geometry/ALMActualLongScalarMaterialFlow.lean) | 99 | current |  |
-| [ALMActualScalarSecondMacroRefinement](../../LQG/Geometry/ALMActualScalarSecondMacroRefinement.lean) | 150 | current |  |
-| [ALMActualSingleClockRefinementRepair](../../LQG/Geometry/ALMActualSingleClockRefinementRepair.lean) | 98 | current |  |
-| [ALMCommonProperTimeMesoscopicClockDifference](../../LQG/Geometry/ALMCommonProperTimeMesoscopicClockDifference.lean) | 99 | current |  |
-| [ALMDecoratedMesoscopicDynamicalRefinement](../../LQG/Geometry/ALMDecoratedMesoscopicDynamicalRefinement.lean) | 122 | current |  |
-| [ALMDustAccelerationNoiseFloor](../../LQG/Geometry/ALMDustAccelerationNoiseFloor.lean) | 83 | current |  |
-| [ALMDustAreaNoiseField](../../LQG/Geometry/ALMDustAreaNoiseField.lean) | 61 | current |  |
-| [ALMDustAreaVelocitySpectrum](../../LQG/Geometry/ALMDustAreaVelocitySpectrum.lean) | 83 | current |  |
-| [ALMDustBulkAreaPhase](../../LQG/Geometry/ALMDustBulkAreaPhase.lean) | 56 | current |  |
-| [ALMDustCurvedGowdyGaussCodazzi](../../LQG/Geometry/ALMDustCurvedGowdyGaussCodazzi.lean) | 91 | current |  |
-| [ALMDustCyclicEnergyRefinement](../../LQG/Geometry/ALMDustCyclicEnergyRefinement.lean) | 80 | current |  |
-| [ALMDustDynamicalAreaFluctuation](../../LQG/Geometry/ALMDustDynamicalAreaFluctuation.lean) | 92 | current |  |
-| [ALMDustEqualBoundaryBulkCode](../../LQG/Geometry/ALMDustEqualBoundaryBulkCode.lean) | 62 | current |  |
-| [ALMDustFiniteClockAreaLaw](../../LQG/Geometry/ALMDustFiniteClockAreaLaw.lean) | 43 | current |  |
-| [ALMDustFixedProperTimeSemiclassicalRoot](../../LQG/Geometry/ALMDustFixedProperTimeSemiclassicalRoot.lean) | 68 | current |  |
-| [ALMDustFluctuationChannel](../../LQG/Geometry/ALMDustFluctuationChannel.lean) | 69 | current |  |
-| [ALMDustGenericMetricJet](../../LQG/Geometry/ALMDustGenericMetricJet.lean) | 60 | current |  |
-| [ALMDustGowdyCauchyVacuum](../../LQG/Geometry/ALMDustGowdyCauchyVacuum.lean) | 66 | current |  |
-| [ALMDustGowdyMagneticJet](../../LQG/Geometry/ALMDustGowdyMagneticJet.lean) | 116 | current |  |
-| [ALMDustGraphWordReturn](../../LQG/Geometry/ALMDustGraphWordReturn.lean) | 86 | current |  |
-| [ALMDustLocalCauchyTomography](../../LQG/Geometry/ALMDustLocalCauchyTomography.lean) | 90 | current |  |
-| [ALMDustLorentzFacetBoost](../../LQG/Geometry/ALMDustLorentzFacetBoost.lean) | 95 | current |  |
-| [ALMDustPositiveVolumeInvariant](../../LQG/Geometry/ALMDustPositiveVolumeInvariant.lean) | 95 | current |  |
-| [ALMDustPowerDualChiralGowdy](../../LQG/Geometry/ALMDustPowerDualChiralGowdy.lean) | 112 | current |  |
-| [ALMDustPureKasnerTwistJet](../../LQG/Geometry/ALMDustPureKasnerTwistJet.lean) | 56 | current |  |
-| [ALMDustRareLoopField](../../LQG/Geometry/ALMDustRareLoopField.lean) | 46 | current |  |
-| [ALMDustShapeSpectralEdge](../../LQG/Geometry/ALMDustShapeSpectralEdge.lean) | 56 | current |  |
-| [ALMDustTetraEdgeRateTomography](../../LQG/Geometry/ALMDustTetraEdgeRateTomography.lean) | 62 | current |  |
-| [ALMDustTwoLoopMeanEinsteinJet](../../LQG/Geometry/ALMDustTwoLoopMeanEinsteinJet.lean) | 91 | current |  |
-| [ALMFiniteClockVolumeCoherence](../../LQG/Geometry/ALMFiniteClockVolumeCoherence.lean) | 83 | current |  |
-| [ALMFiniteProperTimeMixing](../../LQG/Geometry/ALMFiniteProperTimeMixing.lean) | 85 | current |  |
-| [ALMFixedBetaSimultaneousBundleShapeMotion](../../LQG/Geometry/ALMFixedBetaSimultaneousBundleShapeMotion.lean) | 110 | current |  |
-| [ALMGaussMesoscopicFaceRefinement](../../LQG/Geometry/ALMGaussMesoscopicFaceRefinement.lean) | 93 | current |  |
-| [ALMInternalLoopAbsoluteRefinement](../../LQG/Geometry/ALMInternalLoopAbsoluteRefinement.lean) | 73 | current |  |
-| [ALMMacroLinkActualClockMatterContrast](../../LQG/Geometry/ALMMacroLinkActualClockMatterContrast.lean) | 72 | current |  |
-| [ALMMaterialClockRefinement](../../LQG/Geometry/ALMMaterialClockRefinement.lean) | 72 | current |  |
-| [ALMParallelBundleGaussianFluctuation](../../LQG/Geometry/ALMParallelBundleGaussianFluctuation.lean) | 182 | current |  |
-| [ALMParallelLinkEnergyConcentration](../../LQG/Geometry/ALMParallelLinkEnergyConcentration.lean) | 101 | current |  |
-| [ALMPhysicalVolumeSpectralWindow](../../LQG/Geometry/ALMPhysicalVolumeSpectralWindow.lean) | 97 | current |  |
-| [ALMPolymerScalarPhaseClock](../../LQG/Geometry/ALMPolymerScalarPhaseClock.lean) | 64 | current |  |
-| [ALMRealEnergyShapeJointWeyl](../../LQG/Geometry/ALMRealEnergyShapeJointWeyl.lean) | 105 | current |  |
-| [ALMRealMesoscopicDensityLapse](../../LQG/Geometry/ALMRealMesoscopicDensityLapse.lean) | 104 | current |  |
-| [ALMScalarActualPositiveVolumeDynamics](../../LQG/Geometry/ALMScalarActualPositiveVolumeDynamics.lean) | 78 | current |  |
-| [ALMScalarClockPositiveSpectral](../../LQG/Geometry/ALMScalarClockPositiveSpectral.lean) | 57 | current |  |
-| [ALMScalarDustPhysicalClockSync](../../LQG/Geometry/ALMScalarDustPhysicalClockSync.lean) | 80 | current |  |
-| [ALMScalarExtrinsicFringe](../../LQG/Geometry/ALMScalarExtrinsicFringe.lean) | 81 | current |  |
-| [ALMScalarFiniteClockNonzeroLoopRegime](../../LQG/Geometry/ALMScalarFiniteClockNonzeroLoopRegime.lean) | 66 | current |  |
-| [ALMScalarFiniteClockSemiclassicalRoot](../../LQG/Geometry/ALMScalarFiniteClockSemiclassicalRoot.lean) | 91 | current |  |
-| [ALMScalarGowdyDevelopment](../../LQG/Geometry/ALMScalarGowdyDevelopment.lean) | 108 | current |  |
-| [ALMScalarGrowingDepthFiniteClock](../../LQG/Geometry/ALMScalarGrowingDepthFiniteClock.lean) | 108 | current |  |
-| [ALMScalarKineticCoarseGraining](../../LQG/Geometry/ALMScalarKineticCoarseGraining.lean) | 94 | current |  |
-| [ALMScalarMaterialAction](../../LQG/Geometry/ALMScalarMaterialAction.lean) | 77 | current |  |
-| [ALMScalarPolymerRigging](../../LQG/Geometry/ALMScalarPolymerRigging.lean) | 77 | current |  |
-| [ALMScalarPositiveChargeZeroVolume](../../LQG/Geometry/ALMScalarPositiveChargeZeroVolume.lean) | 78 | current |  |
-| [ALMScalarQuadraticShell](../../LQG/Geometry/ALMScalarQuadraticShell.lean) | 69 | current |  |
-| [ALMScalarRootPositiveVolumeMotion](../../LQG/Geometry/ALMScalarRootPositiveVolumeMotion.lean) | 69 | current |  |
-| [ALMScalarTiltedBranch](../../LQG/Geometry/ALMScalarTiltedBranch.lean) | 63 | current |  |
-| [ALMShapeMatterCorrelation](../../LQG/Geometry/ALMShapeMatterCorrelation.lean) | 45 | current |  |
-| [ALMSourceShapeJointGaussian](../../LQG/Geometry/ALMSourceShapeJointGaussian.lean) | 110 | current |  |
-| [ALMTwoClockRefinement](../../LQG/Geometry/ALMTwoClockRefinement.lean) | 46 | current |  |
-| [ALMUnmarkedScalarBulk](../../LQG/Geometry/ALMUnmarkedScalarBulk.lean) | 61 | current |  |
-| [ALMUnorderedMetricCalibration](../../LQG/Geometry/ALMUnorderedMetricCalibration.lean) | 97 | current |  |
-| [ALVolumeSpectral](../../LQG/Geometry/ALVolumeSpectral.lean) | 93 | prior |  |
-| [ActualAL](../../LQG/Geometry/ActualAL.lean) | 98 | prior |  |
-| [ActualVolume](../../LQG/Geometry/ActualVolume.lean) | 90 | prior |  |
-| [AllHalfMagneticProjector](../../LQG/Geometry/AllHalfMagneticProjector.lean) | 144 | prior |  |
-| [AllHalfMatchingResolution](../../LQG/Geometry/AllHalfMatchingResolution.lean) | 138 | prior |  |
-| [AllHalfProjectorCoefficients](../../LQG/Geometry/AllHalfProjectorCoefficients.lean) | 71 | prior |  |
-| [AllOrderFluxMoments](../../LQG/Geometry/AllOrderFluxMoments.lean) | 65 | prior |  |
-| [AngleMatrix](../../LQG/Geometry/AngleMatrix.lean) | 113 | prior |  |
-| [AngleNoncommuting](../../LQG/Geometry/AngleNoncommuting.lean) | 65 | prior |  |
-| [AngleReferenceLipschitz](../../LQG/Geometry/AngleReferenceLipschitz.lean) | 81 | prior |  |
-| [AngleSpectral](../../LQG/Geometry/AngleSpectral.lean) | 115 | prior |  |
-| [AreaFiberAndBulk](../../LQG/Geometry/AreaFiberAndBulk.lean) | 14 | prior |  |
-| [AuxiliaryVectorSymbol](../../LQG/Geometry/AuxiliaryVectorSymbol.lean) | 61 | prior |  |
-| [AxisSurjective](../../LQG/Geometry/AxisSurjective.lean) | 58 | prior |  |
-| [BDSMovingAreaWall](../../LQG/Geometry/BDSMovingAreaWall.lean) | 35 | prior |  |
-| [BDSResonantWall](../../LQG/Geometry/BDSResonantWall.lean) | 25 | prior |  |
-| [BarberoGaugeRigidity](../../LQG/Geometry/BarberoGaugeRigidity.lean) | 22 | prior |  |
-| [BareVectorBackground](../../LQG/Geometry/BareVectorBackground.lean) | 25 | prior |  |
-| [BianchiHalfSpectrum](../../LQG/Geometry/BianchiHalfSpectrum.lean) | 107 | prior |  |
-| [BianchiLength](../../LQG/Geometry/BianchiLength.lean) | 119 | prior |  |
-| [BoundaryChargeSpectrum](../../LQG/Geometry/BoundaryChargeSpectrum.lean) | 43 | prior |  |
-| [CFCGeometryEnergy](../../LQG/Geometry/CFCGeometryEnergy.lean) | 76 | prior |  |
-| [CGChannelFlux](../../LQG/Geometry/CGChannelFlux.lean) | 81 | prior |  |
-| [CGChannelInvariant](../../LQG/Geometry/CGChannelInvariant.lean) | 56 | prior |  |
-| [CGChannelMatrix](../../LQG/Geometry/CGChannelMatrix.lean) | 98 | prior |  |
-| [CGChannelUnitary](../../LQG/Geometry/CGChannelUnitary.lean) | 91 | prior |  |
-| [CGMeasuredProjectors](../../LQG/Geometry/CGMeasuredProjectors.lean) | 55 | prior |  |
-| [CGPhysicalDecomposition](../../LQG/Geometry/CGPhysicalDecomposition.lean) | 88 | prior |  |
-| [CasimirBendingClock](../../LQG/Geometry/CasimirBendingClock.lean) | 62 | prior |  |
-| [ChiralBoundarySphere](../../LQG/Geometry/ChiralBoundarySphere.lean) | 21 | prior |  |
-| [CliffordGraspPolynomial](../../LQG/Geometry/CliffordGraspPolynomial.lean) | 45 | prior |  |
-| [ClosedProductPhaseEstimate](../../LQG/Geometry/ClosedProductPhaseEstimate.lean) | 76 | — |  |
-| [ClosedVectorReggePartners](../../LQG/Geometry/ClosedVectorReggePartners.lean) | 27 | prior |  |
-| [CoherentAngleClosure](../../LQG/Geometry/CoherentAngleClosure.lean) | 109 | prior |  |
-| [CoherentAngleShapeLimit](../../LQG/Geometry/CoherentAngleShapeLimit.lean) | 76 | prior |  |
-| [CoherentAreaScale](../../LQG/Geometry/CoherentAreaScale.lean) | 130 | prior |  |
-| [CoherentClampedInverse](../../LQG/Geometry/CoherentClampedInverse.lean) | 78 | prior |  |
-| [CoherentCosineShapeLimit](../../LQG/Geometry/CoherentCosineShapeLimit.lean) | 111 | prior |  |
-| [CoherentDotCenterBounds](../../LQG/Geometry/CoherentDotCenterBounds.lean) | 87 | prior |  |
-| [CoherentDotCoefficients](../../LQG/Geometry/CoherentDotCoefficients.lean) | 79 | prior |  |
-| [CoherentDotFirstBound](../../LQG/Geometry/CoherentDotFirstBound.lean) | 126 | prior |  |
-| [CoherentDotMomentLimit](../../LQG/Geometry/CoherentDotMomentLimit.lean) | 68 | prior |  |
-| [CoherentDotSecondBound](../../LQG/Geometry/CoherentDotSecondBound.lean) | 106 | prior |  |
-| [CoherentErrorMoment](../../LQG/Geometry/CoherentErrorMoment.lean) | 134 | prior |  |
-| [CoherentFirstMoment](../../LQG/Geometry/CoherentFirstMoment.lean) | 83 | prior |  |
-| [CoherentFundamentalBounds](../../LQG/Geometry/CoherentFundamentalBounds.lean) | 97 | prior |  |
-| [CoherentGaussSupport](../../LQG/Geometry/CoherentGaussSupport.lean) | 111 | prior |  |
-| [CoherentGaussianChart](../../LQG/Geometry/CoherentGaussianChart.lean) | 131 | — |  |
-| [CoherentGraspBound](../../LQG/Geometry/CoherentGraspBound.lean) | 73 | prior |  |
-| [CoherentGraspClassicalLimit](../../LQG/Geometry/CoherentGraspClassicalLimit.lean) | 85 | prior |  |
-| [CoherentGraspCoeff](../../LQG/Geometry/CoherentGraspCoeff.lean) | 76 | prior |  |
-| [CoherentGraspMeanSquare](../../LQG/Geometry/CoherentGraspMeanSquare.lean) | 56 | prior |  |
-| [CoherentGraspPairTerm](../../LQG/Geometry/CoherentGraspPairTerm.lean) | 61 | prior |  |
-| [CoherentGraspReadout](../../LQG/Geometry/CoherentGraspReadout.lean) | 157 | prior |  |
-| [CoherentGraspSecondCoeff](../../LQG/Geometry/CoherentGraspSecondCoeff.lean) | 71 | prior |  |
-| [CoherentGraspTransition](../../LQG/Geometry/CoherentGraspTransition.lean) | 86 | prior |  |
-| [CoherentGraspVarianceLimit](../../LQG/Geometry/CoherentGraspVarianceLimit.lean) | 131 | prior |  |
-| [CoherentHaarNorm](../../LQG/Geometry/CoherentHaarNorm.lean) | 136 | prior |  |
-| [CoherentInverseVolumeProbability](../../LQG/Geometry/CoherentInverseVolumeProbability.lean) | 94 | prior |  |
-| [CoherentLengthBound](../../LQG/Geometry/CoherentLengthBound.lean) | 158 | prior |  |
-| [CoherentLowVolumeTail](../../LQG/Geometry/CoherentLowVolumeTail.lean) | 75 | prior |  |
-| [CoherentMatchingMultilinear](../../LQG/Geometry/CoherentMatchingMultilinear.lean) | 78 | prior |  |
-| [CoherentMatchingTensor](../../LQG/Geometry/CoherentMatchingTensor.lean) | 103 | prior |  |
-| [CoherentMomentTransferLimit](../../LQG/Geometry/CoherentMomentTransferLimit.lean) | 114 | prior |  |
-| [CoherentNormBound](../../LQG/Geometry/CoherentNormBound.lean) | 146 | prior |  |
-| [CoherentNormalizedError](../../LQG/Geometry/CoherentNormalizedError.lean) | 115 | prior |  |
-| [CoherentNorthSpinor](../../LQG/Geometry/CoherentNorthSpinor.lean) | 77 | — |  |
-| [CoherentObservableTransfer](../../LQG/Geometry/CoherentObservableTransfer.lean) | 60 | prior |  |
-| [CoherentPairProbe](../../LQG/Geometry/CoherentPairProbe.lean) | 112 | prior |  |
-| [CoherentPairTransitions](../../LQG/Geometry/CoherentPairTransitions.lean) | 100 | prior |  |
-| [CoherentPhysicalVolumeLimit](../../LQG/Geometry/CoherentPhysicalVolumeLimit.lean) | 89 | prior |  |
-| [CoherentPositiveMass](../../LQG/Geometry/CoherentPositiveMass.lean) | 96 | prior |  |
-| [CoherentProjectedIntegral](../../LQG/Geometry/CoherentProjectedIntegral.lean) | 68 | prior |  |
-| [CoherentProjectedSquare](../../LQG/Geometry/CoherentProjectedSquare.lean) | 74 | prior |  |
-| [CoherentProjection](../../LQG/Geometry/CoherentProjection.lean) | 62 | prior |  |
-| [CoherentRegulatedLength](../../LQG/Geometry/CoherentRegulatedLength.lean) | 45 | prior |  |
-| [CoherentRegulatedLengthPhysical](../../LQG/Geometry/CoherentRegulatedLengthPhysical.lean) | 55 | prior |  |
-| [CoherentRegulatedRadicand](../../LQG/Geometry/CoherentRegulatedRadicand.lean) | 74 | prior |  |
-| [CoherentSaddleEnvelope](../../LQG/Geometry/CoherentSaddleEnvelope.lean) | 117 | prior |  |
-| [CoherentSaddleError](../../LQG/Geometry/CoherentSaddleError.lean) | 93 | prior |  |
-| [CoherentSaddlePhase](../../LQG/Geometry/CoherentSaddlePhase.lean) | 104 | prior |  |
-| [CoherentSaddleRate](../../LQG/Geometry/CoherentSaddleRate.lean) | 120 | prior |  |
-| [CoherentSaddleTwoSided](../../LQG/Geometry/CoherentSaddleTwoSided.lean) | 84 | prior |  |
-| [CoherentScaledBianchiVolume](../../LQG/Geometry/CoherentScaledBianchiVolume.lean) | 50 | prior |  |
-| [CoherentScaledWedge](../../LQG/Geometry/CoherentScaledWedge.lean) | 50 | prior |  |
-| [CoherentSecondCoeffBound](../../LQG/Geometry/CoherentSecondCoeffBound.lean) | 105 | prior |  |
-| [CoherentSecondIntegralError](../../LQG/Geometry/CoherentSecondIntegralError.lean) | 119 | prior |  |
-| [CoherentSecondTransition](../../LQG/Geometry/CoherentSecondTransition.lean) | 86 | prior |  |
-| [CoherentSqrtGeometryLimit](../../LQG/Geometry/CoherentSqrtGeometryLimit.lean) | 77 | prior |  |
-| [CoherentTransition](../../LQG/Geometry/CoherentTransition.lean) | 57 | prior |  |
-| [CoherentWedgeConcentration](../../LQG/Geometry/CoherentWedgeConcentration.lean) | 111 | prior |  |
-| [CollectiveFluxBrackets](../../LQG/Geometry/CollectiveFluxBrackets.lean) | 89 | prior |  |
-| [CollectiveHaarGrasps](../../LQG/Geometry/CollectiveHaarGrasps.lean) | 87 | prior |  |
-| [CollectiveMagneticPolynomial](../../LQG/Geometry/CollectiveMagneticPolynomial.lean) | 86 | prior |  |
-| [CollectivePairShift](../../LQG/Geometry/CollectivePairShift.lean) | 90 | prior |  |
-| [CollinearCoherentWard](../../LQG/Geometry/CollinearCoherentWard.lean) | 35 | prior |  |
-| [CollinearPairVolumeTransfer](../../LQG/Geometry/CollinearPairVolumeTransfer.lean) | 44 | prior |  |
-| [CompleteFaceMetricGap](../../LQG/Geometry/CompleteFaceMetricGap.lean) | 15 | prior |  |
-| [ComplexFrameProjection](../../LQG/Geometry/ComplexFrameProjection.lean) | 102 | prior |  |
-| [CroftonWeaveSupport](../../LQG/Geometry/CroftonWeaveSupport.lean) | 23 | prior |  |
-| [CrossCutShapeBand](../../LQG/Geometry/CrossCutShapeBand.lean) | 78 | prior |  |
-| [CubicHalfGauss](../../LQG/Geometry/CubicHalfGauss.lean) | 87 | prior |  |
-| [CubicHalfPacket](../../LQG/Geometry/CubicHalfPacket.lean) | 77 | prior |  |
-| [CubicHalfTangentResolution](../../LQG/Geometry/CubicHalfTangentResolution.lean) | 118 | prior |  |
-| [CubicHalfTiltedPacket](../../LQG/Geometry/CubicHalfTiltedPacket.lean) | 41 | prior |  |
-| [CubicHalfVolume](../../LQG/Geometry/CubicHalfVolume.lean) | 75 | prior |  |
-| [CubicVolumeKrylov](../../LQG/Geometry/CubicVolumeKrylov.lean) | 48 | prior |  |
-| [CubicalScalarPort](../../LQG/Geometry/CubicalScalarPort.lean) | 31 | prior |  |
-| [CubicalWeaveWaveNoise](../../LQG/Geometry/CubicalWeaveWaveNoise.lean) | 12 | prior |  |
-| [CurvaturePacketGauss](../../LQG/Geometry/CurvaturePacketGauss.lean) | 16 | prior |  |
-| [CutBondCrossings](../../LQG/Geometry/CutBondCrossings.lean) | 84 | prior |  |
-| [CutCasimirTransport](../../LQG/Geometry/CutCasimirTransport.lean) | 92 | prior |  |
-| [CutFluxVariance](../../LQG/Geometry/CutFluxVariance.lean) | 73 | prior |  |
-| [CutPairRows](../../LQG/Geometry/CutPairRows.lean) | 87 | prior |  |
-| [CutSingletPolynomial](../../LQG/Geometry/CutSingletPolynomial.lean) | 95 | prior |  |
-| [CutTransitionElements](../../LQG/Geometry/CutTransitionElements.lean) | 78 | prior |  |
-| [CutVectorSelection](../../LQG/Geometry/CutVectorSelection.lean) | 80 | prior |  |
-| [CyclicTangentVolume](../../LQG/Geometry/CyclicTangentVolume.lean) | 53 | prior |  |
-| [CyclicTangentWard](../../LQG/Geometry/CyclicTangentWard.lean) | 90 | prior |  |
-| [DeficitConformalRank](../../LQG/Geometry/DeficitConformalRank.lean) | 12 | prior |  |
-| [DeficitMetricCriterion](../../LQG/Geometry/DeficitMetricCriterion.lean) | 15 | prior |  |
-| [DeficitSpinOne](../../LQG/Geometry/DeficitSpinOne.lean) | 21 | prior |  |
-| [DipoleAngularRadial](../../LQG/Geometry/DipoleAngularRadial.lean) | 36 | prior |  |
-| [DipoleBalancedStep](../../LQG/Geometry/DipoleBalancedStep.lean) | 88 | prior |  |
-| [DipoleCapReturn](../../LQG/Geometry/DipoleCapReturn.lean) | 35 | prior |  |
-| [DipoleCutMetric](../../LQG/Geometry/DipoleCutMetric.lean) | 27 | prior |  |
-| [DipoleDiffusionProfile](../../LQG/Geometry/DipoleDiffusionProfile.lean) | 95 | prior |  |
-| [DipoleFaceMatch](../../LQG/Geometry/DipoleFaceMatch.lean) | 232 | prior |  |
-| [DipoleFallingIdentities](../../LQG/Geometry/DipoleFallingIdentities.lean) | 45 | prior |  |
-| [DipoleFluxTailBounds](../../LQG/Geometry/DipoleFluxTailBounds.lean) | 115 | prior |  |
-| [DipoleGeometricLimit](../../LQG/Geometry/DipoleGeometricLimit.lean) | 99 | prior |  |
-| [DipoleGluingProbability](../../LQG/Geometry/DipoleGluingProbability.lean) | 31 | prior |  |
-| [DipoleGrowingMetric](../../LQG/Geometry/DipoleGrowingMetric.lean) | 24 | prior |  |
-| [DipoleMeasuredTail](../../LQG/Geometry/DipoleMeasuredTail.lean) | 100 | prior |  |
-| [DipoleMetricSwap](../../LQG/Geometry/DipoleMetricSwap.lean) | 32 | prior |  |
-| [DipoleNorm](../../LQG/Geometry/DipoleNorm.lean) | 59 | prior |  |
-| [DipolePhysicalSpectralLaw](../../LQG/Geometry/DipolePhysicalSpectralLaw.lean) | 99 | prior |  |
-| [DipoleProductDensity](../../LQG/Geometry/DipoleProductDensity.lean) | 80 | prior |  |
-| [DipoleScalingFactors](../../LQG/Geometry/DipoleScalingFactors.lean) | 89 | prior |  |
-| [DipoleSeparableShapeBound](../../LQG/Geometry/DipoleSeparableShapeBound.lean) | 60 | prior |  |
-| [DipoleSeparableShapeModel](../../LQG/Geometry/DipoleSeparableShapeModel.lean) | 91 | prior |  |
-| [DipoleShapeTomographicBasis](../../LQG/Geometry/DipoleShapeTomographicBasis.lean) | 99 | prior |  |
-| [DipoleSpectralMoments](../../LQG/Geometry/DipoleSpectralMoments.lean) | 79 | prior |  |
-| [DipoleSpinSurvival](../../LQG/Geometry/DipoleSpinSurvival.lean) | 84 | prior |  |
-| [DressedCollectiveGenerator](../../LQG/Geometry/DressedCollectiveGenerator.lean) | 73 | prior |  |
-| [DressedFourRayGrasps](../../LQG/Geometry/DressedFourRayGrasps.lean) | 49 | prior |  |
-| [EightFaceALBlock](../../LQG/Geometry/EightFaceALBlock.lean) | 59 | prior |  |
-| [EqualSpinCoherentRank](../../LQG/Geometry/EqualSpinCoherentRank.lean) | 91 | prior |  |
-| [EqualSpinDensityReadout](../../LQG/Geometry/EqualSpinDensityReadout.lean) | 68 | prior |  |
-| [EqualSpinMatrixUnits](../../LQG/Geometry/EqualSpinMatrixUnits.lean) | 76 | prior |  |
-| [EqualSpinPhysicalNullity](../../LQG/Geometry/EqualSpinPhysicalNullity.lean) | 84 | prior |  |
-| [EqualSpinShapeSelectors](../../LQG/Geometry/EqualSpinShapeSelectors.lean) | 60 | prior |  |
-| [EqualSpinShapeTransfer](../../LQG/Geometry/EqualSpinShapeTransfer.lean) | 93 | prior |  |
-| [EqualSpinVolumeChain](../../LQG/Geometry/EqualSpinVolumeChain.lean) | 102 | prior |  |
-| [EqualSpinVolumeColumns](../../LQG/Geometry/EqualSpinVolumeColumns.lean) | 81 | prior |  |
-| [EqualSpinVolumeParity](../../LQG/Geometry/EqualSpinVolumeParity.lean) | 98 | prior |  |
-| [EqualSpinVolumeSynthesis](../../LQG/Geometry/EqualSpinVolumeSynthesis.lean) | 95 | prior |  |
-| [ExactFaceBellOverlap](../../LQG/Geometry/ExactFaceBellOverlap.lean) | 31 | prior |  |
-| [FaceLengthMatch](../../LQG/Geometry/FaceLengthMatch.lean) | 97 | prior |  |
-| [FaceMetricFromFlux](../../LQG/Geometry/FaceMetricFromFlux.lean) | 82 | prior |  |
-| [FiniteBendingMotion](../../LQG/Geometry/FiniteBendingMotion.lean) | 89 | prior |  |
-| [FiniteEnergyProduct](../../LQG/Geometry/FiniteEnergyProduct.lean) | 48 | prior |  |
-| [FiniteLegGauss](../../LQG/Geometry/FiniteLegGauss.lean) | 94 | prior |  |
-| [FiniteLegLift](../../LQG/Geometry/FiniteLegLift.lean) | 88 | prior |  |
-| [FlatCutCovariance](../../LQG/Geometry/FlatCutCovariance.lean) | 15 | prior |  |
-| [FlatMirrorReadout](../../LQG/Geometry/FlatMirrorReadout.lean) | 19 | prior |  |
-| [FlatSpinVacuumQSD](../../LQG/Geometry/FlatSpinVacuumQSD.lean) | 19 | prior |  |
-| [FlatWedgeFloor](../../LQG/Geometry/FlatWedgeFloor.lean) | 18 | prior |  |
-| [FluxCommutatorKernel](../../LQG/Geometry/FluxCommutatorKernel.lean) | 49 | prior |  |
-| [FluxMatchingMarginal](../../LQG/Geometry/FluxMatchingMarginal.lean) | 67 | prior |  |
-| [FluxSpectralComponents](../../LQG/Geometry/FluxSpectralComponents.lean) | 79 | prior |  |
-| [FluxSpectralLevels](../../LQG/Geometry/FluxSpectralLevels.lean) | 49 | prior |  |
-| [FluxTensorExchange](../../LQG/Geometry/FluxTensorExchange.lean) | 56 | prior |  |
-| [FluxTensorRotations](../../LQG/Geometry/FluxTensorRotations.lean) | 93 | prior |  |
-| [FluxTetrahedron](../../LQG/Geometry/FluxTetrahedron.lean) | 52 | prior |  |
-| [FluxWeightRecovery](../../LQG/Geometry/FluxWeightRecovery.lean) | 93 | prior |  |
-| [FockFourFaceBond](../../LQG/Geometry/FockFourFaceBond.lean) | 85 | prior |  |
-| [FourCircuitStability](../../LQG/Geometry/FourCircuitStability.lean) | 53 | prior |  |
-| [FourFaceFiniteTransform](../../LQG/Geometry/FourFaceFiniteTransform.lean) | 108 | prior |  |
-| [FourFaceFourthReturns](../../LQG/Geometry/FourFaceFourthReturns.lean) | 76 | prior |  |
-| [FourFaceGramExpansion](../../LQG/Geometry/FourFaceGramExpansion.lean) | 71 | prior |  |
-| [FourFaceHaarSpan](../../LQG/Geometry/FourFaceHaarSpan.lean) | 102 | prior |  |
-| [FourFaceMatchingSpace](../../LQG/Geometry/FourFaceMatchingSpace.lean) | 120 | prior |  |
-| [FourFaceMeanSquareVolume](../../LQG/Geometry/FourFaceMeanSquareVolume.lean) | 67 | prior |  |
-| [FourFaceVolumeKurtosis](../../LQG/Geometry/FourFaceVolumeKurtosis.lean) | 46 | prior |  |
-| [FourFaceVolumeTrace](../../LQG/Geometry/FourFaceVolumeTrace.lean) | 82 | prior |  |
-| [FourGaussGrasp](../../LQG/Geometry/FourGaussGrasp.lean) | 111 | prior |  |
-| [FourOddCommonVolumeKernel](../../LQG/Geometry/FourOddCommonVolumeKernel.lean) | 28 | prior |  |
-| [FourRaySpinorDressing](../../LQG/Geometry/FourRaySpinorDressing.lean) | 83 | prior |  |
-| [FourSpinLabelGap](../../LQG/Geometry/FourSpinLabelGap.lean) | 112 | prior |  |
-| [FourSpinorJets](../../LQG/Geometry/FourSpinorJets.lean) | 78 | prior |  |
-| [FourVolumeRegularizations](../../LQG/Geometry/FourVolumeRegularizations.lean) | 113 | prior |  |
-| [FourthReturnPrimitive](../../LQG/Geometry/FourthReturnPrimitive.lean) | 80 | prior |  |
-| [FundamentalSpinBridge](../../LQG/Geometry/FundamentalSpinBridge.lean) | 50 | prior |  |
-| [FusionAreaReach](../../LQG/Geometry/FusionAreaReach.lean) | 53 | prior |  |
-| [GTActualMacroAnchorDynamics](../../LQG/Geometry/GTActualMacroAnchorDynamics.lean) | 27 | current |  |
-| [GaussBell](../../LQG/Geometry/GaussBell.lean) | 124 | prior |  |
-| [GaussSpectralTransfer](../../LQG/Geometry/GaussSpectralTransfer.lean) | 72 | prior |  |
-| [GaussTangentBridge](../../LQG/Geometry/GaussTangentBridge.lean) | 34 | prior |  |
-| [GeneralCoherentCoefficientBound](../../LQG/Geometry/GeneralCoherentCoefficientBound.lean) | 83 | — |  |
-| [GeneralCoherentEnvelope](../../LQG/Geometry/GeneralCoherentEnvelope.lean) | 125 | — |  |
-| [GeneralCoherentError](../../LQG/Geometry/GeneralCoherentError.lean) | 88 | — |  |
-| [GeneralCoherentFluctuations](../../LQG/Geometry/GeneralCoherentFluctuations.lean) | 59 | — |  |
-| [GeneralCoherentFrameLower](../../LQG/Geometry/GeneralCoherentFrameLower.lean) | 69 | — |  |
-| [GeneralCoherentHaar](../../LQG/Geometry/GeneralCoherentHaar.lean) | 65 | — |  |
-| [GeneralCoherentInsertions](../../LQG/Geometry/GeneralCoherentInsertions.lean) | 73 | — |  |
-| [GeneralCoherentLocalBounds](../../LQG/Geometry/GeneralCoherentLocalBounds.lean) | 135 | — |  |
-| [GeneralCoherentMomentTransfer](../../LQG/Geometry/GeneralCoherentMomentTransfer.lean) | 121 | — |  |
-| [GeneralCoherentPhase](../../LQG/Geometry/GeneralCoherentPhase.lean) | 69 | — |  |
-| [GeneralCoherentPhysicalLimits](../../LQG/Geometry/GeneralCoherentPhysicalLimits.lean) | 87 | — |  |
-| [GeneralCoherentPhysicalMonomials](../../LQG/Geometry/GeneralCoherentPhysicalMonomials.lean) | 120 | — |  |
-| [GeneralCoherentPolynomial](../../LQG/Geometry/GeneralCoherentPolynomial.lean) | 71 | — |  |
-| [GeneralCoherentPositiveMass](../../LQG/Geometry/GeneralCoherentPositiveMass.lean) | 116 | — |  |
-| [GeneralCoherentReadout](../../LQG/Geometry/GeneralCoherentReadout.lean) | 101 | — |  |
-| [GeneralCoherentSaddle](../../LQG/Geometry/GeneralCoherentSaddle.lean) | 112 | — |  |
-| [GeneralCoherentSecondBound](../../LQG/Geometry/GeneralCoherentSecondBound.lean) | 117 | — |  |
-| [GeneralCoherentSecondInsertions](../../LQG/Geometry/GeneralCoherentSecondInsertions.lean) | 84 | — |  |
-| [GeneralCoherentSquareLimit](../../LQG/Geometry/GeneralCoherentSquareLimit.lean) | 112 | — |  |
-| [GeneralGeometricMoments](../../LQG/Geometry/GeneralGeometricMoments.lean) | 76 | prior |  |
-| [GeneralGeometricReality](../../LQG/Geometry/GeneralGeometricReality.lean) | 46 | prior |  |
-| [GeneralGraspCasimir](../../LQG/Geometry/GeneralGraspCasimir.lean) | 75 | prior |  |
-| [GeneralHaarMoments](../../LQG/Geometry/GeneralHaarMoments.lean) | 123 | — |  |
-| [GeneralSpinorGaussNorm](../../LQG/Geometry/GeneralSpinorGaussNorm.lean) | 94 | prior |  |
-| [GlobalAreaColor](../../LQG/Geometry/GlobalAreaColor.lean) | 26 | prior |  |
-| [GlobalMatterControl](../../LQG/Geometry/GlobalMatterControl.lean) | 36 | prior |  |
-| [GlobalMatterReggeMetric](../../LQG/Geometry/GlobalMatterReggeMetric.lean) | 13 | prior |  |
-| [GraphGeometry](../../LQG/Geometry/GraphGeometry.lean) | 125 | prior |  |
-| [GraphLength](../../LQG/Geometry/GraphLength.lean) | 63 | prior |  |
-| [GraphVertexFlags](../../LQG/Geometry/GraphVertexFlags.lean) | 82 | prior |  |
-| [GroupedMagneticOrientation](../../LQG/Geometry/GroupedMagneticOrientation.lean) | 37 | prior |  |
-| [HLLActualAbsoluteEnergyOrientationClock](../../LQG/Geometry/HLLActualAbsoluteEnergyOrientationClock.lean) | 45 | current |  |
-| [HLLActualAdaptiveExterior](../../LQG/Geometry/HLLActualAdaptiveExterior.lean) | 27 | current |  |
-| [HLLActualBareRingEnergyGaussian](../../LQG/Geometry/HLLActualBareRingEnergyGaussian.lean) | 50 | current |  |
-| [HLLActualBornGeometryScalar](../../LQG/Geometry/HLLActualBornGeometryScalar.lean) | 139 | current |  |
-| [HLLActualCoarseReggeVolumeFlow](../../LQG/Geometry/HLLActualCoarseReggeVolumeFlow.lean) | 39 | current |  |
-| [HLLActualEmptyStarRefinementObstruction](../../LQG/Geometry/HLLActualEmptyStarRefinementObstruction.lean) | 66 | current |  |
-| [HLLActualFineVirtualDressing](../../LQG/Geometry/HLLActualFineVirtualDressing.lean) | 46 | current |  |
-| [HLLActualFiniteGraphShapeMemoryOrbit](../../LQG/Geometry/HLLActualFiniteGraphShapeMemoryOrbit.lean) | 50 | current |  |
-| [HLLActualFiniteSpinTimeWindow](../../LQG/Geometry/HLLActualFiniteSpinTimeWindow.lean) | 76 | current |  |
-| [HLLActualFixedEnergyShapeMemory](../../LQG/Geometry/HLLActualFixedEnergyShapeMemory.lean) | 67 | current |  |
-| [HLLActualFixedGeometryBudgets](../../LQG/Geometry/HLLActualFixedGeometryBudgets.lean) | 37 | current |  |
-| [HLLActualGaussianCurrentWeylRegge](../../LQG/Geometry/HLLActualGaussianCurrentWeylRegge.lean) | 33 | current | pass |
-| [HLLActualGlobalTwistHolonomy](../../LQG/Geometry/HLLActualGlobalTwistHolonomy.lean) | 64 | current |  |
-| [HLLActualHomogeneousVolumeScattering](../../LQG/Geometry/HLLActualHomogeneousVolumeScattering.lean) | 56 | current |  |
-| [HLLActualInhomogeneousTwistMatterWard](../../LQG/Geometry/HLLActualInhomogeneousTwistMatterWard.lean) | 55 | current |  |
-| [HLLActualJointReggeHistory](../../LQG/Geometry/HLLActualJointReggeHistory.lean) | 60 | current |  |
-| [HLLActualLocalWeylEnergyOrbit](../../LQG/Geometry/HLLActualLocalWeylEnergyOrbit.lean) | 62 | current |  |
-| [HLLActualMacroWilsonCorrelation](../../LQG/Geometry/HLLActualMacroWilsonCorrelation.lean) | 35 | current |  |
-| [HLLActualMaterialNullSpinTwoSymbol](../../LQG/Geometry/HLLActualMaterialNullSpinTwoSymbol.lean) | 69 | current |  |
-| [HLLActualMomentumDressing](../../LQG/Geometry/HLLActualMomentumDressing.lean) | 38 | current |  |
-| [HLLActualMomentumZenoResolvent](../../LQG/Geometry/HLLActualMomentumZenoResolvent.lean) | 17 | current |  |
-| [HLLActualNonuniformPolarizedWaveIsaacson](../../LQG/Geometry/HLLActualNonuniformPolarizedWaveIsaacson.lean) | 50 | current |  |
-| [HLLActualNonzeroMomentumHistory](../../LQG/Geometry/HLLActualNonzeroMomentumHistory.lean) | 24 | current |  |
-| [HLLActualNonzeroVirtualCharge](../../LQG/Geometry/HLLActualNonzeroVirtualCharge.lean) | 46 | current |  |
-| [HLLActualPhysicalVolumeHistory](../../LQG/Geometry/HLLActualPhysicalVolumeHistory.lean) | 44 | current |  |
-| [HLLActualPhysicalVolumePoisson](../../LQG/Geometry/HLLActualPhysicalVolumePoisson.lean) | 70 | current |  |
-| [HLLActualPolarizationScalarRotation](../../LQG/Geometry/HLLActualPolarizationScalarRotation.lean) | 65 | current |  |
-| [HLLActualPositiveClockMacroEntanglement](../../LQG/Geometry/HLLActualPositiveClockMacroEntanglement.lean) | 19 | current |  |
-| [HLLActualPositiveClockMacroGeometry](../../LQG/Geometry/HLLActualPositiveClockMacroGeometry.lean) | 35 | current |  |
-| [HLLActualProjectedWireDetour](../../LQG/Geometry/HLLActualProjectedWireDetour.lean) | 31 | current |  |
-| [HLLActualPublishedIntrinsicCurvature](../../LQG/Geometry/HLLActualPublishedIntrinsicCurvature.lean) | 26 | current |  |
-| [HLLActualRefinementVolumeBirth](../../LQG/Geometry/HLLActualRefinementVolumeBirth.lean) | 65 | current |  |
-| [HLLActualRelationalBlockedCode](../../LQG/Geometry/HLLActualRelationalBlockedCode.lean) | 45 | current |  |
-| [HLLActualResolvedVolumePolarization](../../LQG/Geometry/HLLActualResolvedVolumePolarization.lean) | 46 | current |  |
-| [HLLActualRigidRingClockSubspace](../../LQG/Geometry/HLLActualRigidRingClockSubspace.lean) | 38 | current |  |
-| [HLLActualScalarStressTwistGeneration](../../LQG/Geometry/HLLActualScalarStressTwistGeneration.lean) | 49 | current |  |
-| [HLLActualSeparatedVolumeBirthJet](../../LQG/Geometry/HLLActualSeparatedVolumeBirthJet.lean) | 72 | current |  |
-| [HLLActualSharpEnergyTopologicalArea](../../LQG/Geometry/HLLActualSharpEnergyTopologicalArea.lean) | 102 | current |  |
-| [HLLActualSingleLoopCurvatureBudget](../../LQG/Geometry/HLLActualSingleLoopCurvatureBudget.lean) | 30 | current |  |
-| [HLLActualSingleRingFiniteClockVolume](../../LQG/Geometry/HLLActualSingleRingFiniteClockVolume.lean) | 44 | current |  |
-| [HLLActualSingleRingMesoscopicVolume](../../LQG/Geometry/HLLActualSingleRingMesoscopicVolume.lean) | 32 | current |  |
-| [HLLActualTTWavePacketIsaacsonResponse](../../LQG/Geometry/HLLActualTTWavePacketIsaacsonResponse.lean) | 51 | current |  |
-| [HLLActualThermalGlobalTwist](../../LQG/Geometry/HLLActualThermalGlobalTwist.lean) | 57 | current |  |
-| [HLLActualThermalGravitonRadiationVolume](../../LQG/Geometry/HLLActualThermalGravitonRadiationVolume.lean) | 53 | current |  |
-| [HLLActualTidalBandwidthWitness](../../LQG/Geometry/HLLActualTidalBandwidthWitness.lean) | 49 | current |  |
-| [HLLActualTwistReferenceEnergyFlow](../../LQG/Geometry/HLLActualTwistReferenceEnergyFlow.lean) | 72 | current |  |
-| [HLLActualTwistedBianchiEvolution](../../LQG/Geometry/HLLActualTwistedBianchiEvolution.lean) | 85 | current |  |
-| [HLLActualTwistedBianchiScalarFuture](../../LQG/Geometry/HLLActualTwistedBianchiScalarFuture.lean) | 49 | current |  |
-| [HLLActualTwistedFutureRelativeStress](../../LQG/Geometry/HLLActualTwistedFutureRelativeStress.lean) | 47 | current |  |
-| [HLLActualTwistedTorusMaterialSector](../../LQG/Geometry/HLLActualTwistedTorusMaterialSector.lean) | 82 | current |  |
-| [HLLActualTwoPolarizationHyperbolicTarget](../../LQG/Geometry/HLLActualTwoPolarizationHyperbolicTarget.lean) | 70 | current |  |
-| [HLLActualVacuumComplexJacobiTransport](../../LQG/Geometry/HLLActualVacuumComplexJacobiTransport.lean) | 46 | current |  |
-| [HLLActualVacuumDirectionalQubit](../../LQG/Geometry/HLLActualVacuumDirectionalQubit.lean) | 38 | current |  |
-| [HLLActualVacuumFoldAiry](../../LQG/Geometry/HLLActualVacuumFoldAiry.lean) | 41 | current |  |
-| [HLLActualVacuumOuterBridge](../../LQG/Geometry/HLLActualVacuumOuterBridge.lean) | 58 | current |  |
-| [HLLActualVacuumRadiativeCells](../../LQG/Geometry/HLLActualVacuumRadiativeCells.lean) | 46 | current |  |
-| [HLLActualVacuumTidalNullSignal](../../LQG/Geometry/HLLActualVacuumTidalNullSignal.lean) | 30 | current |  |
-| [HLLActualVacuumWeylConstraintResponse](../../LQG/Geometry/HLLActualVacuumWeylConstraintResponse.lean) | 59 | current |  |
-| [HLLActualVacuumWeylSpectralWindow](../../LQG/Geometry/HLLActualVacuumWeylSpectralWindow.lean) | 37 | current |  |
-| [HLLActualVolumeInInverseKernel](../../LQG/Geometry/HLLActualVolumeInInverseKernel.lean) | 32 | current |  |
-| [HLLActualVolumeMomentumHierarchy](../../LQG/Geometry/HLLActualVolumeMomentumHierarchy.lean) | 27 | current |  |
-| [HLLActualWeylChirpJacobian](../../LQG/Geometry/HLLActualWeylChirpJacobian.lean) | 90 | current |  |
-| [HLLActualWindowTidalQuantumPhase](../../LQG/Geometry/HLLActualWindowTidalQuantumPhase.lean) | 27 | current |  |
-| [HLLAreaAccelerationTransfer](../../LQG/Geometry/HLLAreaAccelerationTransfer.lean) | 25 | prior |  |
-| [HLLBrownGaussianSecondJetRelabel](../../LQG/Geometry/HLLBrownGaussianSecondJetRelabel.lean) | 34 | prior |  |
-| [HLLCurvatureWeylTransfer](../../LQG/Geometry/HLLCurvatureWeylTransfer.lean) | 20 | prior |  |
-| [HLLPhysicalTensorWightman](../../LQG/Geometry/HLLPhysicalTensorWightman.lean) | 26 | prior |  |
-| [HLLSharpAreaVelocity](../../LQG/Geometry/HLLSharpAreaVelocity.lean) | 32 | prior |  |
-| [HLLSlabCurvatureCausalPhase](../../LQG/Geometry/HLLSlabCurvatureCausalPhase.lean) | 20 | prior |  |
-| [HLLTensorLocalDustFlux](../../LQG/Geometry/HLLTensorLocalDustFlux.lean) | 26 | prior |  |
-| [HLLTensorQuantumVolumeBackreaction](../../LQG/Geometry/HLLTensorQuantumVolumeBackreaction.lean) | 22 | current |  |
-| [HLLTensorScalarConstraintTransfer](../../LQG/Geometry/HLLTensorScalarConstraintTransfer.lean) | 29 | prior |  |
-| [HLLTensorScalarShapeFeedback](../../LQG/Geometry/HLLTensorScalarShapeFeedback.lean) | 24 | prior |  |
-| [HaarFrameCoercivity](../../LQG/Geometry/HaarFrameCoercivity.lean) | 82 | prior |  |
-| [HaarTangentGeometry](../../LQG/Geometry/HaarTangentGeometry.lean) | 97 | prior |  |
-| [HalfGaussPairTrace](../../LQG/Geometry/HalfGaussPairTrace.lean) | 42 | prior |  |
-| [HalfGaussRSRadicand](../../LQG/Geometry/HalfGaussRSRadicand.lean) | 36 | prior |  |
-| [HalfHeavyPairOperator](../../LQG/Geometry/HalfHeavyPairOperator.lean) | 34 | prior |  |
-| [HalfSpinActual](../../LQG/Geometry/HalfSpinActual.lean) | 98 | prior |  |
-| [HalfSpinAngles](../../LQG/Geometry/HalfSpinAngles.lean) | 85 | prior |  |
-| [HalfSpinPairCasimir](../../LQG/Geometry/HalfSpinPairCasimir.lean) | 31 | prior |  |
-| [HalfSpinShapeMatrixUnits](../../LQG/Geometry/HalfSpinShapeMatrixUnits.lean) | 86 | prior |  |
-| [HalfSwapVolumeArm](../../LQG/Geometry/HalfSwapVolumeArm.lean) | 17 | prior |  |
-| [HalfTripleAbsolute](../../LQG/Geometry/HalfTripleAbsolute.lean) | 29 | prior |  |
-| [HanLiuActualBackgroundMaterialCausality](../../LQG/Geometry/HanLiuActualBackgroundMaterialCausality.lean) | 128 | current |  |
-| [HanLiuActualCausalAdmissibleData](../../LQG/Geometry/HanLiuActualCausalAdmissibleData.lean) | 58 | current |  |
-| [HanLiuActualCausalResolutionError](../../LQG/Geometry/HanLiuActualCausalResolutionError.lean) | 52 | current |  |
-| [HanLiuActualDustKeplerComparison](../../LQG/Geometry/HanLiuActualDustKeplerComparison.lean) | 46 | current |  |
-| [HanLiuActualFixedHMatterShapeBackreaction](../../LQG/Geometry/HanLiuActualFixedHMatterShapeBackreaction.lean) | 69 | current |  |
-| [HanLiuActualFixedHNeighbourSignal](../../LQG/Geometry/HanLiuActualFixedHNeighbourSignal.lean) | 63 | current |  |
-| [HanLiuActualFixedHScalarKickGeometry](../../LQG/Geometry/HanLiuActualFixedHScalarKickGeometry.lean) | 75 | current |  |
-| [HanLiuActualFixedPlanckMacroscopicScaling](../../LQG/Geometry/HanLiuActualFixedPlanckMacroscopicScaling.lean) | 51 | current |  |
-| [HanLiuActualFixedPlanckMatterWardPhase](../../LQG/Geometry/HanLiuActualFixedPlanckMatterWardPhase.lean) | 46 | current |  |
-| [HanLiuActualForwardBoundedGeometryTomography](../../LQG/Geometry/HanLiuActualForwardBoundedGeometryTomography.lean) | 54 | current |  |
-| [HanLiuActualFullSourceDistanceLocality](../../LQG/Geometry/HanLiuActualFullSourceDistanceLocality.lean) | 92 | current |  |
-| [HanLiuActualMetricNullFront](../../LQG/Geometry/HanLiuActualMetricNullFront.lean) | 47 | current |  |
-| [HanLiuActualMomentumResolvedMatterGeometryEntropy](../../LQG/Geometry/HanLiuActualMomentumResolvedMatterGeometryEntropy.lean) | 62 | current |  |
-| [HanLiuActualNonuniformRelativeMetricResponse](../../LQG/Geometry/HanLiuActualNonuniformRelativeMetricResponse.lean) | 69 | current |  |
-| [HanLiuActualNonuniformRelativeScalarStress](../../LQG/Geometry/HanLiuActualNonuniformRelativeScalarStress.lean) | 62 | current |  |
-| [HanLiuActualNonuniformRoughRelativeMetric](../../LQG/Geometry/HanLiuActualNonuniformRoughRelativeMetric.lean) | 65 | current |  |
-| [HanLiuActualNonuniformScalarAllModeEnergy](../../LQG/Geometry/HanLiuActualNonuniformScalarAllModeEnergy.lean) | 59 | current |  |
-| [HanLiuActualNonuniformScalarThermalSpectrum](../../LQG/Geometry/HanLiuActualNonuniformScalarThermalSpectrum.lean) | 72 | current |  |
-| [HanLiuActualNonzeroCurrentGevreyCausality](../../LQG/Geometry/HanLiuActualNonzeroCurrentGevreyCausality.lean) | 96 | current |  |
-| [HanLiuActualNonzeroCurrentHalfOrderGevrey](../../LQG/Geometry/HanLiuActualNonzeroCurrentHalfOrderGevrey.lean) | 92 | current |  |
-| [HanLiuActualNonzeroCurrentReciprocalVolumeSignal](../../LQG/Geometry/HanLiuActualNonzeroCurrentReciprocalVolumeSignal.lean) | 58 | current |  |
-| [HanLiuActualNonzeroCurrentThirdOrderGevrey](../../LQG/Geometry/HanLiuActualNonzeroCurrentThirdOrderGevrey.lean) | 90 | current |  |
-| [HanLiuActualNonzeroCurrentVolumeSignal](../../LQG/Geometry/HanLiuActualNonzeroCurrentVolumeSignal.lean) | 63 | current |  |
-| [HanLiuActualNullFocusingDustReadout](../../LQG/Geometry/HanLiuActualNullFocusingDustReadout.lean) | 62 | current |  |
-| [HanLiuActualNullPolarizationTransport](../../LQG/Geometry/HanLiuActualNullPolarizationTransport.lean) | 62 | current |  |
-| [HanLiuActualNullWeylTomography](../../LQG/Geometry/HanLiuActualNullWeylTomography.lean) | 55 | current |  |
-| [HanLiuActualPhysicalChargeClockSelection](../../LQG/Geometry/HanLiuActualPhysicalChargeClockSelection.lean) | 56 | current |  |
-| [HanLiuActualQuantumMaterialMomentumExchange](../../LQG/Geometry/HanLiuActualQuantumMaterialMomentumExchange.lean) | 58 | current |  |
-| [HanLiuActualRelationalGeometryWeylState](../../LQG/Geometry/HanLiuActualRelationalGeometryWeylState.lean) | 58 | current |  |
-| [HanLiuActualScalarBoundaryCurrent](../../LQG/Geometry/HanLiuActualScalarBoundaryCurrent.lean) | 60 | current |  |
-| [HanLiuActualScalarConditionalLongEntanglement](../../LQG/Geometry/HanLiuActualScalarConditionalLongEntanglement.lean) | 82 | current |  |
-| [HanLiuActualScalarDustRecollapse](../../LQG/Geometry/HanLiuActualScalarDustRecollapse.lean) | 62 | current |  |
-| [HanLiuActualScalarEndpointSpinConservation](../../LQG/Geometry/HanLiuActualScalarEndpointSpinConservation.lean) | 72 | current |  |
-| [HanLiuActualScalarGeneratedMagneticWeyl](../../LQG/Geometry/HanLiuActualScalarGeneratedMagneticWeyl.lean) | 46 | current |  |
-| [HanLiuActualScalarLongPathPropagation](../../LQG/Geometry/HanLiuActualScalarLongPathPropagation.lean) | 81 | current |  |
-| [HanLiuActualScalarPetrovTransition](../../LQG/Geometry/HanLiuActualScalarPetrovTransition.lean) | 47 | current |  |
-| [HanLiuActualScalarRelationalClockCovariance](../../LQG/Geometry/HanLiuActualScalarRelationalClockCovariance.lean) | 54 | current |  |
-| [HanLiuActualScalarToGravityQuantumChannel](../../LQG/Geometry/HanLiuActualScalarToGravityQuantumChannel.lean) | 58 | current |  |
-| [HanLiuActualScalarUnconditionalQuantumChannel](../../LQG/Geometry/HanLiuActualScalarUnconditionalQuantumChannel.lean) | 82 | current |  |
-| [HanLiuActualShiftParityExtension](../../LQG/Geometry/HanLiuActualShiftParityExtension.lean) | 58 | current |  |
-| [HanLiuActualSignedMatterEnergyFlow](../../LQG/Geometry/HanLiuActualSignedMatterEnergyFlow.lean) | 58 | current |  |
-| [HanLiuActualTensorNullFront](../../LQG/Geometry/HanLiuActualTensorNullFront.lean) | 48 | current |  |
-| [HanLiuActualThermalAnalyticFullMetric](../../LQG/Geometry/HanLiuActualThermalAnalyticFullMetric.lean) | 60 | current |  |
-| [HanLiuActualThermalRadiationTransport](../../LQG/Geometry/HanLiuActualThermalRadiationTransport.lean) | 57 | current |  |
-| [HanLiuActualTotalMatterWardAlgebra](../../LQG/Geometry/HanLiuActualTotalMatterWardAlgebra.lean) | 64 | current |  |
-| [HanLiuActualTranslationSymmetricExtension](../../LQG/Geometry/HanLiuActualTranslationSymmetricExtension.lean) | 83 | current |  |
-| [HanLiuAllTensorPairDetuning](../../LQG/Geometry/HanLiuAllTensorPairDetuning.lean) | 42 | prior |  |
-| [HanLiuAllTensorScatteringEnergy](../../LQG/Geometry/HanLiuAllTensorScatteringEnergy.lean) | 44 | prior |  |
-| [HanLiuHomogeneousShearVacuumContact](../../LQG/Geometry/HanLiuHomogeneousShearVacuumContact.lean) | 46 | prior |  |
-| [HanLiuMaterialCovariantVacuumSubtraction](../../LQG/Geometry/HanLiuMaterialCovariantVacuumSubtraction.lean) | 40 | prior |  |
-| [HanLiuMaterialMetricCausalHierarchy](../../LQG/Geometry/HanLiuMaterialMetricCausalHierarchy.lean) | 84 | current |  |
-| [HanLiuMesoscopicShearBranchBackreaction](../../LQG/Geometry/HanLiuMesoscopicShearBranchBackreaction.lean) | 39 | prior |  |
-| [HanLiuMixedBandEnergyDomain](../../LQG/Geometry/HanLiuMixedBandEnergyDomain.lean) | 40 | prior |  |
-| [HanLiuMixedCausalSpatialResponse](../../LQG/Geometry/HanLiuMixedCausalSpatialResponse.lean) | 99 | current |  |
-| [HanLiuMixedSecondOrderReturnPhase](../../LQG/Geometry/HanLiuMixedSecondOrderReturnPhase.lean) | 41 | prior |  |
-| [HanLiuMovingSpectralBianchiStress](../../LQG/Geometry/HanLiuMovingSpectralBianchiStress.lean) | 53 | prior |  |
-| [HanLiuOperationalMetricFromNullFront](../../LQG/Geometry/HanLiuOperationalMetricFromNullFront.lean) | 57 | current |  |
-| [HanLiuPhysicalSpectralCasimir](../../LQG/Geometry/HanLiuPhysicalSpectralCasimir.lean) | 54 | prior |  |
-| [HanLiuPlanarDilationalCharge](../../LQG/Geometry/HanLiuPlanarDilationalCharge.lean) | 41 | prior |  |
-| [HanLiuPlanarGraphWardDefect](../../LQG/Geometry/HanLiuPlanarGraphWardDefect.lean) | 47 | prior |  |
-| [HanLiuPlanarScalingClockEcho](../../LQG/Geometry/HanLiuPlanarScalingClockEcho.lean) | 41 | prior |  |
-| [HanLiuScalarAdiabaticStressPreservation](../../LQG/Geometry/HanLiuScalarAdiabaticStressPreservation.lean) | 31 | prior |  |
-| [HanLiuScalarCausalBorn](../../LQG/Geometry/HanLiuScalarCausalBorn.lean) | 38 | prior |  |
-| [HanLiuScalarDustEnergyVolumeWard](../../LQG/Geometry/HanLiuScalarDustEnergyVolumeWard.lean) | 46 | prior |  |
-| [HanLiuScalarExchangeTensorCausalFeedback](../../LQG/Geometry/HanLiuScalarExchangeTensorCausalFeedback.lean) | 47 | current |  |
-| [HanLiuScalarFockRegularity](../../LQG/Geometry/HanLiuScalarFockRegularity.lean) | 40 | prior |  |
-| [HanLiuScalarFullLinearMetricConstraint](../../LQG/Geometry/HanLiuScalarFullLinearMetricConstraint.lean) | 44 | prior |  |
-| [HanLiuScalarGradientCoupling](../../LQG/Geometry/HanLiuScalarGradientCoupling.lean) | 29 | prior |  |
-| [HanLiuScalarLocalTensorConstraint](../../LQG/Geometry/HanLiuScalarLocalTensorConstraint.lean) | 45 | prior |  |
-| [HanLiuScalarPairTensorEntanglement](../../LQG/Geometry/HanLiuScalarPairTensorEntanglement.lean) | 51 | prior |  |
-| [HanLiuScalarRetardedPhasePreparation](../../LQG/Geometry/HanLiuScalarRetardedPhasePreparation.lean) | 34 | prior |  |
-| [HanLiuScalarSpectralPhaseVariational](../../LQG/Geometry/HanLiuScalarSpectralPhaseVariational.lean) | 41 | prior |  |
-| [HanLiuScalarStressDomain](../../LQG/Geometry/HanLiuScalarStressDomain.lean) | 39 | prior |  |
-| [HanLiuScalarStressRetardedBoundary](../../LQG/Geometry/HanLiuScalarStressRetardedBoundary.lean) | 32 | prior |  |
-| [HanLiuScalarTensorAdiabaticDressing](../../LQG/Geometry/HanLiuScalarTensorAdiabaticDressing.lean) | 47 | prior |  |
-| [HanLiuScalarTensorFiniteClock](../../LQG/Geometry/HanLiuScalarTensorFiniteClock.lean) | 44 | prior |  |
-| [HanLiuScalarTensorReciprocalSideband](../../LQG/Geometry/HanLiuScalarTensorReciprocalSideband.lean) | 40 | prior |  |
-| [HanLiuScalarTensorUVPair](../../LQG/Geometry/HanLiuScalarTensorUVPair.lean) | 68 | prior |  |
-| [HanLiuShearBranchScalarVisibility](../../LQG/Geometry/HanLiuShearBranchScalarVisibility.lean) | 39 | prior |  |
-| [HandednessBlindProtocols](../../LQG/Geometry/HandednessBlindProtocols.lean) | 79 | prior |  |
-| [HelicalVacuumParticle](../../LQG/Geometry/HelicalVacuumParticle.lean) | 25 | prior |  |
-| [HermitianSpinorCriterion](../../LQG/Geometry/HermitianSpinorCriterion.lean) | 94 | prior |  |
-| [HeronBondGeometry](../../LQG/Geometry/HeronBondGeometry.lean) | 79 | prior |  |
-| [HeronCutEstimates](../../LQG/Geometry/HeronCutEstimates.lean) | 111 | prior |  |
-| [HeronPhysicalGap](../../LQG/Geometry/HeronPhysicalGap.lean) | 108 | prior |  |
-| [HeronReducedFlux](../../LQG/Geometry/HeronReducedFlux.lean) | 76 | prior |  |
-| [HighValenceAdmissibility](../../LQG/Geometry/HighValenceAdmissibility.lean) | 97 | prior |  |
-| [HighValenceCasimir](../../LQG/Geometry/HighValenceCasimir.lean) | 73 | prior |  |
-| [HighValenceChannelCount](../../LQG/Geometry/HighValenceChannelCount.lean) | 83 | prior |  |
-| [HighValenceChannelFrame](../../LQG/Geometry/HighValenceChannelFrame.lean) | 57 | prior |  |
-| [HighValenceChannelRank](../../LQG/Geometry/HighValenceChannelRank.lean) | 45 | prior |  |
-| [HighValenceDipoleDensity](../../LQG/Geometry/HighValenceDipoleDensity.lean) | 58 | — |  |
-| [HighValenceDipoleEntropy](../../LQG/Geometry/HighValenceDipoleEntropy.lean) | 52 | — |  |
-| [HighValenceDipoleGeometry](../../LQG/Geometry/HighValenceDipoleGeometry.lean) | 91 | — |  |
-| [HighValenceDipoleMatching](../../LQG/Geometry/HighValenceDipoleMatching.lean) | 86 | — |  |
-| [HighValenceDipoleState](../../LQG/Geometry/HighValenceDipoleState.lean) | 112 | prior |  |
-| [HighValenceFusionPaths](../../LQG/Geometry/HighValenceFusionPaths.lean) | 83 | prior |  |
-| [HighValenceHaarRank](../../LQG/Geometry/HighValenceHaarRank.lean) | 55 | prior |  |
-| [HighValenceHomSpace](../../LQG/Geometry/HighValenceHomSpace.lean) | 96 | prior |  |
-| [HighValenceMeasuredSpin](../../LQG/Geometry/HighValenceMeasuredSpin.lean) | 128 | prior |  |
-| [HighValenceMixedRank](../../LQG/Geometry/HighValenceMixedRank.lean) | 40 | prior |  |
-| [HighValencePhysicalDecomposition](../../LQG/Geometry/HighValencePhysicalDecomposition.lean) | 67 | prior |  |
-| [HighValenceRealHaar](../../LQG/Geometry/HighValenceRealHaar.lean) | 81 | prior |  |
-| [HighValenceSchurChannels](../../LQG/Geometry/HighValenceSchurChannels.lean) | 66 | prior |  |
-| [HingeDeficit](../../LQG/Geometry/HingeDeficit.lean) | 100 | prior |  |
-| [HusimiAngularInterpolation](../../LQG/Geometry/HusimiAngularInterpolation.lean) | 133 | prior |  |
-| [HusimiClosedProbeGrid](../../LQG/Geometry/HusimiClosedProbeGrid.lean) | 97 | prior |  |
-| [HusimiConicDivision](../../LQG/Geometry/HusimiConicDivision.lean) | 93 | prior |  |
-| [InterfaceCompatibility](../../LQG/Geometry/InterfaceCompatibility.lean) | 16 | prior |  |
-| [InterfaceLengthReadout](../../LQG/Geometry/InterfaceLengthReadout.lean) | 25 | prior |  |
-| [IntertwinerWeylKernel](../../LQG/Geometry/IntertwinerWeylKernel.lean) | 19 | prior |  |
-| [IsotropicDipoleCoefficients](../../LQG/Geometry/IsotropicDipoleCoefficients.lean) | 66 | prior |  |
-| [IsotropicDipoleSeparability](../../LQG/Geometry/IsotropicDipoleSeparability.lean) | 74 | prior |  |
-| [JacobiLowEnergyBarrier](../../LQG/Geometry/JacobiLowEnergyBarrier.lean) | 127 | prior |  |
-| [JacobiShapeMetric](../../LQG/Geometry/JacobiShapeMetric.lean) | 84 | prior |  |
-| [KuhnBoundaryArrival](../../LQG/Geometry/KuhnBoundaryArrival.lean) | 62 | prior |  |
-| [KuhnMatterCurvature](../../LQG/Geometry/KuhnMatterCurvature.lean) | 32 | prior |  |
-| [KuhnRVAcousticTensor](../../LQG/Geometry/KuhnRVAcousticTensor.lean) | 56 | prior |  |
-| [KuhnRVBoundaryMetric](../../LQG/Geometry/KuhnRVBoundaryMetric.lean) | 56 | prior |  |
-| [LabeledMagneticFunctional](../../LQG/Geometry/LabeledMagneticFunctional.lean) | 80 | prior |  |
-| [LabeledPauliEdges](../../LQG/Geometry/LabeledPauliEdges.lean) | 67 | prior |  |
-| [LaminatedMatterRegge](../../LQG/Geometry/LaminatedMatterRegge.lean) | 22 | prior |  |
-| [LargeFaceBetaSpectrum](../../LQG/Geometry/LargeFaceBetaSpectrum.lean) | 39 | prior |  |
-| [LargeFaceMatterReadout](../../LQG/Geometry/LargeFaceMatterReadout.lean) | 53 | prior |  |
-| [LargeFaceOscillator](../../LQG/Geometry/LargeFaceOscillator.lean) | 39 | prior |  |
-| [LegSubsetLift](../../LQG/Geometry/LegSubsetLift.lean) | 75 | prior |  |
-| [LegendreSchwingerChart](../../LQG/Geometry/LegendreSchwingerChart.lean) | 114 | prior |  |
-| [LengthReality](../../LQG/Geometry/LengthReality.lean) | 84 | prior |  |
-| [MagneticBendingPrecession](../../LQG/Geometry/MagneticBendingPrecession.lean) | 31 | prior |  |
-| [MagneticCutTransitions](../../LQG/Geometry/MagneticCutTransitions.lean) | 63 | prior |  |
-| [MagneticGramTensor](../../LQG/Geometry/MagneticGramTensor.lean) | 27 | prior |  |
-| [MagneticHaarWordJet](../../LQG/Geometry/MagneticHaarWordJet.lean) | 50 | prior |  |
-| [MagneticHalfLocalVolume](../../LQG/Geometry/MagneticHalfLocalVolume.lean) | 44 | prior |  |
-| [MagneticHusimiTomography](../../LQG/Geometry/MagneticHusimiTomography.lean) | 91 | prior |  |
-| [MagneticPathExchange](../../LQG/Geometry/MagneticPathExchange.lean) | 69 | prior |  |
-| [MarkedBondHierarchy](../../LQG/Geometry/MarkedBondHierarchy.lean) | 54 | prior |  |
-| [MarkedMagneticRead](../../LQG/Geometry/MarkedMagneticRead.lean) | 110 | prior |  |
-| [MatchedDualCurrent](../../LQG/Geometry/MatchedDualCurrent.lean) | 8 | prior |  |
-| [MatterGraspTransport](../../LQG/Geometry/MatterGraspTransport.lean) | 23 | prior |  |
-| [MatterLayerImpedance](../../LQG/Geometry/MatterLayerImpedance.lean) | 11 | prior |  |
-| [MicroscopicFaceLimit](../../LQG/Geometry/MicroscopicFaceLimit.lean) | 60 | prior |  |
-| [MinkowskiPOVMWindow](../../LQG/Geometry/MinkowskiPOVMWindow.lean) | 21 | prior |  |
-| [MirrorHaarGeometry](../../LQG/Geometry/MirrorHaarGeometry.lean) | 60 | prior |  |
-| [MirrorProductEnvelope](../../LQG/Geometry/MirrorProductEnvelope.lean) | 107 | prior |  |
-| [MixedGaussRowSquare](../../LQG/Geometry/MixedGaussRowSquare.lean) | 58 | prior |  |
-| [MixedGaussVolumeRegister](../../LQG/Geometry/MixedGaussVolumeRegister.lean) | 67 | prior |  |
-| [MixedLegMagneticCasimir](../../LQG/Geometry/MixedLegMagneticCasimir.lean) | 39 | prior |  |
-| [MixedRSScalar](../../LQG/Geometry/MixedRSScalar.lean) | 22 | prior |  |
-| [MixedTripleMagneticArms](../../LQG/Geometry/MixedTripleMagneticArms.lean) | 36 | prior |  |
-| [MixedTripleMagneticCube](../../LQG/Geometry/MixedTripleMagneticCube.lean) | 58 | prior |  |
-| [MixedValenceMatterClock](../../LQG/Geometry/MixedValenceMatterClock.lean) | 16 | prior |  |
-| [MixedVolumePairDifference](../../LQG/Geometry/MixedVolumePairDifference.lean) | 42 | prior |  |
-| [NamedHeavyGaussWard](../../LQG/Geometry/NamedHeavyGaussWard.lean) | 54 | prior |  |
-| [NamedHeavyPairAction](../../LQG/Geometry/NamedHeavyPairAction.lean) | 46 | prior |  |
-| [NamedMagneticPauli](../../LQG/Geometry/NamedMagneticPauli.lean) | 67 | prior |  |
-| [NamedMixedSquare](../../LQG/Geometry/NamedMixedSquare.lean) | 49 | prior |  |
-| [NewtonSpectralInversion](../../LQG/Geometry/NewtonSpectralInversion.lean) | 93 | prior |  |
-| [NondegenerateCoherentTetra](../../LQG/Geometry/NondegenerateCoherentTetra.lean) | 112 | prior |  |
-| [ObservableMarkedPaths](../../LQG/Geometry/ObservableMarkedPaths.lean) | 73 | prior |  |
-| [OddMagneticVolterra](../../LQG/Geometry/OddMagneticVolterra.lean) | 35 | prior |  |
-| [OneHalfHeronReadout](../../LQG/Geometry/OneHalfHeronReadout.lean) | 75 | prior |  |
-| [OneHalfMeasuredVolume](../../LQG/Geometry/OneHalfMeasuredVolume.lean) | 21 | prior |  |
-| [OrderedCircuitEnergy](../../LQG/Geometry/OrderedCircuitEnergy.lean) | 75 | prior |  |
-| [OrderedPairDispersion](../../LQG/Geometry/OrderedPairDispersion.lean) | 32 | prior |  |
-| [OrientedFluxContractions](../../LQG/Geometry/OrientedFluxContractions.lean) | 42 | prior |  |
-| [OrientedShapeCommutator](../../LQG/Geometry/OrientedShapeCommutator.lean) | 109 | prior |  |
-| [OrientedTripleIncidence](../../LQG/Geometry/OrientedTripleIncidence.lean) | 66 | prior |  |
-| [OrientedVertex](../../LQG/Geometry/OrientedVertex.lean) | 124 | prior |  |
-| [PacketRelabeling](../../LQG/Geometry/PacketRelabeling.lean) | 73 | prior |  |
-| [PairPairMagneticMoment](../../LQG/Geometry/PairPairMagneticMoment.lean) | 49 | prior |  |
-| [PairedClassicalShape](../../LQG/Geometry/PairedClassicalShape.lean) | 114 | prior |  |
-| [PairedCoherentRank](../../LQG/Geometry/PairedCoherentRank.lean) | 81 | prior |  |
-| [PairedContinuantBudget](../../LQG/Geometry/PairedContinuantBudget.lean) | 73 | prior |  |
-| [PairedGapFactors](../../LQG/Geometry/PairedGapFactors.lean) | 81 | prior |  |
-| [PairedInverseBudget](../../LQG/Geometry/PairedInverseBudget.lean) | 139 | prior |  |
-| [PairedInverseTransfer](../../LQG/Geometry/PairedInverseTransfer.lean) | 123 | prior |  |
-| [PairedLargePartner](../../LQG/Geometry/PairedLargePartner.lean) | 74 | prior |  |
-| [PairedMonomialTransfers](../../LQG/Geometry/PairedMonomialTransfers.lean) | 57 | prior |  |
-| [PairedOppositeAngle](../../LQG/Geometry/PairedOppositeAngle.lean) | 31 | prior |  |
-| [PairedPhysicalGap](../../LQG/Geometry/PairedPhysicalGap.lean) | 96 | prior |  |
-| [PairedPhysicalTransfer](../../LQG/Geometry/PairedPhysicalTransfer.lean) | 53 | prior |  |
-| [PairedSpectralParity](../../LQG/Geometry/PairedSpectralParity.lean) | 61 | prior |  |
-| [PairedSpinHaarSpan](../../LQG/Geometry/PairedSpinHaarSpan.lean) | 66 | prior |  |
-| [PairedSpinorLift](../../LQG/Geometry/PairedSpinorLift.lean) | 66 | prior |  |
-| [PairedVolumeColumns](../../LQG/Geometry/PairedVolumeColumns.lean) | 70 | prior |  |
-| [PairedVolumeFluctuation](../../LQG/Geometry/PairedVolumeFluctuation.lean) | 63 | prior |  |
-| [PairedVolumeMetric](../../LQG/Geometry/PairedVolumeMetric.lean) | 56 | prior |  |
-| [PairedVolumeSpectralReadout](../../LQG/Geometry/PairedVolumeSpectralReadout.lean) | 72 | prior |  |
-| [PairedVolumeTrace](../../LQG/Geometry/PairedVolumeTrace.lean) | 57 | prior |  |
-| [PauliGrasp](../../LQG/Geometry/PauliGrasp.lean) | 53 | prior |  |
-| [PhysicalGaussVolumeKernel](../../LQG/Geometry/PhysicalGaussVolumeKernel.lean) | 70 | prior |  |
-| [PhysicalGraspCasimir](../../LQG/Geometry/PhysicalGraspCasimir.lean) | 57 | prior |  |
-| [PhysicalPauliPermutations](../../LQG/Geometry/PhysicalPauliPermutations.lean) | 68 | prior |  |
-| [PhysicalPositiveVolumeMultiplicity](../../LQG/Geometry/PhysicalPositiveVolumeMultiplicity.lean) | 91 | prior |  |
-| [PhysicalSignedVolumeRank](../../LQG/Geometry/PhysicalSignedVolumeRank.lean) | 49 | prior |  |
-| [PhysicalVolumeFourthPower](../../LQG/Geometry/PhysicalVolumeFourthPower.lean) | 57 | prior |  |
-| [PlanarVolumeRank](../../LQG/Geometry/PlanarVolumeRank.lean) | 16 | prior |  |
-| [PolyhedralMetricReconstruction](../../LQG/Geometry/PolyhedralMetricReconstruction.lean) | 18 | prior |  |
-| [PolyhedronAxialCharacter](../../LQG/Geometry/PolyhedronAxialCharacter.lean) | 57 | prior |  |
-| [PolyhedronVolumeFlow](../../LQG/Geometry/PolyhedronVolumeFlow.lean) | 15 | prior |  |
-| [PortShapeTransfer](../../LQG/Geometry/PortShapeTransfer.lean) | 29 | prior |  |
-| [PrismDarkSectorWindow](../../LQG/Geometry/PrismDarkSectorWindow.lean) | 32 | prior |  |
-| [PrismDoubleArcsine](../../LQG/Geometry/PrismDoubleArcsine.lean) | 23 | prior |  |
-| [PrismVolumeParityIndex](../../LQG/Geometry/PrismVolumeParityIndex.lean) | 31 | prior |  |
-| [PrivateTetraVolumeSkeleton](../../LQG/Geometry/PrivateTetraVolumeSkeleton.lean) | 17 | prior |  |
-| [ProjectedBornHalf](../../LQG/Geometry/ProjectedBornHalf.lean) | 148 | prior |  |
-| [ProjectedGraspHalf](../../LQG/Geometry/ProjectedGraspHalf.lean) | 149 | prior |  |
-| [ProjectedLocalReadout](../../LQG/Geometry/ProjectedLocalReadout.lean) | 87 | prior |  |
-| [ProjectionProbeKernels](../../LQG/Geometry/ProjectionProbeKernels.lean) | 42 | prior |  |
-| [ProjectionReflectionDet](../../LQG/Geometry/ProjectionReflectionDet.lean) | 43 | prior |  |
-| [QSDArcHaarMetric](../../LQG/Geometry/QSDArcHaarMetric.lean) | 20 | prior |  |
-| [QSDArcParentPeeling](../../LQG/Geometry/QSDArcParentPeeling.lean) | 105 | prior |  |
-| [QSDClosedReggeBianchi](../../LQG/Geometry/QSDClosedReggeBianchi.lean) | 72 | prior |  |
-| [QSDClosedShapeStrength](../../LQG/Geometry/QSDClosedShapeStrength.lean) | 17 | prior |  |
-| [QSDCorrelatedRefinementVolume](../../LQG/Geometry/QSDCorrelatedRefinementVolume.lean) | 80 | prior |  |
-| [QSDCycleWard](../../LQG/Geometry/QSDCycleWard.lean) | 27 | prior |  |
-| [QSDDustFiniteTowerIsolation](../../LQG/Geometry/QSDDustFiniteTowerIsolation.lean) | 42 | prior |  |
-| [QSDDustGrowingOrderedLoop](../../LQG/Geometry/QSDDustGrowingOrderedLoop.lean) | 32 | prior |  |
-| [QSDDustJointAreaVelocityGap](../../LQG/Geometry/QSDDustJointAreaVelocityGap.lean) | 39 | prior |  |
-| [QSDDustMetricVelocityVariance](../../LQG/Geometry/QSDDustMetricVelocityVariance.lean) | 30 | prior |  |
-| [QSDExactHalfBranch](../../LQG/Geometry/QSDExactHalfBranch.lean) | 11 | prior |  |
-| [QSDExtendedCofactor](../../LQG/Geometry/QSDExtendedCofactor.lean) | 9 | prior |  |
-| [QSDFiberVolumeMoments](../../LQG/Geometry/QSDFiberVolumeMoments.lean) | 36 | prior |  |
-| [QSDGenericValenceGradient](../../LQG/Geometry/QSDGenericValenceGradient.lean) | 70 | prior |  |
-| [QSDGenericValenceParity](../../LQG/Geometry/QSDGenericValenceParity.lean) | 149 | prior |  |
-| [QSDGowdyDyadicChargeRefinement](../../LQG/Geometry/QSDGowdyDyadicChargeRefinement.lean) | 68 | current |  |
-| [QSDGowdyPhysicalFluctuationKernel](../../LQG/Geometry/QSDGowdyPhysicalFluctuationKernel.lean) | 62 | current |  |
-| [QSDGowdyVacuumSpinFilter](../../LQG/Geometry/QSDGowdyVacuumSpinFilter.lean) | 51 | current |  |
-| [QSDHyperbolicVacuumTwist](../../LQG/Geometry/QSDHyperbolicVacuumTwist.lean) | 22 | prior |  |
-| [QSDIntrinsicArcAddresses](../../LQG/Geometry/QSDIntrinsicArcAddresses.lean) | 56 | prior |  |
-| [QSDIsometricPhysicalLift](../../LQG/Geometry/QSDIsometricPhysicalLift.lean) | 12 | prior |  |
-| [QSDKleinJointRetuning](../../LQG/Geometry/QSDKleinJointRetuning.lean) | 60 | prior |  |
-| [QSDLevelOneFiber](../../LQG/Geometry/QSDLevelOneFiber.lean) | 9 | prior |  |
-| [QSDMasterALMExactVertexProduct](../../LQG/Geometry/QSDMasterALMExactVertexProduct.lean) | 34 | prior |  |
-| [QSDMasterALMInvariantIntegerSector](../../LQG/Geometry/QSDMasterALMInvariantIntegerSector.lean) | 50 | prior |  |
-| [QSDMasterALMLinkRetargetFirstJet](../../LQG/Geometry/QSDMasterALMLinkRetargetFirstJet.lean) | 27 | prior |  |
-| [QSDMasterALMMacroLinkWedge](../../LQG/Geometry/QSDMasterALMMacroLinkWedge.lean) | 33 | prior |  |
-| [QSDMasterALMNonlocalLinkPhaseClock](../../LQG/Geometry/QSDMasterALMNonlocalLinkPhaseClock.lean) | 37 | prior |  |
-| [QSDMasterALMOptionalWedgeRate](../../LQG/Geometry/QSDMasterALMOptionalWedgeRate.lean) | 26 | prior |  |
-| [QSDMasterALMRetargetFiniteClock](../../LQG/Geometry/QSDMasterALMRetargetFiniteClock.lean) | 33 | prior |  |
-| [QSDMasterALMScaledMetricStationarity](../../LQG/Geometry/QSDMasterALMScaledMetricStationarity.lean) | 20 | prior |  |
-| [QSDMasterAlternatingSeed](../../LQG/Geometry/QSDMasterAlternatingSeed.lean) | 136 | prior |  |
-| [QSDMasterDensityMismatch](../../LQG/Geometry/QSDMasterDensityMismatch.lean) | 21 | prior |  |
-| [QSDMasterJointMinors](../../LQG/Geometry/QSDMasterJointMinors.lean) | 94 | prior |  |
-| [QSDMasterMagneticJets](../../LQG/Geometry/QSDMasterMagneticJets.lean) | 67 | prior |  |
-| [QSDMasterMetricPreservingLinkInsertion](../../LQG/Geometry/QSDMasterMetricPreservingLinkInsertion.lean) | 37 | prior |  |
-| [QSDMasterRegularScale](../../LQG/Geometry/QSDMasterRegularScale.lean) | 35 | prior |  |
-| [QSDMasterSeparatedMoments](../../LQG/Geometry/QSDMasterSeparatedMoments.lean) | 45 | prior |  |
-| [QSDMasterSpectralColumns](../../LQG/Geometry/QSDMasterSpectralColumns.lean) | 44 | prior |  |
-| [QSDMasterTransferDominance](../../LQG/Geometry/QSDMasterTransferDominance.lean) | 20 | prior |  |
-| [QSDMasterTransportCoherenceWitness](../../LQG/Geometry/QSDMasterTransportCoherenceWitness.lean) | 30 | prior |  |
-| [QSDMasterTransportFixedColorBell](../../LQG/Geometry/QSDMasterTransportFixedColorBell.lean) | 36 | prior |  |
-| [QSDMasterTransportImperfectMatch](../../LQG/Geometry/QSDMasterTransportImperfectMatch.lean) | 25 | prior |  |
-| [QSDMasterVisibleFluxMatrix](../../LQG/Geometry/QSDMasterVisibleFluxMatrix.lean) | 32 | prior |  |
-| [QSDMetricPhaseRefinement](../../LQG/Geometry/QSDMetricPhaseRefinement.lean) | 37 | prior |  |
-| [QSDMilneBulkHeatSpectrum](../../LQG/Geometry/QSDMilneBulkHeatSpectrum.lean) | 99 | current |  |
-| [QSDMilneDustSlope](../../LQG/Geometry/QSDMilneDustSlope.lean) | 28 | prior |  |
-| [QSDMilneMeasuredDistance](../../LQG/Geometry/QSDMilneMeasuredDistance.lean) | 125 | current |  |
-| [QSDMixedLeftSolution](../../LQG/Geometry/QSDMixedLeftSolution.lean) | 14 | prior |  |
-| [QSDMultiReadoutRetune](../../LQG/Geometry/QSDMultiReadoutRetune.lean) | 56 | prior |  |
-| [QSDNestedBranchBounds](../../LQG/Geometry/QSDNestedBranchBounds.lean) | 10 | prior |  |
-| [QSDOverlappingWilsonComposition](../../LQG/Geometry/QSDOverlappingWilsonComposition.lean) | 53 | prior |  |
-| [QSDPellAreaGap](../../LQG/Geometry/QSDPellAreaGap.lean) | 87 | prior |  |
-| [QSDPhasePhysicalRefinement](../../LQG/Geometry/QSDPhasePhysicalRefinement.lean) | 57 | prior |  |
-| [QSDPhysicalCompositeCutoff](../../LQG/Geometry/QSDPhysicalCompositeCutoff.lean) | 42 | prior |  |
-| [QSDPhysicalGraphTransportClosure](../../LQG/Geometry/QSDPhysicalGraphTransportClosure.lean) | 46 | prior |  |
-| [QSDPhysicalReggeTwist](../../LQG/Geometry/QSDPhysicalReggeTwist.lean) | 43 | prior |  |
-| [QSDPhysicalVolumeWilsonDomain](../../LQG/Geometry/QSDPhysicalVolumeWilsonDomain.lean) | 44 | prior |  |
-| [QSDPhysicalWilsonBracketSpectrum](../../LQG/Geometry/QSDPhysicalWilsonBracketSpectrum.lean) | 40 | prior |  |
-| [QSDPhysicalWilsonColorTransfer](../../LQG/Geometry/QSDPhysicalWilsonColorTransfer.lean) | 84 | prior |  |
-| [QSDRefinedPhysicalGeometry](../../LQG/Geometry/QSDRefinedPhysicalGeometry.lean) | 107 | prior |  |
-| [QSDRefinementColorBands](../../LQG/Geometry/QSDRefinementColorBands.lean) | 36 | prior |  |
-| [QSDRefinementVolumeGap](../../LQG/Geometry/QSDRefinementVolumeGap.lean) | 40 | prior |  |
-| [QSDReggeTriangleCurvature](../../LQG/Geometry/QSDReggeTriangleCurvature.lean) | 50 | prior |  |
-| [QSDRegularTetraDustMetric](../../LQG/Geometry/QSDRegularTetraDustMetric.lean) | 72 | prior |  |
-| [QSDScalarArcHaar](../../LQG/Geometry/QSDScalarArcHaar.lean) | 9 | prior |  |
-| [QSDScalarLoopShapeRank](../../LQG/Geometry/QSDScalarLoopShapeRank.lean) | 40 | prior |  |
-| [QSDSharedVertexHabitat](../../LQG/Geometry/QSDSharedVertexHabitat.lean) | 58 | prior |  |
-| [QSDSpecialLoopVolumeSlope](../../LQG/Geometry/QSDSpecialLoopVolumeSlope.lean) | 40 | prior |  |
-| [QSDStellarPhysicalRefinement](../../LQG/Geometry/QSDStellarPhysicalRefinement.lean) | 58 | prior |  |
-| [QSDTransportedBoundaryRefinement](../../LQG/Geometry/QSDTransportedBoundaryRefinement.lean) | 51 | prior |  |
-| [QSDUnequalWilsonCycleComposition](../../LQG/Geometry/QSDUnequalWilsonCycleComposition.lean) | 44 | prior |  |
-| [QSDVacuumRoundClockConstraint](../../LQG/Geometry/QSDVacuumRoundClockConstraint.lean) | 40 | prior |  |
-| [QSDValenceFiveJointRank](../../LQG/Geometry/QSDValenceFiveJointRank.lean) | 78 | prior |  |
-| [QSDValenceFiveOrientation](../../LQG/Geometry/QSDValenceFiveOrientation.lean) | 53 | prior |  |
-| [QSDVertexAreaPolarization](../../LQG/Geometry/QSDVertexAreaPolarization.lean) | 47 | prior |  |
-| [QuantumTetraGram](../../LQG/Geometry/QuantumTetraGram.lean) | 12 | prior |  |
-| [RVAdaptiveMeshWeight](../../LQG/Geometry/RVAdaptiveMeshWeight.lean) | 19 | prior |  |
-| [RVCorrelatedVolumeReadout](../../LQG/Geometry/RVCorrelatedVolumeReadout.lean) | 20 | prior |  |
-| [RayMultiplicity](../../LQG/Geometry/RayMultiplicity.lean) | 123 | prior |  |
-| [RealBarberoSpinReadout](../../LQG/Geometry/RealBarberoSpinReadout.lean) | 16 | prior |  |
-| [ReggeBoundaryPhase](../../LQG/Geometry/ReggeBoundaryPhase.lean) | 15 | prior |  |
-| [ReggeInterfaceReflection](../../LQG/Geometry/ReggeInterfaceReflection.lean) | 20 | prior |  |
-| [ReggeNetworkNoise](../../LQG/Geometry/ReggeNetworkNoise.lean) | 15 | prior |  |
-| [ReggeWilsonHinge](../../LQG/Geometry/ReggeWilsonHinge.lean) | 22 | prior |  |
-| [RegularBianchiNoise](../../LQG/Geometry/RegularBianchiNoise.lean) | 53 | prior |  |
-| [RegularShapeCovariance](../../LQG/Geometry/RegularShapeCovariance.lean) | 107 | prior |  |
-| [RegularTetrahedralEdge](../../LQG/Geometry/RegularTetrahedralEdge.lean) | 95 | prior |  |
-| [ReindexedIntertwiner](../../LQG/Geometry/ReindexedIntertwiner.lean) | 82 | prior |  |
-| [SaturatedHaarRay](../../LQG/Geometry/SaturatedHaarRay.lean) | 124 | prior |  |
-| [ScherkVacuumOrbit](../../LQG/Geometry/ScherkVacuumOrbit.lean) | 22 | prior |  |
-| [SchwingerFockAdjoint](../../LQG/Geometry/SchwingerFockAdjoint.lean) | 89 | prior |  |
-| [SchwingerHighestNorm](../../LQG/Geometry/SchwingerHighestNorm.lean) | 86 | prior |  |
-| [SchwingerPairHighest](../../LQG/Geometry/SchwingerPairHighest.lean) | 60 | prior |  |
-| [SchwingerShapeReduction](../../LQG/Geometry/SchwingerShapeReduction.lean) | 56 | prior |  |
-| [ShapeCrossRatioInterpolation](../../LQG/Geometry/ShapeCrossRatioInterpolation.lean) | 88 | prior |  |
-| [ShapeParityDoublets](../../LQG/Geometry/ShapeParityDoublets.lean) | 48 | prior |  |
-| [ShapePolynomialUniqueness](../../LQG/Geometry/ShapePolynomialUniqueness.lean) | 97 | prior |  |
-| [SimplexFlatVertex](../../LQG/Geometry/SimplexFlatVertex.lean) | 21 | prior |  |
-| [SimplexMetricSpectrum](../../LQG/Geometry/SimplexMetricSpectrum.lean) | 26 | current |  |
-| [SingleFaceAxialGap](../../LQG/Geometry/SingleFaceAxialGap.lean) | 29 | prior |  |
-| [SingleFaceMetricTrine](../../LQG/Geometry/SingleFaceMetricTrine.lean) | 22 | prior |  |
-| [SingleFaceNondegenerateOrbit](../../LQG/Geometry/SingleFaceNondegenerateOrbit.lean) | 49 | prior |  |
-| [SingleFaceWilsonHistogram](../../LQG/Geometry/SingleFaceWilsonHistogram.lean) | 28 | prior |  |
-| [SingleFaceWilsonInversion](../../LQG/Geometry/SingleFaceWilsonInversion.lean) | 46 | prior |  |
-| [SingleFaceWilsonMixing](../../LQG/Geometry/SingleFaceWilsonMixing.lean) | 29 | prior |  |
-| [SingletEdgeDeletion](../../LQG/Geometry/SingletEdgeDeletion.lean) | 74 | prior |  |
-| [SingletKernel](../../LQG/Geometry/SingletKernel.lean) | 52 | prior |  |
-| [SingletPairVolumeResponse](../../LQG/Geometry/SingletPairVolumeResponse.lean) | 43 | prior |  |
-| [SingletPairVolumeWitness](../../LQG/Geometry/SingletPairVolumeWitness.lean) | 26 | prior |  |
-| [SixRayVolumeReadout](../../LQG/Geometry/SixRayVolumeReadout.lean) | 37 | prior |  |
-| [SmoothGraphHHHStructureStability](../../LQG/Geometry/SmoothGraphHHHStructureStability.lean) | 45 | prior |  |
-| [SpinCasimir](../../LQG/Geometry/SpinCasimir.lean) | 60 | prior |  |
-| [SpinCoherentFluctuations](../../LQG/Geometry/SpinCoherentFluctuations.lean) | 102 | prior |  |
-| [SpinCoherentProduct](../../LQG/Geometry/SpinCoherentProduct.lean) | 121 | prior |  |
-| [SpinDual](../../LQG/Geometry/SpinDual.lean) | 58 | prior |  |
-| [SpinOneCartesianGauss](../../LQG/Geometry/SpinOneCartesianGauss.lean) | 97 | prior |  |
-| [SpinOneHiddenHandedness](../../LQG/Geometry/SpinOneHiddenHandedness.lean) | 55 | prior |  |
-| [SpinOneShapeAlgebra](../../LQG/Geometry/SpinOneShapeAlgebra.lean) | 78 | prior |  |
-| [SpinOneShapeOperators](../../LQG/Geometry/SpinOneShapeOperators.lean) | 91 | prior |  |
-| [SpinOneShapeReadout](../../LQG/Geometry/SpinOneShapeReadout.lean) | 74 | prior |  |
-| [SpinOneShapeTomography](../../LQG/Geometry/SpinOneShapeTomography.lean) | 90 | prior |  |
-| [SpinOneSingletSpace](../../LQG/Geometry/SpinOneSingletSpace.lean) | 158 | prior |  |
-| [SpinParity](../../LQG/Geometry/SpinParity.lean) | 84 | prior |  |
-| [SpinParityProbabilities](../../LQG/Geometry/SpinParityProbabilities.lean) | 74 | prior |  |
-| [SpinorialLinkStar](../../LQG/Geometry/SpinorialLinkStar.lean) | 23 | prior |  |
-| [SubsetFluxCasimir](../../LQG/Geometry/SubsetFluxCasimir.lean) | 64 | prior |  |
-| [SurfaceAreaFusion](../../LQG/Geometry/SurfaceAreaFusion.lean) | 37 | prior |  |
-| [TangentDependenceReadout](../../LQG/Geometry/TangentDependenceReadout.lean) | 36 | prior |  |
-| [TetraBesselClosure](../../LQG/Geometry/TetraBesselClosure.lean) | 111 | prior |  |
-| [TetraChiralSelection](../../LQG/Geometry/TetraChiralSelection.lean) | 82 | prior |  |
-| [TetraDipoleJointReadout](../../LQG/Geometry/TetraDipoleJointReadout.lean) | 76 | prior |  |
-| [TetraEnergyWindow](../../LQG/Geometry/TetraEnergyWindow.lean) | 32 | prior |  |
-| [TetraGrasp](../../LQG/Geometry/TetraGrasp.lean) | 53 | prior |  |
-| [TetraMatterTransfer](../../LQG/Geometry/TetraMatterTransfer.lean) | 30 | prior |  |
-| [TetraOrderedProducts](../../LQG/Geometry/TetraOrderedProducts.lean) | 63 | prior |  |
-| [TetraShapeMagnetic](../../LQG/Geometry/TetraShapeMagnetic.lean) | 56 | prior |  |
-| [TetraShapePolarization](../../LQG/Geometry/TetraShapePolarization.lean) | 85 | prior |  |
-| [TetraShapeRealization](../../LQG/Geometry/TetraShapeRealization.lean) | 86 | prior |  |
-| [TetraShapeTomography](../../LQG/Geometry/TetraShapeTomography.lean) | 109 | prior |  |
-| [TetraShapeUncertainty](../../LQG/Geometry/TetraShapeUncertainty.lean) | 66 | prior |  |
-| [TetraVolumeResponse](../../LQG/Geometry/TetraVolumeResponse.lean) | 27 | prior |  |
-| [ThreeThreeBareSpectrum](../../LQG/Geometry/ThreeThreeBareSpectrum.lean) | 20 | prior |  |
-| [ThreeThreeSpinShell](../../LQG/Geometry/ThreeThreeSpinShell.lean) | 20 | prior |  |
-| [TreeBendingReadout](../../LQG/Geometry/TreeBendingReadout.lean) | 18 | prior |  |
-| [TriangleCongruence](../../LQG/Geometry/TriangleCongruence.lean) | 95 | prior |  |
-| [TriplePairCounting](../../LQG/Geometry/TriplePairCounting.lean) | 48 | prior |  |
-| [TwoBundleFluxMoments](../../LQG/Geometry/TwoBundleFluxMoments.lean) | 93 | prior |  |
-| [TwoBundleFluxNoise](../../LQG/Geometry/TwoBundleFluxNoise.lean) | 105 | prior |  |
-| [TwoBundleMatchingCounts](../../LQG/Geometry/TwoBundleMatchingCounts.lean) | 68 | prior |  |
-| [TwoRayCoherentIntertwiner](../../LQG/Geometry/TwoRayCoherentIntertwiner.lean) | 79 | prior |  |
-| [UnclampedPositiveFrame](../../LQG/Geometry/UnclampedPositiveFrame.lean) | 20 | prior |  |
-| [UnequalBidiagonalGrasps](../../LQG/Geometry/UnequalBidiagonalGrasps.lean) | 61 | prior |  |
-| [UnequalCurvatureQubit](../../LQG/Geometry/UnequalCurvatureQubit.lean) | 17 | prior |  |
-| [UnequalCutIdentification](../../LQG/Geometry/UnequalCutIdentification.lean) | 38 | prior |  |
-| [UnequalHeronCoordinates](../../LQG/Geometry/UnequalHeronCoordinates.lean) | 79 | prior |  |
-| [UnequalJacobiCrossing](../../LQG/Geometry/UnequalJacobiCrossing.lean) | 94 | prior |  |
-| [UnequalJacobiWaves](../../LQG/Geometry/UnequalJacobiWaves.lean) | 73 | prior |  |
-| [UnequalLeadingLink](../../LQG/Geometry/UnequalLeadingLink.lean) | 99 | prior |  |
-| [UnequalMagneticPackets](../../LQG/Geometry/UnequalMagneticPackets.lean) | 93 | prior |  |
-| [UnequalMagneticVolumeGap](../../LQG/Geometry/UnequalMagneticVolumeGap.lean) | 93 | prior |  |
-| [UnequalMeasuredChart](../../LQG/Geometry/UnequalMeasuredChart.lean) | 67 | prior |  |
-| [UnequalPhysicalContraction](../../LQG/Geometry/UnequalPhysicalContraction.lean) | 81 | prior |  |
-| [UnequalRacahBand](../../LQG/Geometry/UnequalRacahBand.lean) | 59 | prior |  |
-| [UnequalRacahCoefficients](../../LQG/Geometry/UnequalRacahCoefficients.lean) | 28 | prior |  |
-| [UnequalShapeEnvelope](../../LQG/Geometry/UnequalShapeEnvelope.lean) | 84 | prior |  |
-| [UnequalShapeGram](../../LQG/Geometry/UnequalShapeGram.lean) | 87 | prior |  |
-| [UnequalShapeWitness](../../LQG/Geometry/UnequalShapeWitness.lean) | 80 | prior |  |
-| [UnequalVolumeColumns](../../LQG/Geometry/UnequalVolumeColumns.lean) | 83 | prior |  |
-| [VertexAreaAdmissible](../../LQG/Geometry/VertexAreaAdmissible.lean) | 60 | prior |  |
-| [VertexAreaExactSupport](../../LQG/Geometry/VertexAreaExactSupport.lean) | 84 | prior |  |
-| [VertexAreaGap](../../LQG/Geometry/VertexAreaGap.lean) | 57 | prior |  |
-| [VertexAreaGapSharp](../../LQG/Geometry/VertexAreaGapSharp.lean) | 56 | prior |  |
-| [VertexAreaGeneral](../../LQG/Geometry/VertexAreaGeneral.lean) | 186 | prior |  |
-| [VertexAreaMultiplicity](../../LQG/Geometry/VertexAreaMultiplicity.lean) | 93 | prior |  |
-| [VertexGaugeFlow](../../LQG/Geometry/VertexGaugeFlow.lean) | 149 | prior |  |
-| [VertexGaugeGeometry](../../LQG/Geometry/VertexGaugeGeometry.lean) | 137 | prior |  |
-| [VertexJointAreaSpectrum](../../LQG/Geometry/VertexJointAreaSpectrum.lean) | 90 | prior |  |
-| [VertexJointCharacter](../../LQG/Geometry/VertexJointCharacter.lean) | 68 | prior |  |
-| [VertexJointGaussRank](../../LQG/Geometry/VertexJointGaussRank.lean) | 84 | prior |  |
-| [VertexMetricTube](../../LQG/Geometry/VertexMetricTube.lean) | 21 | prior |  |
-| [VertexPartitionProjectors](../../LQG/Geometry/VertexPartitionProjectors.lean) | 91 | prior |  |
-| [VertexPartitionTensor](../../LQG/Geometry/VertexPartitionTensor.lean) | 78 | prior |  |
-| [VertexSectorFilter](../../LQG/Geometry/VertexSectorFilter.lean) | 21 | prior |  |
-| [VertexSideSpectrum](../../LQG/Geometry/VertexSideSpectrum.lean) | 88 | prior |  |
-| [VolumeAngleConcentration](../../LQG/Geometry/VolumeAngleConcentration.lean) | 104 | prior |  |
-| [VolumeClassicalEnvelope](../../LQG/Geometry/VolumeClassicalEnvelope.lean) | 60 | prior |  |
-| [VolumeDiscreteCrest](../../LQG/Geometry/VolumeDiscreteCrest.lean) | 109 | prior |  |
-| [VolumeEdgeLimit](../../LQG/Geometry/VolumeEdgeLimit.lean) | 82 | prior |  |
-| [VolumeEdgeRigidity](../../LQG/Geometry/VolumeEdgeRigidity.lean) | 95 | prior |  |
-| [VolumeEigenChannel](../../LQG/Geometry/VolumeEigenChannel.lean) | 89 | prior |  |
-| [VolumeEigenWeights](../../LQG/Geometry/VolumeEigenWeights.lean) | 70 | prior |  |
-| [VolumeInsertionTomography](../../LQG/Geometry/VolumeInsertionTomography.lean) | 18 | prior |  |
-| [VolumeRayleighForm](../../LQG/Geometry/VolumeRayleighForm.lean) | 74 | prior |  |
-| [VolumeSexticDirections](../../LQG/Geometry/VolumeSexticDirections.lean) | 18 | prior |  |
-| [VolumeSharpEdge](../../LQG/Geometry/VolumeSharpEdge.lean) | 111 | prior |  |
-| [VolumeSpectralPolynomials](../../LQG/Geometry/VolumeSpectralPolynomials.lean) | 64 | prior |  |
-| [VolumeWindowAccuracy](../../LQG/Geometry/VolumeWindowAccuracy.lean) | 64 | prior |  |
-| [VolumeWindowTrials](../../LQG/Geometry/VolumeWindowTrials.lean) | 87 | prior |  |
-| [WeaveSpectralEscape](../../LQG/Geometry/WeaveSpectralEscape.lean) | 14 | prior |  |
-| [WedgeFlux](../../LQG/Geometry/WedgeFlux.lean) | 80 | prior |  |
-| [WeightedTripleIncidence](../../LQG/Geometry/WeightedTripleIncidence.lean) | 44 | prior |  |
-| [WilsonAreaClosure](../../LQG/Geometry/WilsonAreaClosure.lean) | 16 | prior |  |
-| [WilsonSpinResolution](../../LQG/Geometry/WilsonSpinResolution.lean) | 20 | prior |  |
-| [WilsonVolumePulseFrame](../../LQG/Geometry/WilsonVolumePulseFrame.lean) | 22 | prior |  |
-| [WindingRotorLadder](../../LQG/Geometry/WindingRotorLadder.lean) | 42 | prior |  |
-| [ZeroSpinAreaConsistency](../../LQG/Geometry/ZeroSpinAreaConsistency.lean) | 51 | — |  |
-| [ZeroSpinHaarConsistency](../../LQG/Geometry/ZeroSpinHaarConsistency.lean) | 45 | — |  |
-| [ZeroSpinLeg](../../LQG/Geometry/ZeroSpinLeg.lean) | 89 | — |  |
-| [ZeroSpinVolumeConsistency](../../LQG/Geometry/ZeroSpinVolumeConsistency.lean) | 87 | — |  |
+| Module | Lines | CP18 | Local | 05:40 |
+|---|---:|---|---|---|
+| [ALBrightnessPrism](../../LQG/Geometry/ALBrightnessPrism.lean) | 17 | prior |  |  |
+| [ALCornerCut](../../LQG/Geometry/ALCornerCut.lean) | 16 | prior |  |  |
+| [ALDegeneracy](../../LQG/Geometry/ALDegeneracy.lean) | 64 | prior |  |  |
+| [ALFinite](../../LQG/Geometry/ALFinite.lean) | 126 | prior |  |  |
+| [ALGauss](../../LQG/Geometry/ALGauss.lean) | 57 | prior |  |  |
+| [ALM2015AnalyticRayGraphRigidity](../../LQG/Geometry/ALM2015AnalyticRayGraphRigidity.lean) | 286 | prior |  |  |
+| [ALM2015ArbitraryLoopVolumeBlocks](../../LQG/Geometry/ALM2015ArbitraryLoopVolumeBlocks.lean) | 202 | prior |  |  |
+| [ALM2015BoundaryRenormalizationObstruction](../../LQG/Geometry/ALM2015BoundaryRenormalizationObstruction.lean) | 64 | prior |  |  |
+| [ALM2015CollectiveSpinAngularOverlap](../../LQG/Geometry/ALM2015CollectiveSpinAngularOverlap.lean) | 45 | prior |  |  |
+| [ALM2015CollectiveSpinChannelData](../../LQG/Geometry/ALM2015CollectiveSpinChannelData.lean) | 25 | prior |  |  |
+| [ALM2015CollectiveSpinChannels0](../../LQG/Geometry/ALM2015CollectiveSpinChannels0.lean) | 7 | prior |  |  |
+| [ALM2015CollectiveSpinChannels1](../../LQG/Geometry/ALM2015CollectiveSpinChannels1.lean) | 7 | prior |  |  |
+| [ALM2015CollectiveSpinChannels4](../../LQG/Geometry/ALM2015CollectiveSpinChannels4.lean) | 7 | prior |  |  |
+| [ALM2015CollectiveSpinChannels5](../../LQG/Geometry/ALM2015CollectiveSpinChannels5.lean) | 7 | prior |  |  |
+| [ALM2015CollectiveSpinCubic0](../../LQG/Geometry/ALM2015CollectiveSpinCubic0.lean) | 7 | prior |  |  |
+| [ALM2015CollectiveSpinCubic1](../../LQG/Geometry/ALM2015CollectiveSpinCubic1.lean) | 19 | prior |  |  |
+| [ALM2015CollectiveSpinCubic2](../../LQG/Geometry/ALM2015CollectiveSpinCubic2.lean) | 19 | prior |  |  |
+| [ALM2015CollectiveSpinCubic3](../../LQG/Geometry/ALM2015CollectiveSpinCubic3.lean) | 19 | prior |  |  |
+| [ALM2015CollectiveSpinCubic4](../../LQG/Geometry/ALM2015CollectiveSpinCubic4.lean) | 19 | prior |  |  |
+| [ALM2015CollectiveSpinCubic5](../../LQG/Geometry/ALM2015CollectiveSpinCubic5.lean) | 19 | prior |  |  |
+| [ALM2015CollectiveSpinMagneticData](../../LQG/Geometry/ALM2015CollectiveSpinMagneticData.lean) | 74 | prior |  |  |
+| [ALM2015CollectiveSpinReducedMatrix](../../LQG/Geometry/ALM2015CollectiveSpinReducedMatrix.lean) | 30 | prior |  |  |
+| [ALM2015CollectiveSpinRootTarget](../../LQG/Geometry/ALM2015CollectiveSpinRootTarget.lean) | 10 | prior |  |  |
+| [ALM2015CollectiveSpinTarget](../../LQG/Geometry/ALM2015CollectiveSpinTarget.lean) | 10 | prior |  |  |
+| [ALM2015CommonScreenedVacua](../../LQG/Geometry/ALM2015CommonScreenedVacua.lean) | 106 | current |  |  |
+| [ALM2015EncapsulatedBlockVolumeMismatch](../../LQG/Geometry/ALM2015EncapsulatedBlockVolumeMismatch.lean) | 84 | prior |  |  |
+| [ALM2015ExactFiniteVacuumSolution](../../LQG/Geometry/ALM2015ExactFiniteVacuumSolution.lean) | 151 | prior |  |  |
+| [ALM2015HighConstituentSpinVacuum](../../LQG/Geometry/ALM2015HighConstituentSpinVacuum.lean) | 176 | prior |  |  |
+| [ALM2015HighSpinPerfectTransferTower](../../LQG/Geometry/ALM2015HighSpinPerfectTransferTower.lean) | 239 | prior |  |  |
+| [ALM2015PerfectWilsonVolumeProbability](../../LQG/Geometry/ALM2015PerfectWilsonVolumeProbability.lean) | 131 | prior |  |  |
+| [ALM2015PhysicalBlockShapeBound](../../LQG/Geometry/ALM2015PhysicalBlockShapeBound.lean) | 82 | prior |  |  |
+| [ALM2015PhysicalBulkColourCode](../../LQG/Geometry/ALM2015PhysicalBulkColourCode.lean) | 166 | current |  |  |
+| [ALM2015PhysicalRefinementWilson](../../LQG/Geometry/ALM2015PhysicalRefinementWilson.lean) | 170 | prior |  |  |
+| [ALM2015RigidCoreGraph](../../LQG/Geometry/ALM2015RigidCoreGraph.lean) | 48 | prior |  |  |
+| [ALM2015ScreenedClosureReadout](../../LQG/Geometry/ALM2015ScreenedClosureReadout.lean) | 83 | current |  |  |
+| [ALM2015ScreenedCycleNondegenerateLaw](../../LQG/Geometry/ALM2015ScreenedCycleNondegenerateLaw.lean) | 87 | current |  |  |
+| [ALM2015ScreenedFourFaceResponse](../../LQG/Geometry/ALM2015ScreenedFourFaceResponse.lean) | 116 | current |  |  |
+| [ALM2015SpinThreeLoopFreeVacuum](../../LQG/Geometry/ALM2015SpinThreeLoopFreeVacuum.lean) | 138 | current |  |  |
+| [ALM2015SymmetricKernelSeparation](../../LQG/Geometry/ALM2015SymmetricKernelSeparation.lean) | 135 | current |  |  |
+| [ALM2015ThreeLoopPhysicalTransport](../../LQG/Geometry/ALM2015ThreeLoopPhysicalTransport.lean) | 206 | prior |  |  |
+| [ALM2015TowerRiggingSchur](../../LQG/Geometry/ALM2015TowerRiggingSchur.lean) | 211 | prior |  |  |
+| [ALM2015UnboundedCollectiveSpinVacuum](../../LQG/Geometry/ALM2015UnboundedCollectiveSpinVacuum.lean) | 42 | prior |  |  |
+| [ALMAbsoluteActualClockCollectiveCode](../../LQG/Geometry/ALMAbsoluteActualClockCollectiveCode.lean) | 69 | current |  |  |
+| [ALMAbsoluteClockCollectiveRefinement](../../LQG/Geometry/ALMAbsoluteClockCollectiveRefinement.lean) | 80 | current |  |  |
+| [ALMAbsoluteRefinementSpectralOverlap](../../LQG/Geometry/ALMAbsoluteRefinementSpectralOverlap.lean) | 76 | current |  |  |
+| [ALMActualClockBoundedDepthEscape](../../LQG/Geometry/ALMActualClockBoundedDepthEscape.lean) | 207 | current |  |  |
+| [ALMActualDecoratedLongMacroFlow](../../LQG/Geometry/ALMActualDecoratedLongMacroFlow.lean) | 97 | current |  |  |
+| [ALMActualGroupedShapeWeyl](../../LQG/Geometry/ALMActualGroupedShapeWeyl.lean) | 96 | current |  |  |
+| [ALMActualLongProperTimeMacroscopicFlow](../../LQG/Geometry/ALMActualLongProperTimeMacroscopicFlow.lean) | 96 | current |  |  |
+| [ALMActualLongScalarMaterialFlow](../../LQG/Geometry/ALMActualLongScalarMaterialFlow.lean) | 99 | current |  |  |
+| [ALMActualScalarSecondMacroRefinement](../../LQG/Geometry/ALMActualScalarSecondMacroRefinement.lean) | 150 | current |  |  |
+| [ALMActualSingleClockRefinementRepair](../../LQG/Geometry/ALMActualSingleClockRefinementRepair.lean) | 98 | current |  |  |
+| [ALMCommonProperTimeMesoscopicClockDifference](../../LQG/Geometry/ALMCommonProperTimeMesoscopicClockDifference.lean) | 99 | current |  |  |
+| [ALMDecoratedMesoscopicDynamicalRefinement](../../LQG/Geometry/ALMDecoratedMesoscopicDynamicalRefinement.lean) | 122 | current |  |  |
+| [ALMDustAccelerationNoiseFloor](../../LQG/Geometry/ALMDustAccelerationNoiseFloor.lean) | 83 | current |  |  |
+| [ALMDustAreaNoiseField](../../LQG/Geometry/ALMDustAreaNoiseField.lean) | 61 | current |  |  |
+| [ALMDustAreaVelocitySpectrum](../../LQG/Geometry/ALMDustAreaVelocitySpectrum.lean) | 83 | current |  |  |
+| [ALMDustBulkAreaPhase](../../LQG/Geometry/ALMDustBulkAreaPhase.lean) | 56 | current |  |  |
+| [ALMDustCurvedGowdyGaussCodazzi](../../LQG/Geometry/ALMDustCurvedGowdyGaussCodazzi.lean) | 91 | current |  |  |
+| [ALMDustCyclicEnergyRefinement](../../LQG/Geometry/ALMDustCyclicEnergyRefinement.lean) | 80 | current |  |  |
+| [ALMDustDynamicalAreaFluctuation](../../LQG/Geometry/ALMDustDynamicalAreaFluctuation.lean) | 92 | current |  |  |
+| [ALMDustEqualBoundaryBulkCode](../../LQG/Geometry/ALMDustEqualBoundaryBulkCode.lean) | 62 | current |  |  |
+| [ALMDustFiniteClockAreaLaw](../../LQG/Geometry/ALMDustFiniteClockAreaLaw.lean) | 43 | current |  |  |
+| [ALMDustFixedProperTimeSemiclassicalRoot](../../LQG/Geometry/ALMDustFixedProperTimeSemiclassicalRoot.lean) | 68 | current |  |  |
+| [ALMDustFluctuationChannel](../../LQG/Geometry/ALMDustFluctuationChannel.lean) | 69 | current |  |  |
+| [ALMDustGenericMetricJet](../../LQG/Geometry/ALMDustGenericMetricJet.lean) | 60 | current |  |  |
+| [ALMDustGowdyCauchyVacuum](../../LQG/Geometry/ALMDustGowdyCauchyVacuum.lean) | 66 | current |  |  |
+| [ALMDustGowdyMagneticJet](../../LQG/Geometry/ALMDustGowdyMagneticJet.lean) | 116 | current |  |  |
+| [ALMDustGraphWordReturn](../../LQG/Geometry/ALMDustGraphWordReturn.lean) | 86 | current |  |  |
+| [ALMDustLocalCauchyTomography](../../LQG/Geometry/ALMDustLocalCauchyTomography.lean) | 90 | current |  |  |
+| [ALMDustLorentzFacetBoost](../../LQG/Geometry/ALMDustLorentzFacetBoost.lean) | 95 | current |  |  |
+| [ALMDustPositiveVolumeInvariant](../../LQG/Geometry/ALMDustPositiveVolumeInvariant.lean) | 95 | current |  |  |
+| [ALMDustPowerDualChiralGowdy](../../LQG/Geometry/ALMDustPowerDualChiralGowdy.lean) | 112 | current |  |  |
+| [ALMDustPureKasnerTwistJet](../../LQG/Geometry/ALMDustPureKasnerTwistJet.lean) | 56 | current |  |  |
+| [ALMDustRareLoopField](../../LQG/Geometry/ALMDustRareLoopField.lean) | 46 | current |  |  |
+| [ALMDustShapeSpectralEdge](../../LQG/Geometry/ALMDustShapeSpectralEdge.lean) | 56 | current |  |  |
+| [ALMDustTetraEdgeRateTomography](../../LQG/Geometry/ALMDustTetraEdgeRateTomography.lean) | 62 | current |  |  |
+| [ALMDustTwoLoopMeanEinsteinJet](../../LQG/Geometry/ALMDustTwoLoopMeanEinsteinJet.lean) | 91 | current |  |  |
+| [ALMFiniteClockVolumeCoherence](../../LQG/Geometry/ALMFiniteClockVolumeCoherence.lean) | 83 | current |  |  |
+| [ALMFiniteProperTimeMixing](../../LQG/Geometry/ALMFiniteProperTimeMixing.lean) | 85 | current |  |  |
+| [ALMFixedBetaSimultaneousBundleShapeMotion](../../LQG/Geometry/ALMFixedBetaSimultaneousBundleShapeMotion.lean) | 110 | current |  |  |
+| [ALMGaussMesoscopicFaceRefinement](../../LQG/Geometry/ALMGaussMesoscopicFaceRefinement.lean) | 93 | current |  |  |
+| [ALMInternalLoopAbsoluteRefinement](../../LQG/Geometry/ALMInternalLoopAbsoluteRefinement.lean) | 73 | current |  |  |
+| [ALMMacroLinkActualClockMatterContrast](../../LQG/Geometry/ALMMacroLinkActualClockMatterContrast.lean) | 72 | current |  |  |
+| [ALMMaterialClockRefinement](../../LQG/Geometry/ALMMaterialClockRefinement.lean) | 72 | current |  |  |
+| [ALMParallelBundleGaussianFluctuation](../../LQG/Geometry/ALMParallelBundleGaussianFluctuation.lean) | 182 | current |  |  |
+| [ALMParallelLinkEnergyConcentration](../../LQG/Geometry/ALMParallelLinkEnergyConcentration.lean) | 101 | current |  |  |
+| [ALMPhysicalVolumeSpectralWindow](../../LQG/Geometry/ALMPhysicalVolumeSpectralWindow.lean) | 97 | current |  |  |
+| [ALMPolymerScalarPhaseClock](../../LQG/Geometry/ALMPolymerScalarPhaseClock.lean) | 64 | current |  |  |
+| [ALMRealEnergyShapeJointWeyl](../../LQG/Geometry/ALMRealEnergyShapeJointWeyl.lean) | 105 | current |  |  |
+| [ALMRealMesoscopicDensityLapse](../../LQG/Geometry/ALMRealMesoscopicDensityLapse.lean) | 104 | current |  |  |
+| [ALMScalarActualPositiveVolumeDynamics](../../LQG/Geometry/ALMScalarActualPositiveVolumeDynamics.lean) | 78 | current |  |  |
+| [ALMScalarClockPositiveSpectral](../../LQG/Geometry/ALMScalarClockPositiveSpectral.lean) | 57 | current |  |  |
+| [ALMScalarDustPhysicalClockSync](../../LQG/Geometry/ALMScalarDustPhysicalClockSync.lean) | 80 | current |  |  |
+| [ALMScalarExtrinsicFringe](../../LQG/Geometry/ALMScalarExtrinsicFringe.lean) | 81 | current |  |  |
+| [ALMScalarFiniteClockNonzeroLoopRegime](../../LQG/Geometry/ALMScalarFiniteClockNonzeroLoopRegime.lean) | 66 | current |  |  |
+| [ALMScalarFiniteClockSemiclassicalRoot](../../LQG/Geometry/ALMScalarFiniteClockSemiclassicalRoot.lean) | 91 | current |  |  |
+| [ALMScalarGowdyDevelopment](../../LQG/Geometry/ALMScalarGowdyDevelopment.lean) | 108 | current |  |  |
+| [ALMScalarGrowingDepthFiniteClock](../../LQG/Geometry/ALMScalarGrowingDepthFiniteClock.lean) | 108 | current |  |  |
+| [ALMScalarKineticCoarseGraining](../../LQG/Geometry/ALMScalarKineticCoarseGraining.lean) | 94 | current |  |  |
+| [ALMScalarMaterialAction](../../LQG/Geometry/ALMScalarMaterialAction.lean) | 77 | current |  |  |
+| [ALMScalarPolymerRigging](../../LQG/Geometry/ALMScalarPolymerRigging.lean) | 77 | current |  |  |
+| [ALMScalarPositiveChargeZeroVolume](../../LQG/Geometry/ALMScalarPositiveChargeZeroVolume.lean) | 78 | current |  |  |
+| [ALMScalarQuadraticShell](../../LQG/Geometry/ALMScalarQuadraticShell.lean) | 69 | current |  |  |
+| [ALMScalarRootPositiveVolumeMotion](../../LQG/Geometry/ALMScalarRootPositiveVolumeMotion.lean) | 69 | current |  |  |
+| [ALMScalarTiltedBranch](../../LQG/Geometry/ALMScalarTiltedBranch.lean) | 63 | current |  |  |
+| [ALMShapeMatterCorrelation](../../LQG/Geometry/ALMShapeMatterCorrelation.lean) | 45 | current |  |  |
+| [ALMSourceShapeJointGaussian](../../LQG/Geometry/ALMSourceShapeJointGaussian.lean) | 110 | current |  |  |
+| [ALMTwoClockRefinement](../../LQG/Geometry/ALMTwoClockRefinement.lean) | 46 | current |  |  |
+| [ALMUnmarkedScalarBulk](../../LQG/Geometry/ALMUnmarkedScalarBulk.lean) | 61 | current |  |  |
+| [ALMUnorderedMetricCalibration](../../LQG/Geometry/ALMUnorderedMetricCalibration.lean) | 97 | current |  |  |
+| [ALVolumeSpectral](../../LQG/Geometry/ALVolumeSpectral.lean) | 93 | prior |  |  |
+| [ActualAL](../../LQG/Geometry/ActualAL.lean) | 98 | prior |  |  |
+| [ActualVolume](../../LQG/Geometry/ActualVolume.lean) | 90 | prior |  |  |
+| [AllHalfMagneticProjector](../../LQG/Geometry/AllHalfMagneticProjector.lean) | 144 | prior |  |  |
+| [AllHalfMatchingResolution](../../LQG/Geometry/AllHalfMatchingResolution.lean) | 138 | prior |  |  |
+| [AllHalfProjectorCoefficients](../../LQG/Geometry/AllHalfProjectorCoefficients.lean) | 71 | prior |  |  |
+| [AllOrderFluxMoments](../../LQG/Geometry/AllOrderFluxMoments.lean) | 65 | prior |  |  |
+| [AngleMatrix](../../LQG/Geometry/AngleMatrix.lean) | 113 | prior |  |  |
+| [AngleNoncommuting](../../LQG/Geometry/AngleNoncommuting.lean) | 65 | prior |  |  |
+| [AngleReferenceLipschitz](../../LQG/Geometry/AngleReferenceLipschitz.lean) | 81 | prior |  |  |
+| [AngleSpectral](../../LQG/Geometry/AngleSpectral.lean) | 115 | prior |  |  |
+| [AreaFiberAndBulk](../../LQG/Geometry/AreaFiberAndBulk.lean) | 14 | prior |  |  |
+| [AuxiliaryVectorSymbol](../../LQG/Geometry/AuxiliaryVectorSymbol.lean) | 61 | prior |  |  |
+| [AxisSurjective](../../LQG/Geometry/AxisSurjective.lean) | 58 | prior |  |  |
+| [BDSMovingAreaWall](../../LQG/Geometry/BDSMovingAreaWall.lean) | 35 | prior |  |  |
+| [BDSResonantWall](../../LQG/Geometry/BDSResonantWall.lean) | 25 | prior |  |  |
+| [BarberoGaugeRigidity](../../LQG/Geometry/BarberoGaugeRigidity.lean) | 22 | prior |  |  |
+| [BareVectorBackground](../../LQG/Geometry/BareVectorBackground.lean) | 25 | prior |  |  |
+| [BianchiHalfSpectrum](../../LQG/Geometry/BianchiHalfSpectrum.lean) | 107 | prior |  |  |
+| [BianchiLength](../../LQG/Geometry/BianchiLength.lean) | 119 | prior |  |  |
+| [BoundaryChargeSpectrum](../../LQG/Geometry/BoundaryChargeSpectrum.lean) | 43 | prior |  |  |
+| [CFCGeometryEnergy](../../LQG/Geometry/CFCGeometryEnergy.lean) | 76 | prior |  |  |
+| [CGChannelFlux](../../LQG/Geometry/CGChannelFlux.lean) | 81 | prior |  |  |
+| [CGChannelInvariant](../../LQG/Geometry/CGChannelInvariant.lean) | 56 | prior |  |  |
+| [CGChannelMatrix](../../LQG/Geometry/CGChannelMatrix.lean) | 98 | prior |  |  |
+| [CGChannelUnitary](../../LQG/Geometry/CGChannelUnitary.lean) | 91 | prior |  |  |
+| [CGMeasuredProjectors](../../LQG/Geometry/CGMeasuredProjectors.lean) | 55 | prior |  |  |
+| [CGPhysicalDecomposition](../../LQG/Geometry/CGPhysicalDecomposition.lean) | 88 | prior |  |  |
+| [CasimirBendingClock](../../LQG/Geometry/CasimirBendingClock.lean) | 62 | prior |  |  |
+| [ChiralBoundarySphere](../../LQG/Geometry/ChiralBoundarySphere.lean) | 21 | prior |  |  |
+| [CliffordGraspPolynomial](../../LQG/Geometry/CliffordGraspPolynomial.lean) | 45 | prior |  |  |
+| [ClosedProductPhaseEstimate](../../LQG/Geometry/ClosedProductPhaseEstimate.lean) | 76 | — |  |  |
+| [ClosedVectorReggePartners](../../LQG/Geometry/ClosedVectorReggePartners.lean) | 27 | prior |  |  |
+| [CoherentAngleClosure](../../LQG/Geometry/CoherentAngleClosure.lean) | 109 | prior |  |  |
+| [CoherentAngleShapeLimit](../../LQG/Geometry/CoherentAngleShapeLimit.lean) | 76 | prior |  |  |
+| [CoherentAreaScale](../../LQG/Geometry/CoherentAreaScale.lean) | 130 | prior |  |  |
+| [CoherentClampedInverse](../../LQG/Geometry/CoherentClampedInverse.lean) | 78 | prior |  |  |
+| [CoherentCosineShapeLimit](../../LQG/Geometry/CoherentCosineShapeLimit.lean) | 111 | prior |  |  |
+| [CoherentDotCenterBounds](../../LQG/Geometry/CoherentDotCenterBounds.lean) | 87 | prior |  |  |
+| [CoherentDotCoefficients](../../LQG/Geometry/CoherentDotCoefficients.lean) | 79 | prior |  |  |
+| [CoherentDotFirstBound](../../LQG/Geometry/CoherentDotFirstBound.lean) | 126 | prior |  |  |
+| [CoherentDotMomentLimit](../../LQG/Geometry/CoherentDotMomentLimit.lean) | 68 | prior |  |  |
+| [CoherentDotSecondBound](../../LQG/Geometry/CoherentDotSecondBound.lean) | 106 | prior |  |  |
+| [CoherentErrorMoment](../../LQG/Geometry/CoherentErrorMoment.lean) | 134 | prior |  |  |
+| [CoherentFirstMoment](../../LQG/Geometry/CoherentFirstMoment.lean) | 83 | prior |  |  |
+| [CoherentFundamentalBounds](../../LQG/Geometry/CoherentFundamentalBounds.lean) | 97 | prior |  |  |
+| [CoherentGaussSupport](../../LQG/Geometry/CoherentGaussSupport.lean) | 111 | prior |  |  |
+| [CoherentGaussianChart](../../LQG/Geometry/CoherentGaussianChart.lean) | 131 | — |  |  |
+| [CoherentGraspBound](../../LQG/Geometry/CoherentGraspBound.lean) | 73 | prior |  |  |
+| [CoherentGraspClassicalLimit](../../LQG/Geometry/CoherentGraspClassicalLimit.lean) | 85 | prior |  |  |
+| [CoherentGraspCoeff](../../LQG/Geometry/CoherentGraspCoeff.lean) | 76 | prior |  |  |
+| [CoherentGraspMeanSquare](../../LQG/Geometry/CoherentGraspMeanSquare.lean) | 56 | prior |  |  |
+| [CoherentGraspPairTerm](../../LQG/Geometry/CoherentGraspPairTerm.lean) | 61 | prior |  |  |
+| [CoherentGraspReadout](../../LQG/Geometry/CoherentGraspReadout.lean) | 157 | prior |  |  |
+| [CoherentGraspSecondCoeff](../../LQG/Geometry/CoherentGraspSecondCoeff.lean) | 71 | prior |  |  |
+| [CoherentGraspTransition](../../LQG/Geometry/CoherentGraspTransition.lean) | 86 | prior |  |  |
+| [CoherentGraspVarianceLimit](../../LQG/Geometry/CoherentGraspVarianceLimit.lean) | 131 | prior |  |  |
+| [CoherentHaarNorm](../../LQG/Geometry/CoherentHaarNorm.lean) | 136 | prior |  |  |
+| [CoherentInverseVolumeProbability](../../LQG/Geometry/CoherentInverseVolumeProbability.lean) | 94 | prior |  |  |
+| [CoherentLengthBound](../../LQG/Geometry/CoherentLengthBound.lean) | 158 | prior |  |  |
+| [CoherentLowVolumeTail](../../LQG/Geometry/CoherentLowVolumeTail.lean) | 75 | prior |  |  |
+| [CoherentMatchingMultilinear](../../LQG/Geometry/CoherentMatchingMultilinear.lean) | 78 | prior |  |  |
+| [CoherentMatchingTensor](../../LQG/Geometry/CoherentMatchingTensor.lean) | 103 | prior |  |  |
+| [CoherentMomentTransferLimit](../../LQG/Geometry/CoherentMomentTransferLimit.lean) | 114 | prior |  |  |
+| [CoherentNormBound](../../LQG/Geometry/CoherentNormBound.lean) | 146 | prior |  |  |
+| [CoherentNormalizedError](../../LQG/Geometry/CoherentNormalizedError.lean) | 115 | prior |  |  |
+| [CoherentNorthSpinor](../../LQG/Geometry/CoherentNorthSpinor.lean) | 77 | — |  |  |
+| [CoherentObservableTransfer](../../LQG/Geometry/CoherentObservableTransfer.lean) | 60 | prior |  |  |
+| [CoherentPairProbe](../../LQG/Geometry/CoherentPairProbe.lean) | 112 | prior |  |  |
+| [CoherentPairTransitions](../../LQG/Geometry/CoherentPairTransitions.lean) | 100 | prior |  |  |
+| [CoherentPhysicalVolumeLimit](../../LQG/Geometry/CoherentPhysicalVolumeLimit.lean) | 89 | prior |  |  |
+| [CoherentPositiveMass](../../LQG/Geometry/CoherentPositiveMass.lean) | 96 | prior |  |  |
+| [CoherentProjectedIntegral](../../LQG/Geometry/CoherentProjectedIntegral.lean) | 68 | prior |  |  |
+| [CoherentProjectedSquare](../../LQG/Geometry/CoherentProjectedSquare.lean) | 74 | prior |  |  |
+| [CoherentProjection](../../LQG/Geometry/CoherentProjection.lean) | 62 | prior |  |  |
+| [CoherentRegulatedLength](../../LQG/Geometry/CoherentRegulatedLength.lean) | 45 | prior |  |  |
+| [CoherentRegulatedLengthPhysical](../../LQG/Geometry/CoherentRegulatedLengthPhysical.lean) | 55 | prior |  |  |
+| [CoherentRegulatedRadicand](../../LQG/Geometry/CoherentRegulatedRadicand.lean) | 74 | prior |  |  |
+| [CoherentSaddleEnvelope](../../LQG/Geometry/CoherentSaddleEnvelope.lean) | 117 | prior |  |  |
+| [CoherentSaddleError](../../LQG/Geometry/CoherentSaddleError.lean) | 93 | prior |  |  |
+| [CoherentSaddlePhase](../../LQG/Geometry/CoherentSaddlePhase.lean) | 104 | prior |  |  |
+| [CoherentSaddleRate](../../LQG/Geometry/CoherentSaddleRate.lean) | 120 | prior |  |  |
+| [CoherentSaddleTwoSided](../../LQG/Geometry/CoherentSaddleTwoSided.lean) | 84 | prior |  |  |
+| [CoherentScaledBianchiVolume](../../LQG/Geometry/CoherentScaledBianchiVolume.lean) | 50 | prior |  |  |
+| [CoherentScaledWedge](../../LQG/Geometry/CoherentScaledWedge.lean) | 50 | prior |  |  |
+| [CoherentSecondCoeffBound](../../LQG/Geometry/CoherentSecondCoeffBound.lean) | 105 | prior |  |  |
+| [CoherentSecondIntegralError](../../LQG/Geometry/CoherentSecondIntegralError.lean) | 119 | prior |  |  |
+| [CoherentSecondTransition](../../LQG/Geometry/CoherentSecondTransition.lean) | 86 | prior |  |  |
+| [CoherentSqrtGeometryLimit](../../LQG/Geometry/CoherentSqrtGeometryLimit.lean) | 77 | prior |  |  |
+| [CoherentTransition](../../LQG/Geometry/CoherentTransition.lean) | 57 | prior |  |  |
+| [CoherentWedgeConcentration](../../LQG/Geometry/CoherentWedgeConcentration.lean) | 111 | prior |  |  |
+| [CollectiveFluxBrackets](../../LQG/Geometry/CollectiveFluxBrackets.lean) | 89 | prior |  |  |
+| [CollectiveHaarGrasps](../../LQG/Geometry/CollectiveHaarGrasps.lean) | 87 | prior |  |  |
+| [CollectiveMagneticPolynomial](../../LQG/Geometry/CollectiveMagneticPolynomial.lean) | 86 | prior |  |  |
+| [CollectivePairShift](../../LQG/Geometry/CollectivePairShift.lean) | 90 | prior |  |  |
+| [CollinearCoherentWard](../../LQG/Geometry/CollinearCoherentWard.lean) | 35 | prior |  |  |
+| [CollinearPairVolumeTransfer](../../LQG/Geometry/CollinearPairVolumeTransfer.lean) | 44 | prior |  |  |
+| [CompleteFaceMetricGap](../../LQG/Geometry/CompleteFaceMetricGap.lean) | 15 | prior |  |  |
+| [ComplexFrameProjection](../../LQG/Geometry/ComplexFrameProjection.lean) | 102 | prior |  |  |
+| [CroftonWeaveSupport](../../LQG/Geometry/CroftonWeaveSupport.lean) | 23 | prior |  |  |
+| [CrossCutShapeBand](../../LQG/Geometry/CrossCutShapeBand.lean) | 78 | prior |  |  |
+| [CubicHalfGauss](../../LQG/Geometry/CubicHalfGauss.lean) | 87 | prior |  |  |
+| [CubicHalfPacket](../../LQG/Geometry/CubicHalfPacket.lean) | 77 | prior |  |  |
+| [CubicHalfTangentResolution](../../LQG/Geometry/CubicHalfTangentResolution.lean) | 118 | prior |  |  |
+| [CubicHalfTiltedPacket](../../LQG/Geometry/CubicHalfTiltedPacket.lean) | 41 | prior |  |  |
+| [CubicHalfVolume](../../LQG/Geometry/CubicHalfVolume.lean) | 75 | prior |  |  |
+| [CubicVolumeKrylov](../../LQG/Geometry/CubicVolumeKrylov.lean) | 48 | prior |  |  |
+| [CubicalScalarPort](../../LQG/Geometry/CubicalScalarPort.lean) | 31 | prior |  |  |
+| [CubicalWeaveWaveNoise](../../LQG/Geometry/CubicalWeaveWaveNoise.lean) | 12 | prior |  |  |
+| [CurvaturePacketGauss](../../LQG/Geometry/CurvaturePacketGauss.lean) | 16 | prior |  |  |
+| [CutBondCrossings](../../LQG/Geometry/CutBondCrossings.lean) | 84 | prior |  |  |
+| [CutCasimirTransport](../../LQG/Geometry/CutCasimirTransport.lean) | 92 | prior |  |  |
+| [CutFluxVariance](../../LQG/Geometry/CutFluxVariance.lean) | 73 | prior |  |  |
+| [CutPairRows](../../LQG/Geometry/CutPairRows.lean) | 87 | prior |  |  |
+| [CutSingletPolynomial](../../LQG/Geometry/CutSingletPolynomial.lean) | 95 | prior |  |  |
+| [CutTransitionElements](../../LQG/Geometry/CutTransitionElements.lean) | 78 | prior |  |  |
+| [CutVectorSelection](../../LQG/Geometry/CutVectorSelection.lean) | 80 | prior |  |  |
+| [CyclicTangentVolume](../../LQG/Geometry/CyclicTangentVolume.lean) | 53 | prior |  |  |
+| [CyclicTangentWard](../../LQG/Geometry/CyclicTangentWard.lean) | 90 | prior |  |  |
+| [DeficitConformalRank](../../LQG/Geometry/DeficitConformalRank.lean) | 12 | prior |  |  |
+| [DeficitMetricCriterion](../../LQG/Geometry/DeficitMetricCriterion.lean) | 15 | prior |  |  |
+| [DeficitSpinOne](../../LQG/Geometry/DeficitSpinOne.lean) | 21 | prior |  |  |
+| [DipoleAngularRadial](../../LQG/Geometry/DipoleAngularRadial.lean) | 36 | prior |  |  |
+| [DipoleBalancedStep](../../LQG/Geometry/DipoleBalancedStep.lean) | 88 | prior |  |  |
+| [DipoleCapReturn](../../LQG/Geometry/DipoleCapReturn.lean) | 35 | prior |  |  |
+| [DipoleCutMetric](../../LQG/Geometry/DipoleCutMetric.lean) | 27 | prior |  |  |
+| [DipoleDiffusionProfile](../../LQG/Geometry/DipoleDiffusionProfile.lean) | 95 | prior |  |  |
+| [DipoleFaceMatch](../../LQG/Geometry/DipoleFaceMatch.lean) | 232 | prior |  |  |
+| [DipoleFallingIdentities](../../LQG/Geometry/DipoleFallingIdentities.lean) | 45 | prior |  |  |
+| [DipoleFluxTailBounds](../../LQG/Geometry/DipoleFluxTailBounds.lean) | 115 | prior |  |  |
+| [DipoleGeometricLimit](../../LQG/Geometry/DipoleGeometricLimit.lean) | 99 | prior |  |  |
+| [DipoleGluingProbability](../../LQG/Geometry/DipoleGluingProbability.lean) | 31 | prior |  |  |
+| [DipoleGrowingMetric](../../LQG/Geometry/DipoleGrowingMetric.lean) | 24 | prior |  |  |
+| [DipoleMeasuredTail](../../LQG/Geometry/DipoleMeasuredTail.lean) | 100 | prior |  |  |
+| [DipoleMetricSwap](../../LQG/Geometry/DipoleMetricSwap.lean) | 32 | prior |  |  |
+| [DipoleNorm](../../LQG/Geometry/DipoleNorm.lean) | 59 | prior |  |  |
+| [DipolePhysicalSpectralLaw](../../LQG/Geometry/DipolePhysicalSpectralLaw.lean) | 99 | prior |  |  |
+| [DipoleProductDensity](../../LQG/Geometry/DipoleProductDensity.lean) | 80 | prior |  |  |
+| [DipoleScalingFactors](../../LQG/Geometry/DipoleScalingFactors.lean) | 89 | prior |  |  |
+| [DipoleSeparableShapeBound](../../LQG/Geometry/DipoleSeparableShapeBound.lean) | 60 | prior |  |  |
+| [DipoleSeparableShapeModel](../../LQG/Geometry/DipoleSeparableShapeModel.lean) | 91 | prior |  |  |
+| [DipoleShapeTomographicBasis](../../LQG/Geometry/DipoleShapeTomographicBasis.lean) | 99 | prior |  |  |
+| [DipoleSpectralMoments](../../LQG/Geometry/DipoleSpectralMoments.lean) | 79 | prior |  |  |
+| [DipoleSpinSurvival](../../LQG/Geometry/DipoleSpinSurvival.lean) | 84 | prior |  |  |
+| [DressedCollectiveGenerator](../../LQG/Geometry/DressedCollectiveGenerator.lean) | 73 | prior |  |  |
+| [DressedFourRayGrasps](../../LQG/Geometry/DressedFourRayGrasps.lean) | 49 | prior |  |  |
+| [EightFaceALBlock](../../LQG/Geometry/EightFaceALBlock.lean) | 59 | prior |  |  |
+| [EqualSpinCoherentRank](../../LQG/Geometry/EqualSpinCoherentRank.lean) | 91 | prior |  |  |
+| [EqualSpinDensityReadout](../../LQG/Geometry/EqualSpinDensityReadout.lean) | 68 | prior |  |  |
+| [EqualSpinMatrixUnits](../../LQG/Geometry/EqualSpinMatrixUnits.lean) | 76 | prior |  |  |
+| [EqualSpinPhysicalNullity](../../LQG/Geometry/EqualSpinPhysicalNullity.lean) | 84 | prior |  |  |
+| [EqualSpinShapeSelectors](../../LQG/Geometry/EqualSpinShapeSelectors.lean) | 60 | prior |  |  |
+| [EqualSpinShapeTransfer](../../LQG/Geometry/EqualSpinShapeTransfer.lean) | 93 | prior |  |  |
+| [EqualSpinVolumeChain](../../LQG/Geometry/EqualSpinVolumeChain.lean) | 102 | prior |  |  |
+| [EqualSpinVolumeColumns](../../LQG/Geometry/EqualSpinVolumeColumns.lean) | 81 | prior |  |  |
+| [EqualSpinVolumeParity](../../LQG/Geometry/EqualSpinVolumeParity.lean) | 98 | prior |  |  |
+| [EqualSpinVolumeSynthesis](../../LQG/Geometry/EqualSpinVolumeSynthesis.lean) | 95 | prior |  |  |
+| [ExactFaceBellOverlap](../../LQG/Geometry/ExactFaceBellOverlap.lean) | 31 | prior |  |  |
+| [FaceLengthMatch](../../LQG/Geometry/FaceLengthMatch.lean) | 97 | prior |  |  |
+| [FaceMetricFromFlux](../../LQG/Geometry/FaceMetricFromFlux.lean) | 82 | prior |  |  |
+| [FiniteBendingMotion](../../LQG/Geometry/FiniteBendingMotion.lean) | 89 | prior |  |  |
+| [FiniteEnergyProduct](../../LQG/Geometry/FiniteEnergyProduct.lean) | 48 | prior |  |  |
+| [FiniteLegGauss](../../LQG/Geometry/FiniteLegGauss.lean) | 94 | prior |  |  |
+| [FiniteLegLift](../../LQG/Geometry/FiniteLegLift.lean) | 88 | superseded |  | matched |
+| [FlatCutCovariance](../../LQG/Geometry/FlatCutCovariance.lean) | 15 | prior |  |  |
+| [FlatMirrorReadout](../../LQG/Geometry/FlatMirrorReadout.lean) | 19 | prior |  |  |
+| [FlatSpinVacuumQSD](../../LQG/Geometry/FlatSpinVacuumQSD.lean) | 19 | prior |  |  |
+| [FlatWedgeFloor](../../LQG/Geometry/FlatWedgeFloor.lean) | 18 | prior |  |  |
+| [FluxCommutatorKernel](../../LQG/Geometry/FluxCommutatorKernel.lean) | 49 | prior |  |  |
+| [FluxMatchingMarginal](../../LQG/Geometry/FluxMatchingMarginal.lean) | 67 | prior |  |  |
+| [FluxSpectralComponents](../../LQG/Geometry/FluxSpectralComponents.lean) | 79 | prior |  |  |
+| [FluxSpectralLevels](../../LQG/Geometry/FluxSpectralLevels.lean) | 49 | prior |  |  |
+| [FluxTensorExchange](../../LQG/Geometry/FluxTensorExchange.lean) | 56 | prior |  |  |
+| [FluxTensorRotations](../../LQG/Geometry/FluxTensorRotations.lean) | 93 | prior |  |  |
+| [FluxTetrahedron](../../LQG/Geometry/FluxTetrahedron.lean) | 57 | superseded |  | matched |
+| [FluxWeightRecovery](../../LQG/Geometry/FluxWeightRecovery.lean) | 93 | prior |  |  |
+| [FockFourFaceBond](../../LQG/Geometry/FockFourFaceBond.lean) | 85 | prior |  |  |
+| [FourCircuitStability](../../LQG/Geometry/FourCircuitStability.lean) | 53 | prior |  |  |
+| [FourDimensionalActualCurvature](../../LQG/Geometry/FourDimensionalActualCurvature.lean) | 289 | — |  | matched |
+| [FourDimensionalEinsteinHistory](../../LQG/Geometry/FourDimensionalEinsteinHistory.lean) | 203 | — |  | matched |
+| [FourDimensionalMetricJet](../../LQG/Geometry/FourDimensionalMetricJet.lean) | 227 | — |  | matched |
+| [FourFaceFiniteTransform](../../LQG/Geometry/FourFaceFiniteTransform.lean) | 108 | prior |  |  |
+| [FourFaceFourthReturns](../../LQG/Geometry/FourFaceFourthReturns.lean) | 76 | prior |  |  |
+| [FourFaceGramExpansion](../../LQG/Geometry/FourFaceGramExpansion.lean) | 71 | prior |  |  |
+| [FourFaceHaarSpan](../../LQG/Geometry/FourFaceHaarSpan.lean) | 102 | prior |  |  |
+| [FourFaceMatchingSpace](../../LQG/Geometry/FourFaceMatchingSpace.lean) | 120 | prior |  |  |
+| [FourFaceMeanSquareVolume](../../LQG/Geometry/FourFaceMeanSquareVolume.lean) | 67 | prior |  |  |
+| [FourFaceVolumeKurtosis](../../LQG/Geometry/FourFaceVolumeKurtosis.lean) | 46 | prior |  |  |
+| [FourFaceVolumeTrace](../../LQG/Geometry/FourFaceVolumeTrace.lean) | 82 | prior |  |  |
+| [FourGaussGrasp](../../LQG/Geometry/FourGaussGrasp.lean) | 111 | prior |  |  |
+| [FourOddCommonVolumeKernel](../../LQG/Geometry/FourOddCommonVolumeKernel.lean) | 28 | prior |  |  |
+| [FourRaySpinorDressing](../../LQG/Geometry/FourRaySpinorDressing.lean) | 83 | prior |  |  |
+| [FourSpinLabelGap](../../LQG/Geometry/FourSpinLabelGap.lean) | 112 | prior |  |  |
+| [FourSpinorJets](../../LQG/Geometry/FourSpinorJets.lean) | 78 | prior |  |  |
+| [FourVolumeRegularizations](../../LQG/Geometry/FourVolumeRegularizations.lean) | 113 | prior |  |  |
+| [FourthReturnPrimitive](../../LQG/Geometry/FourthReturnPrimitive.lean) | 80 | prior |  |  |
+| [FundamentalSpinBridge](../../LQG/Geometry/FundamentalSpinBridge.lean) | 50 | prior |  |  |
+| [FusionAreaReach](../../LQG/Geometry/FusionAreaReach.lean) | 53 | prior |  |  |
+| [GTActualMacroAnchorDynamics](../../LQG/Geometry/GTActualMacroAnchorDynamics.lean) | 27 | current |  |  |
+| [GaussBell](../../LQG/Geometry/GaussBell.lean) | 124 | prior |  |  |
+| [GaussSpectralTransfer](../../LQG/Geometry/GaussSpectralTransfer.lean) | 72 | prior |  |  |
+| [GaussTangentBridge](../../LQG/Geometry/GaussTangentBridge.lean) | 34 | prior |  |  |
+| [GaussianHistoryTransport](../../LQG/Geometry/GaussianHistoryTransport.lean) | 396 | — |  | matched |
+| [GeneralCoherentCoefficientBound](../../LQG/Geometry/GeneralCoherentCoefficientBound.lean) | 83 | — |  |  |
+| [GeneralCoherentEnvelope](../../LQG/Geometry/GeneralCoherentEnvelope.lean) | 125 | — |  |  |
+| [GeneralCoherentError](../../LQG/Geometry/GeneralCoherentError.lean) | 88 | — |  |  |
+| [GeneralCoherentFluctuations](../../LQG/Geometry/GeneralCoherentFluctuations.lean) | 59 | — |  |  |
+| [GeneralCoherentFrameLower](../../LQG/Geometry/GeneralCoherentFrameLower.lean) | 69 | — |  |  |
+| [GeneralCoherentHaar](../../LQG/Geometry/GeneralCoherentHaar.lean) | 65 | — |  |  |
+| [GeneralCoherentInsertions](../../LQG/Geometry/GeneralCoherentInsertions.lean) | 73 | — |  |  |
+| [GeneralCoherentLocalBounds](../../LQG/Geometry/GeneralCoherentLocalBounds.lean) | 135 | — |  |  |
+| [GeneralCoherentMomentTransfer](../../LQG/Geometry/GeneralCoherentMomentTransfer.lean) | 121 | — |  |  |
+| [GeneralCoherentPhase](../../LQG/Geometry/GeneralCoherentPhase.lean) | 69 | — |  |  |
+| [GeneralCoherentPhysicalLimits](../../LQG/Geometry/GeneralCoherentPhysicalLimits.lean) | 87 | — |  |  |
+| [GeneralCoherentPhysicalMonomials](../../LQG/Geometry/GeneralCoherentPhysicalMonomials.lean) | 120 | — |  |  |
+| [GeneralCoherentPolynomial](../../LQG/Geometry/GeneralCoherentPolynomial.lean) | 71 | — |  |  |
+| [GeneralCoherentPositiveMass](../../LQG/Geometry/GeneralCoherentPositiveMass.lean) | 116 | — |  |  |
+| [GeneralCoherentReadout](../../LQG/Geometry/GeneralCoherentReadout.lean) | 101 | — |  |  |
+| [GeneralCoherentSaddle](../../LQG/Geometry/GeneralCoherentSaddle.lean) | 112 | — |  |  |
+| [GeneralCoherentSecondBound](../../LQG/Geometry/GeneralCoherentSecondBound.lean) | 117 | — |  |  |
+| [GeneralCoherentSecondInsertions](../../LQG/Geometry/GeneralCoherentSecondInsertions.lean) | 84 | — |  |  |
+| [GeneralCoherentSquareLimit](../../LQG/Geometry/GeneralCoherentSquareLimit.lean) | 112 | — |  |  |
+| [GeneralGeometricMoments](../../LQG/Geometry/GeneralGeometricMoments.lean) | 76 | prior |  |  |
+| [GeneralGeometricReality](../../LQG/Geometry/GeneralGeometricReality.lean) | 46 | prior |  |  |
+| [GeneralGraspCasimir](../../LQG/Geometry/GeneralGraspCasimir.lean) | 75 | prior |  |  |
+| [GeneralHaarMoments](../../LQG/Geometry/GeneralHaarMoments.lean) | 123 | — |  |  |
+| [GeneralSpinorGaussNorm](../../LQG/Geometry/GeneralSpinorGaussNorm.lean) | 94 | prior |  |  |
+| [GlobalAreaColor](../../LQG/Geometry/GlobalAreaColor.lean) | 26 | prior |  |  |
+| [GlobalMatterControl](../../LQG/Geometry/GlobalMatterControl.lean) | 36 | prior |  |  |
+| [GlobalMatterReggeMetric](../../LQG/Geometry/GlobalMatterReggeMetric.lean) | 13 | prior |  |  |
+| [GraphGeometry](../../LQG/Geometry/GraphGeometry.lean) | 125 | prior |  |  |
+| [GraphLength](../../LQG/Geometry/GraphLength.lean) | 63 | prior |  |  |
+| [GraphVertexFlags](../../LQG/Geometry/GraphVertexFlags.lean) | 82 | prior |  |  |
+| [GroupedMagneticOrientation](../../LQG/Geometry/GroupedMagneticOrientation.lean) | 37 | prior |  |  |
+| [HLLActualAbsoluteEnergyOrientationClock](../../LQG/Geometry/HLLActualAbsoluteEnergyOrientationClock.lean) | 45 | current |  |  |
+| [HLLActualAdaptiveExterior](../../LQG/Geometry/HLLActualAdaptiveExterior.lean) | 27 | current |  |  |
+| [HLLActualBareRingEnergyGaussian](../../LQG/Geometry/HLLActualBareRingEnergyGaussian.lean) | 50 | current |  |  |
+| [HLLActualBornGeometryScalar](../../LQG/Geometry/HLLActualBornGeometryScalar.lean) | 139 | current |  |  |
+| [HLLActualCoarseReggeVolumeFlow](../../LQG/Geometry/HLLActualCoarseReggeVolumeFlow.lean) | 39 | current |  |  |
+| [HLLActualCurrentBin](../../LQG/Geometry/HLLActualCurrentBin.lean) | 68 | — |  | matched |
+| [HLLActualCurrentMeter](../../LQG/Geometry/HLLActualCurrentMeter.lean) | 281 | — |  | matched |
+| [HLLActualEmptyStarRefinementObstruction](../../LQG/Geometry/HLLActualEmptyStarRefinementObstruction.lean) | 66 | current |  |  |
+| [HLLActualFineVirtualDressing](../../LQG/Geometry/HLLActualFineVirtualDressing.lean) | 46 | current |  |  |
+| [HLLActualFiniteGraphShapeMemoryOrbit](../../LQG/Geometry/HLLActualFiniteGraphShapeMemoryOrbit.lean) | 50 | current |  |  |
+| [HLLActualFiniteSpinTimeWindow](../../LQG/Geometry/HLLActualFiniteSpinTimeWindow.lean) | 76 | current |  |  |
+| [HLLActualFixedEnergyShapeMemory](../../LQG/Geometry/HLLActualFixedEnergyShapeMemory.lean) | 67 | current |  |  |
+| [HLLActualFixedGeometryBudgets](../../LQG/Geometry/HLLActualFixedGeometryBudgets.lean) | 37 | current |  |  |
+| [HLLActualGaussianCurrentWeylRegge](../../LQG/Geometry/HLLActualGaussianCurrentWeylRegge.lean) | 33 | current | pass |  |
+| [HLLActualGlobalTwistHolonomy](../../LQG/Geometry/HLLActualGlobalTwistHolonomy.lean) | 64 | current |  |  |
+| [HLLActualGramMeasurement](../../LQG/Geometry/HLLActualGramMeasurement.lean) | 272 | — |  | matched |
+| [HLLActualHomogeneousVolumeScattering](../../LQG/Geometry/HLLActualHomogeneousVolumeScattering.lean) | 56 | current |  |  |
+| [HLLActualInhomogeneousTwistMatterWard](../../LQG/Geometry/HLLActualInhomogeneousTwistMatterWard.lean) | 55 | current |  |  |
+| [HLLActualJointReggeHistory](../../LQG/Geometry/HLLActualJointReggeHistory.lean) | 60 | current |  |  |
+| [HLLActualLocalWeylEnergyOrbit](../../LQG/Geometry/HLLActualLocalWeylEnergyOrbit.lean) | 62 | current |  |  |
+| [HLLActualMacroWilsonCorrelation](../../LQG/Geometry/HLLActualMacroWilsonCorrelation.lean) | 35 | current |  |  |
+| [HLLActualMaterialNullSpinTwoSymbol](../../LQG/Geometry/HLLActualMaterialNullSpinTwoSymbol.lean) | 69 | current |  |  |
+| [HLLActualMatterCoframe](../../LQG/Geometry/HLLActualMatterCoframe.lean) | 158 | — |  | matched |
+| [HLLActualMomentumDressing](../../LQG/Geometry/HLLActualMomentumDressing.lean) | 38 | current |  |  |
+| [HLLActualMomentumZenoResolvent](../../LQG/Geometry/HLLActualMomentumZenoResolvent.lean) | 17 | current |  |  |
+| [HLLActualNonuniformPolarizedWaveIsaacson](../../LQG/Geometry/HLLActualNonuniformPolarizedWaveIsaacson.lean) | 50 | current |  |  |
+| [HLLActualNonzeroMomentumHistory](../../LQG/Geometry/HLLActualNonzeroMomentumHistory.lean) | 24 | current |  |  |
+| [HLLActualNonzeroVirtualCharge](../../LQG/Geometry/HLLActualNonzeroVirtualCharge.lean) | 46 | current |  |  |
+| [HLLActualPhysicalVolumeHistory](../../LQG/Geometry/HLLActualPhysicalVolumeHistory.lean) | 44 | current |  |  |
+| [HLLActualPhysicalVolumePoisson](../../LQG/Geometry/HLLActualPhysicalVolumePoisson.lean) | 70 | current |  |  |
+| [HLLActualPolarizationScalarRotation](../../LQG/Geometry/HLLActualPolarizationScalarRotation.lean) | 65 | current |  |  |
+| [HLLActualPositiveClockMacroEntanglement](../../LQG/Geometry/HLLActualPositiveClockMacroEntanglement.lean) | 19 | current |  |  |
+| [HLLActualPositiveClockMacroGeometry](../../LQG/Geometry/HLLActualPositiveClockMacroGeometry.lean) | 35 | current |  |  |
+| [HLLActualProjectedWireDetour](../../LQG/Geometry/HLLActualProjectedWireDetour.lean) | 31 | current |  |  |
+| [HLLActualPublishedIntrinsicCurvature](../../LQG/Geometry/HLLActualPublishedIntrinsicCurvature.lean) | 26 | current |  |  |
+| [HLLActualRefinementVolumeBirth](../../LQG/Geometry/HLLActualRefinementVolumeBirth.lean) | 65 | current |  |  |
+| [HLLActualRegularCollar](../../LQG/Geometry/HLLActualRegularCollar.lean) | 198 | — |  | matched |
+| [HLLActualRelationalBlockedCode](../../LQG/Geometry/HLLActualRelationalBlockedCode.lean) | 45 | current |  |  |
+| [HLLActualResolvedVolumePolarization](../../LQG/Geometry/HLLActualResolvedVolumePolarization.lean) | 46 | current |  |  |
+| [HLLActualRigidRingClockSubspace](../../LQG/Geometry/HLLActualRigidRingClockSubspace.lean) | 38 | current |  |  |
+| [HLLActualScalarStressTwistGeneration](../../LQG/Geometry/HLLActualScalarStressTwistGeneration.lean) | 49 | current |  |  |
+| [HLLActualSeparatedVolumeBirthJet](../../LQG/Geometry/HLLActualSeparatedVolumeBirthJet.lean) | 72 | current |  |  |
+| [HLLActualSharpEnergyTopologicalArea](../../LQG/Geometry/HLLActualSharpEnergyTopologicalArea.lean) | 102 | current |  |  |
+| [HLLActualSingleLoopCurvatureBudget](../../LQG/Geometry/HLLActualSingleLoopCurvatureBudget.lean) | 30 | current |  |  |
+| [HLLActualSingleRingFiniteClockVolume](../../LQG/Geometry/HLLActualSingleRingFiniteClockVolume.lean) | 44 | current |  |  |
+| [HLLActualSingleRingMesoscopicVolume](../../LQG/Geometry/HLLActualSingleRingMesoscopicVolume.lean) | 32 | current |  |  |
+| [HLLActualTTWavePacketIsaacsonResponse](../../LQG/Geometry/HLLActualTTWavePacketIsaacsonResponse.lean) | 51 | current |  |  |
+| [HLLActualThermalGlobalTwist](../../LQG/Geometry/HLLActualThermalGlobalTwist.lean) | 57 | current |  |  |
+| [HLLActualThermalGravitonRadiationVolume](../../LQG/Geometry/HLLActualThermalGravitonRadiationVolume.lean) | 53 | current |  |  |
+| [HLLActualTidalBandwidthWitness](../../LQG/Geometry/HLLActualTidalBandwidthWitness.lean) | 49 | current |  |  |
+| [HLLActualTwistReferenceEnergyFlow](../../LQG/Geometry/HLLActualTwistReferenceEnergyFlow.lean) | 72 | current |  |  |
+| [HLLActualTwistedBianchiEvolution](../../LQG/Geometry/HLLActualTwistedBianchiEvolution.lean) | 85 | current |  |  |
+| [HLLActualTwistedBianchiScalarFuture](../../LQG/Geometry/HLLActualTwistedBianchiScalarFuture.lean) | 49 | current |  |  |
+| [HLLActualTwistedFutureRelativeStress](../../LQG/Geometry/HLLActualTwistedFutureRelativeStress.lean) | 47 | current |  |  |
+| [HLLActualTwistedTorusMaterialSector](../../LQG/Geometry/HLLActualTwistedTorusMaterialSector.lean) | 82 | current |  |  |
+| [HLLActualTwoPolarizationHyperbolicTarget](../../LQG/Geometry/HLLActualTwoPolarizationHyperbolicTarget.lean) | 70 | current |  |  |
+| [HLLActualVacuumComplexJacobiTransport](../../LQG/Geometry/HLLActualVacuumComplexJacobiTransport.lean) | 46 | current |  |  |
+| [HLLActualVacuumDirectionalQubit](../../LQG/Geometry/HLLActualVacuumDirectionalQubit.lean) | 38 | current |  |  |
+| [HLLActualVacuumFoldAiry](../../LQG/Geometry/HLLActualVacuumFoldAiry.lean) | 41 | current |  |  |
+| [HLLActualVacuumOuterBridge](../../LQG/Geometry/HLLActualVacuumOuterBridge.lean) | 58 | current |  |  |
+| [HLLActualVacuumRadiativeCells](../../LQG/Geometry/HLLActualVacuumRadiativeCells.lean) | 46 | current |  |  |
+| [HLLActualVacuumTidalNullSignal](../../LQG/Geometry/HLLActualVacuumTidalNullSignal.lean) | 30 | current |  |  |
+| [HLLActualVacuumWeylConstraintResponse](../../LQG/Geometry/HLLActualVacuumWeylConstraintResponse.lean) | 59 | current |  |  |
+| [HLLActualVacuumWeylSpectralWindow](../../LQG/Geometry/HLLActualVacuumWeylSpectralWindow.lean) | 37 | current |  |  |
+| [HLLActualVolumeInInverseKernel](../../LQG/Geometry/HLLActualVolumeInInverseKernel.lean) | 32 | current |  |  |
+| [HLLActualVolumeMomentumHierarchy](../../LQG/Geometry/HLLActualVolumeMomentumHierarchy.lean) | 27 | current |  |  |
+| [HLLActualWeylChirpJacobian](../../LQG/Geometry/HLLActualWeylChirpJacobian.lean) | 90 | current |  |  |
+| [HLLActualWindowTidalQuantumPhase](../../LQG/Geometry/HLLActualWindowTidalQuantumPhase.lean) | 27 | current |  |  |
+| [HLLActualWordTelescoping](../../LQG/Geometry/HLLActualWordTelescoping.lean) | 144 | — |  | matched |
+| [HLLAreaAccelerationTransfer](../../LQG/Geometry/HLLAreaAccelerationTransfer.lean) | 25 | prior |  |  |
+| [HLLBrownGaussianSecondJetRelabel](../../LQG/Geometry/HLLBrownGaussianSecondJetRelabel.lean) | 34 | prior |  |  |
+| [HLLChronologicalMeasurement](../../LQG/Geometry/HLLChronologicalMeasurement.lean) | 188 | — |  | matched |
+| [HLLCoreWordSpill](../../LQG/Geometry/HLLCoreWordSpill.lean) | 62 | — |  | matched |
+| [HLLCurvatureWeylTransfer](../../LQG/Geometry/HLLCurvatureWeylTransfer.lean) | 20 | prior |  |  |
+| [HLLDirectMatterHistory](../../LQG/Geometry/HLLDirectMatterHistory.lean) | 186 | — |  | matched |
+| [HLLMatterAdjointCoefficients](../../LQG/Geometry/HLLMatterAdjointCoefficients.lean) | 136 | — |  | matched |
+| [HLLMatterAngularCovariance](../../LQG/Geometry/HLLMatterAngularCovariance.lean) | 110 | — |  | matched |
+| [HLLMatterBlockGauge](../../LQG/Geometry/HLLMatterBlockGauge.lean) | 120 | — |  | matched |
+| [HLLMatterFiniteCoframe](../../LQG/Geometry/HLLMatterFiniteCoframe.lean) | 232 | — |  | matched |
+| [HLLMatterFullGauge](../../LQG/Geometry/HLLMatterFullGauge.lean) | 192 | — |  | matched |
+| [HLLMatterPauliContraction](../../LQG/Geometry/HLLMatterPauliContraction.lean) | 37 | — |  | matched |
+| [HLLMatterVectorGauge](../../LQG/Geometry/HLLMatterVectorGauge.lean) | 98 | — |  | matched |
+| [HLLMetricDecoder](../../LQG/Geometry/HLLMetricDecoder.lean) | 289 | — |  | matched |
+| [HLLMetricMollification](../../LQG/Geometry/HLLMetricMollification.lean) | 405 | — |  | matched |
+| [HLLMicrolocalDuhamel](../../LQG/Geometry/HLLMicrolocalDuhamel.lean) | 133 | — |  | matched |
+| [HLLParallelFrame](../../LQG/Geometry/HLLParallelFrame.lean) | 283 | — |  | matched |
+| [HLLPhysicalTensorWightman](../../LQG/Geometry/HLLPhysicalTensorWightman.lean) | 26 | prior |  |  |
+| [HLLSharpAreaVelocity](../../LQG/Geometry/HLLSharpAreaVelocity.lean) | 32 | prior |  |  |
+| [HLLSlabCurvatureCausalPhase](../../LQG/Geometry/HLLSlabCurvatureCausalPhase.lean) | 20 | prior |  |  |
+| [HLLTensorLocalDustFlux](../../LQG/Geometry/HLLTensorLocalDustFlux.lean) | 26 | prior |  |  |
+| [HLLTensorQuantumVolumeBackreaction](../../LQG/Geometry/HLLTensorQuantumVolumeBackreaction.lean) | 22 | current |  |  |
+| [HLLTensorScalarConstraintTransfer](../../LQG/Geometry/HLLTensorScalarConstraintTransfer.lean) | 29 | prior |  |  |
+| [HLLTensorScalarShapeFeedback](../../LQG/Geometry/HLLTensorScalarShapeFeedback.lean) | 24 | prior |  |  |
+| [HaarFrameCoercivity](../../LQG/Geometry/HaarFrameCoercivity.lean) | 82 | prior |  |  |
+| [HaarTangentGeometry](../../LQG/Geometry/HaarTangentGeometry.lean) | 97 | prior |  |  |
+| [HalfGaussPairTrace](../../LQG/Geometry/HalfGaussPairTrace.lean) | 42 | prior |  |  |
+| [HalfGaussRSRadicand](../../LQG/Geometry/HalfGaussRSRadicand.lean) | 36 | prior |  |  |
+| [HalfHeavyPairOperator](../../LQG/Geometry/HalfHeavyPairOperator.lean) | 34 | prior |  |  |
+| [HalfSpinActual](../../LQG/Geometry/HalfSpinActual.lean) | 98 | prior |  |  |
+| [HalfSpinAngles](../../LQG/Geometry/HalfSpinAngles.lean) | 85 | prior |  |  |
+| [HalfSpinPairCasimir](../../LQG/Geometry/HalfSpinPairCasimir.lean) | 31 | prior |  |  |
+| [HalfSpinShapeMatrixUnits](../../LQG/Geometry/HalfSpinShapeMatrixUnits.lean) | 86 | prior |  |  |
+| [HalfSwapVolumeArm](../../LQG/Geometry/HalfSwapVolumeArm.lean) | 17 | prior |  |  |
+| [HalfTripleAbsolute](../../LQG/Geometry/HalfTripleAbsolute.lean) | 29 | prior |  |  |
+| [HanLiuActualBackgroundMaterialCausality](../../LQG/Geometry/HanLiuActualBackgroundMaterialCausality.lean) | 128 | current |  |  |
+| [HanLiuActualCausalAdmissibleData](../../LQG/Geometry/HanLiuActualCausalAdmissibleData.lean) | 58 | current |  |  |
+| [HanLiuActualCausalResolutionError](../../LQG/Geometry/HanLiuActualCausalResolutionError.lean) | 52 | current |  |  |
+| [HanLiuActualDustKeplerComparison](../../LQG/Geometry/HanLiuActualDustKeplerComparison.lean) | 46 | current |  |  |
+| [HanLiuActualFixedHMatterShapeBackreaction](../../LQG/Geometry/HanLiuActualFixedHMatterShapeBackreaction.lean) | 69 | current |  |  |
+| [HanLiuActualFixedHNeighbourSignal](../../LQG/Geometry/HanLiuActualFixedHNeighbourSignal.lean) | 63 | current |  |  |
+| [HanLiuActualFixedHScalarKickGeometry](../../LQG/Geometry/HanLiuActualFixedHScalarKickGeometry.lean) | 75 | current |  |  |
+| [HanLiuActualFixedPlanckMacroscopicScaling](../../LQG/Geometry/HanLiuActualFixedPlanckMacroscopicScaling.lean) | 51 | current |  |  |
+| [HanLiuActualFixedPlanckMatterWardPhase](../../LQG/Geometry/HanLiuActualFixedPlanckMatterWardPhase.lean) | 46 | current |  |  |
+| [HanLiuActualForwardBoundedGeometryTomography](../../LQG/Geometry/HanLiuActualForwardBoundedGeometryTomography.lean) | 54 | current |  |  |
+| [HanLiuActualFullSourceDistanceLocality](../../LQG/Geometry/HanLiuActualFullSourceDistanceLocality.lean) | 92 | current |  |  |
+| [HanLiuActualMetricNullFront](../../LQG/Geometry/HanLiuActualMetricNullFront.lean) | 47 | current |  |  |
+| [HanLiuActualMomentumResolvedMatterGeometryEntropy](../../LQG/Geometry/HanLiuActualMomentumResolvedMatterGeometryEntropy.lean) | 62 | current |  |  |
+| [HanLiuActualNonuniformRelativeMetricResponse](../../LQG/Geometry/HanLiuActualNonuniformRelativeMetricResponse.lean) | 69 | current |  |  |
+| [HanLiuActualNonuniformRelativeScalarStress](../../LQG/Geometry/HanLiuActualNonuniformRelativeScalarStress.lean) | 62 | current |  |  |
+| [HanLiuActualNonuniformRoughRelativeMetric](../../LQG/Geometry/HanLiuActualNonuniformRoughRelativeMetric.lean) | 65 | current |  |  |
+| [HanLiuActualNonuniformScalarAllModeEnergy](../../LQG/Geometry/HanLiuActualNonuniformScalarAllModeEnergy.lean) | 59 | current |  |  |
+| [HanLiuActualNonuniformScalarThermalSpectrum](../../LQG/Geometry/HanLiuActualNonuniformScalarThermalSpectrum.lean) | 72 | current |  |  |
+| [HanLiuActualNonzeroCurrentGevreyCausality](../../LQG/Geometry/HanLiuActualNonzeroCurrentGevreyCausality.lean) | 96 | current |  |  |
+| [HanLiuActualNonzeroCurrentHalfOrderGevrey](../../LQG/Geometry/HanLiuActualNonzeroCurrentHalfOrderGevrey.lean) | 92 | current |  |  |
+| [HanLiuActualNonzeroCurrentReciprocalVolumeSignal](../../LQG/Geometry/HanLiuActualNonzeroCurrentReciprocalVolumeSignal.lean) | 58 | current |  |  |
+| [HanLiuActualNonzeroCurrentThirdOrderGevrey](../../LQG/Geometry/HanLiuActualNonzeroCurrentThirdOrderGevrey.lean) | 90 | current |  |  |
+| [HanLiuActualNonzeroCurrentVolumeSignal](../../LQG/Geometry/HanLiuActualNonzeroCurrentVolumeSignal.lean) | 63 | current |  |  |
+| [HanLiuActualNullFocusingDustReadout](../../LQG/Geometry/HanLiuActualNullFocusingDustReadout.lean) | 62 | current |  |  |
+| [HanLiuActualNullPolarizationTransport](../../LQG/Geometry/HanLiuActualNullPolarizationTransport.lean) | 62 | current |  |  |
+| [HanLiuActualNullWeylTomography](../../LQG/Geometry/HanLiuActualNullWeylTomography.lean) | 55 | current |  |  |
+| [HanLiuActualPhysicalChargeClockSelection](../../LQG/Geometry/HanLiuActualPhysicalChargeClockSelection.lean) | 56 | current |  |  |
+| [HanLiuActualQuantumMaterialMomentumExchange](../../LQG/Geometry/HanLiuActualQuantumMaterialMomentumExchange.lean) | 58 | current |  |  |
+| [HanLiuActualRelationalGeometryWeylState](../../LQG/Geometry/HanLiuActualRelationalGeometryWeylState.lean) | 58 | current |  |  |
+| [HanLiuActualScalarBoundaryCurrent](../../LQG/Geometry/HanLiuActualScalarBoundaryCurrent.lean) | 60 | current |  |  |
+| [HanLiuActualScalarConditionalLongEntanglement](../../LQG/Geometry/HanLiuActualScalarConditionalLongEntanglement.lean) | 82 | current |  |  |
+| [HanLiuActualScalarDustRecollapse](../../LQG/Geometry/HanLiuActualScalarDustRecollapse.lean) | 62 | current |  |  |
+| [HanLiuActualScalarEndpointSpinConservation](../../LQG/Geometry/HanLiuActualScalarEndpointSpinConservation.lean) | 72 | current |  |  |
+| [HanLiuActualScalarGeneratedMagneticWeyl](../../LQG/Geometry/HanLiuActualScalarGeneratedMagneticWeyl.lean) | 46 | current |  |  |
+| [HanLiuActualScalarLongPathPropagation](../../LQG/Geometry/HanLiuActualScalarLongPathPropagation.lean) | 81 | current |  |  |
+| [HanLiuActualScalarPetrovTransition](../../LQG/Geometry/HanLiuActualScalarPetrovTransition.lean) | 47 | current |  |  |
+| [HanLiuActualScalarRelationalClockCovariance](../../LQG/Geometry/HanLiuActualScalarRelationalClockCovariance.lean) | 54 | current |  |  |
+| [HanLiuActualScalarToGravityQuantumChannel](../../LQG/Geometry/HanLiuActualScalarToGravityQuantumChannel.lean) | 58 | current |  |  |
+| [HanLiuActualScalarUnconditionalQuantumChannel](../../LQG/Geometry/HanLiuActualScalarUnconditionalQuantumChannel.lean) | 82 | current |  |  |
+| [HanLiuActualShiftParityExtension](../../LQG/Geometry/HanLiuActualShiftParityExtension.lean) | 58 | current |  |  |
+| [HanLiuActualSignedMatterEnergyFlow](../../LQG/Geometry/HanLiuActualSignedMatterEnergyFlow.lean) | 58 | current |  |  |
+| [HanLiuActualTensorNullFront](../../LQG/Geometry/HanLiuActualTensorNullFront.lean) | 48 | current |  |  |
+| [HanLiuActualThermalAnalyticFullMetric](../../LQG/Geometry/HanLiuActualThermalAnalyticFullMetric.lean) | 60 | current |  |  |
+| [HanLiuActualThermalRadiationTransport](../../LQG/Geometry/HanLiuActualThermalRadiationTransport.lean) | 57 | current |  |  |
+| [HanLiuActualTotalMatterWardAlgebra](../../LQG/Geometry/HanLiuActualTotalMatterWardAlgebra.lean) | 64 | current |  |  |
+| [HanLiuActualTranslationSymmetricExtension](../../LQG/Geometry/HanLiuActualTranslationSymmetricExtension.lean) | 83 | current |  |  |
+| [HanLiuAllTensorPairDetuning](../../LQG/Geometry/HanLiuAllTensorPairDetuning.lean) | 42 | prior |  |  |
+| [HanLiuAllTensorScatteringEnergy](../../LQG/Geometry/HanLiuAllTensorScatteringEnergy.lean) | 44 | prior |  |  |
+| [HanLiuHomogeneousShearVacuumContact](../../LQG/Geometry/HanLiuHomogeneousShearVacuumContact.lean) | 46 | prior |  |  |
+| [HanLiuMaterialCovariantVacuumSubtraction](../../LQG/Geometry/HanLiuMaterialCovariantVacuumSubtraction.lean) | 40 | prior |  |  |
+| [HanLiuMaterialMetricCausalHierarchy](../../LQG/Geometry/HanLiuMaterialMetricCausalHierarchy.lean) | 84 | current |  |  |
+| [HanLiuMesoscopicShearBranchBackreaction](../../LQG/Geometry/HanLiuMesoscopicShearBranchBackreaction.lean) | 39 | prior |  |  |
+| [HanLiuMixedBandEnergyDomain](../../LQG/Geometry/HanLiuMixedBandEnergyDomain.lean) | 40 | prior |  |  |
+| [HanLiuMixedCausalSpatialResponse](../../LQG/Geometry/HanLiuMixedCausalSpatialResponse.lean) | 99 | current |  |  |
+| [HanLiuMixedSecondOrderReturnPhase](../../LQG/Geometry/HanLiuMixedSecondOrderReturnPhase.lean) | 41 | prior |  |  |
+| [HanLiuMovingSpectralBianchiStress](../../LQG/Geometry/HanLiuMovingSpectralBianchiStress.lean) | 53 | prior |  |  |
+| [HanLiuOperationalMetricFromNullFront](../../LQG/Geometry/HanLiuOperationalMetricFromNullFront.lean) | 57 | current |  |  |
+| [HanLiuPhysicalSpectralCasimir](../../LQG/Geometry/HanLiuPhysicalSpectralCasimir.lean) | 54 | prior |  |  |
+| [HanLiuPlanarDilationalCharge](../../LQG/Geometry/HanLiuPlanarDilationalCharge.lean) | 41 | prior |  |  |
+| [HanLiuPlanarGraphWardDefect](../../LQG/Geometry/HanLiuPlanarGraphWardDefect.lean) | 47 | prior |  |  |
+| [HanLiuPlanarScalingClockEcho](../../LQG/Geometry/HanLiuPlanarScalingClockEcho.lean) | 41 | prior |  |  |
+| [HanLiuScalarAdiabaticStressPreservation](../../LQG/Geometry/HanLiuScalarAdiabaticStressPreservation.lean) | 31 | prior |  |  |
+| [HanLiuScalarCausalBorn](../../LQG/Geometry/HanLiuScalarCausalBorn.lean) | 38 | prior |  |  |
+| [HanLiuScalarDustEnergyVolumeWard](../../LQG/Geometry/HanLiuScalarDustEnergyVolumeWard.lean) | 46 | prior |  |  |
+| [HanLiuScalarExchangeTensorCausalFeedback](../../LQG/Geometry/HanLiuScalarExchangeTensorCausalFeedback.lean) | 47 | current |  |  |
+| [HanLiuScalarFockRegularity](../../LQG/Geometry/HanLiuScalarFockRegularity.lean) | 40 | prior |  |  |
+| [HanLiuScalarFullLinearMetricConstraint](../../LQG/Geometry/HanLiuScalarFullLinearMetricConstraint.lean) | 44 | prior |  |  |
+| [HanLiuScalarGradientCoupling](../../LQG/Geometry/HanLiuScalarGradientCoupling.lean) | 29 | prior |  |  |
+| [HanLiuScalarLocalTensorConstraint](../../LQG/Geometry/HanLiuScalarLocalTensorConstraint.lean) | 45 | prior |  |  |
+| [HanLiuScalarPairTensorEntanglement](../../LQG/Geometry/HanLiuScalarPairTensorEntanglement.lean) | 51 | prior |  |  |
+| [HanLiuScalarRetardedPhasePreparation](../../LQG/Geometry/HanLiuScalarRetardedPhasePreparation.lean) | 34 | prior |  |  |
+| [HanLiuScalarSpectralPhaseVariational](../../LQG/Geometry/HanLiuScalarSpectralPhaseVariational.lean) | 41 | prior |  |  |
+| [HanLiuScalarStressDomain](../../LQG/Geometry/HanLiuScalarStressDomain.lean) | 39 | prior |  |  |
+| [HanLiuScalarStressRetardedBoundary](../../LQG/Geometry/HanLiuScalarStressRetardedBoundary.lean) | 32 | prior |  |  |
+| [HanLiuScalarTensorAdiabaticDressing](../../LQG/Geometry/HanLiuScalarTensorAdiabaticDressing.lean) | 47 | prior |  |  |
+| [HanLiuScalarTensorFiniteClock](../../LQG/Geometry/HanLiuScalarTensorFiniteClock.lean) | 44 | prior |  |  |
+| [HanLiuScalarTensorReciprocalSideband](../../LQG/Geometry/HanLiuScalarTensorReciprocalSideband.lean) | 40 | prior |  |  |
+| [HanLiuScalarTensorUVPair](../../LQG/Geometry/HanLiuScalarTensorUVPair.lean) | 68 | prior |  |  |
+| [HanLiuShearBranchScalarVisibility](../../LQG/Geometry/HanLiuShearBranchScalarVisibility.lean) | 39 | prior |  |  |
+| [HandednessBlindProtocols](../../LQG/Geometry/HandednessBlindProtocols.lean) | 79 | prior |  |  |
+| [HelicalVacuumParticle](../../LQG/Geometry/HelicalVacuumParticle.lean) | 25 | prior |  |  |
+| [HermitianSpinorCriterion](../../LQG/Geometry/HermitianSpinorCriterion.lean) | 94 | prior |  |  |
+| [HeronBondGeometry](../../LQG/Geometry/HeronBondGeometry.lean) | 79 | prior |  |  |
+| [HeronCutEstimates](../../LQG/Geometry/HeronCutEstimates.lean) | 111 | prior |  |  |
+| [HeronPhysicalGap](../../LQG/Geometry/HeronPhysicalGap.lean) | 108 | prior |  |  |
+| [HeronReducedFlux](../../LQG/Geometry/HeronReducedFlux.lean) | 76 | prior |  |  |
+| [HighValenceAdmissibility](../../LQG/Geometry/HighValenceAdmissibility.lean) | 97 | prior |  |  |
+| [HighValenceCasimir](../../LQG/Geometry/HighValenceCasimir.lean) | 73 | prior |  |  |
+| [HighValenceChannelCount](../../LQG/Geometry/HighValenceChannelCount.lean) | 83 | prior |  |  |
+| [HighValenceChannelFrame](../../LQG/Geometry/HighValenceChannelFrame.lean) | 57 | prior |  |  |
+| [HighValenceChannelRank](../../LQG/Geometry/HighValenceChannelRank.lean) | 45 | prior |  |  |
+| [HighValenceDipoleDensity](../../LQG/Geometry/HighValenceDipoleDensity.lean) | 58 | — |  |  |
+| [HighValenceDipoleEntropy](../../LQG/Geometry/HighValenceDipoleEntropy.lean) | 52 | — |  |  |
+| [HighValenceDipoleGeometry](../../LQG/Geometry/HighValenceDipoleGeometry.lean) | 91 | — |  |  |
+| [HighValenceDipoleMatching](../../LQG/Geometry/HighValenceDipoleMatching.lean) | 86 | — |  |  |
+| [HighValenceDipoleState](../../LQG/Geometry/HighValenceDipoleState.lean) | 112 | prior |  |  |
+| [HighValenceFusionPaths](../../LQG/Geometry/HighValenceFusionPaths.lean) | 83 | prior |  |  |
+| [HighValenceHaarRank](../../LQG/Geometry/HighValenceHaarRank.lean) | 55 | prior |  |  |
+| [HighValenceHomSpace](../../LQG/Geometry/HighValenceHomSpace.lean) | 96 | prior |  |  |
+| [HighValenceMeasuredSpin](../../LQG/Geometry/HighValenceMeasuredSpin.lean) | 128 | prior |  |  |
+| [HighValenceMixedRank](../../LQG/Geometry/HighValenceMixedRank.lean) | 40 | prior |  |  |
+| [HighValencePhysicalDecomposition](../../LQG/Geometry/HighValencePhysicalDecomposition.lean) | 67 | prior |  |  |
+| [HighValenceRealHaar](../../LQG/Geometry/HighValenceRealHaar.lean) | 81 | prior |  |  |
+| [HighValenceSchurChannels](../../LQG/Geometry/HighValenceSchurChannels.lean) | 66 | prior |  |  |
+| [HingeDeficit](../../LQG/Geometry/HingeDeficit.lean) | 100 | prior |  |  |
+| [HusimiAngularInterpolation](../../LQG/Geometry/HusimiAngularInterpolation.lean) | 133 | prior |  |  |
+| [HusimiClosedProbeGrid](../../LQG/Geometry/HusimiClosedProbeGrid.lean) | 97 | prior |  |  |
+| [HusimiConicDivision](../../LQG/Geometry/HusimiConicDivision.lean) | 93 | prior |  |  |
+| [InterfaceCompatibility](../../LQG/Geometry/InterfaceCompatibility.lean) | 16 | prior |  |  |
+| [InterfaceLengthReadout](../../LQG/Geometry/InterfaceLengthReadout.lean) | 25 | prior |  |  |
+| [IntertwinerWeylKernel](../../LQG/Geometry/IntertwinerWeylKernel.lean) | 19 | prior |  |  |
+| [IsotropicDipoleCoefficients](../../LQG/Geometry/IsotropicDipoleCoefficients.lean) | 66 | prior |  |  |
+| [IsotropicDipoleSeparability](../../LQG/Geometry/IsotropicDipoleSeparability.lean) | 74 | prior |  |  |
+| [JacobiLowEnergyBarrier](../../LQG/Geometry/JacobiLowEnergyBarrier.lean) | 127 | prior |  |  |
+| [JacobiShapeMetric](../../LQG/Geometry/JacobiShapeMetric.lean) | 84 | prior |  |  |
+| [KuhnBoundaryArrival](../../LQG/Geometry/KuhnBoundaryArrival.lean) | 62 | prior |  |  |
+| [KuhnMatterCurvature](../../LQG/Geometry/KuhnMatterCurvature.lean) | 32 | prior |  |  |
+| [KuhnRVAcousticTensor](../../LQG/Geometry/KuhnRVAcousticTensor.lean) | 56 | prior |  |  |
+| [KuhnRVBoundaryMetric](../../LQG/Geometry/KuhnRVBoundaryMetric.lean) | 56 | prior |  |  |
+| [LabeledMagneticFunctional](../../LQG/Geometry/LabeledMagneticFunctional.lean) | 80 | prior |  |  |
+| [LabeledPauliEdges](../../LQG/Geometry/LabeledPauliEdges.lean) | 67 | prior |  |  |
+| [LaminatedMatterRegge](../../LQG/Geometry/LaminatedMatterRegge.lean) | 22 | prior |  |  |
+| [LargeFaceBetaSpectrum](../../LQG/Geometry/LargeFaceBetaSpectrum.lean) | 39 | prior |  |  |
+| [LargeFaceMatterReadout](../../LQG/Geometry/LargeFaceMatterReadout.lean) | 53 | prior |  |  |
+| [LargeFaceOscillator](../../LQG/Geometry/LargeFaceOscillator.lean) | 39 | prior |  |  |
+| [LegSubsetLift](../../LQG/Geometry/LegSubsetLift.lean) | 75 | prior |  |  |
+| [LegendreSchwingerChart](../../LQG/Geometry/LegendreSchwingerChart.lean) | 114 | prior |  |  |
+| [LengthReality](../../LQG/Geometry/LengthReality.lean) | 84 | prior |  |  |
+| [MagneticBendingPrecession](../../LQG/Geometry/MagneticBendingPrecession.lean) | 31 | prior |  |  |
+| [MagneticCutTransitions](../../LQG/Geometry/MagneticCutTransitions.lean) | 63 | prior |  |  |
+| [MagneticGramTensor](../../LQG/Geometry/MagneticGramTensor.lean) | 27 | prior |  |  |
+| [MagneticHaarWordJet](../../LQG/Geometry/MagneticHaarWordJet.lean) | 50 | prior |  |  |
+| [MagneticHalfLocalVolume](../../LQG/Geometry/MagneticHalfLocalVolume.lean) | 44 | prior |  |  |
+| [MagneticHusimiTomography](../../LQG/Geometry/MagneticHusimiTomography.lean) | 91 | prior |  |  |
+| [MagneticPathExchange](../../LQG/Geometry/MagneticPathExchange.lean) | 69 | prior |  |  |
+| [MarkedBondHierarchy](../../LQG/Geometry/MarkedBondHierarchy.lean) | 54 | prior |  |  |
+| [MarkedMagneticRead](../../LQG/Geometry/MarkedMagneticRead.lean) | 110 | prior |  |  |
+| [MatchedDualCurrent](../../LQG/Geometry/MatchedDualCurrent.lean) | 8 | prior |  |  |
+| [MatterGraspTransport](../../LQG/Geometry/MatterGraspTransport.lean) | 23 | prior |  |  |
+| [MatterLayerImpedance](../../LQG/Geometry/MatterLayerImpedance.lean) | 11 | prior |  |  |
+| [MicroscopicFaceLimit](../../LQG/Geometry/MicroscopicFaceLimit.lean) | 60 | prior |  |  |
+| [MinkowskiPOVMWindow](../../LQG/Geometry/MinkowskiPOVMWindow.lean) | 21 | prior |  |  |
+| [MirrorHaarGeometry](../../LQG/Geometry/MirrorHaarGeometry.lean) | 60 | prior |  |  |
+| [MirrorProductEnvelope](../../LQG/Geometry/MirrorProductEnvelope.lean) | 107 | prior |  |  |
+| [MixedGaussRowSquare](../../LQG/Geometry/MixedGaussRowSquare.lean) | 58 | prior |  |  |
+| [MixedGaussVolumeRegister](../../LQG/Geometry/MixedGaussVolumeRegister.lean) | 67 | prior |  |  |
+| [MixedLegMagneticCasimir](../../LQG/Geometry/MixedLegMagneticCasimir.lean) | 39 | prior |  |  |
+| [MixedRSScalar](../../LQG/Geometry/MixedRSScalar.lean) | 22 | prior |  |  |
+| [MixedTripleMagneticArms](../../LQG/Geometry/MixedTripleMagneticArms.lean) | 36 | prior |  |  |
+| [MixedTripleMagneticCube](../../LQG/Geometry/MixedTripleMagneticCube.lean) | 58 | prior |  |  |
+| [MixedValenceMatterClock](../../LQG/Geometry/MixedValenceMatterClock.lean) | 16 | prior |  |  |
+| [MixedVolumePairDifference](../../LQG/Geometry/MixedVolumePairDifference.lean) | 42 | prior |  |  |
+| [NamedHeavyGaussWard](../../LQG/Geometry/NamedHeavyGaussWard.lean) | 54 | prior |  |  |
+| [NamedHeavyPairAction](../../LQG/Geometry/NamedHeavyPairAction.lean) | 46 | prior |  |  |
+| [NamedMagneticPauli](../../LQG/Geometry/NamedMagneticPauli.lean) | 67 | prior |  |  |
+| [NamedMixedSquare](../../LQG/Geometry/NamedMixedSquare.lean) | 49 | prior |  |  |
+| [NewtonSpectralInversion](../../LQG/Geometry/NewtonSpectralInversion.lean) | 93 | prior |  |  |
+| [NondegenerateCoherentTetra](../../LQG/Geometry/NondegenerateCoherentTetra.lean) | 112 | prior |  |  |
+| [ObservableMarkedPaths](../../LQG/Geometry/ObservableMarkedPaths.lean) | 73 | prior |  |  |
+| [OddMagneticVolterra](../../LQG/Geometry/OddMagneticVolterra.lean) | 35 | prior |  |  |
+| [OneHalfHeronReadout](../../LQG/Geometry/OneHalfHeronReadout.lean) | 75 | prior |  |  |
+| [OneHalfMeasuredVolume](../../LQG/Geometry/OneHalfMeasuredVolume.lean) | 21 | prior |  |  |
+| [OrderedCircuitEnergy](../../LQG/Geometry/OrderedCircuitEnergy.lean) | 75 | prior |  |  |
+| [OrderedPairDispersion](../../LQG/Geometry/OrderedPairDispersion.lean) | 32 | prior |  |  |
+| [OrientedFluxContractions](../../LQG/Geometry/OrientedFluxContractions.lean) | 42 | prior |  |  |
+| [OrientedShapeCommutator](../../LQG/Geometry/OrientedShapeCommutator.lean) | 109 | prior |  |  |
+| [OrientedTripleIncidence](../../LQG/Geometry/OrientedTripleIncidence.lean) | 66 | prior |  |  |
+| [OrientedVertex](../../LQG/Geometry/OrientedVertex.lean) | 124 | prior |  |  |
+| [PacketRelabeling](../../LQG/Geometry/PacketRelabeling.lean) | 73 | prior |  |  |
+| [PairPairMagneticMoment](../../LQG/Geometry/PairPairMagneticMoment.lean) | 49 | prior |  |  |
+| [PairedClassicalShape](../../LQG/Geometry/PairedClassicalShape.lean) | 114 | prior |  |  |
+| [PairedCoherentRank](../../LQG/Geometry/PairedCoherentRank.lean) | 81 | prior |  |  |
+| [PairedContinuantBudget](../../LQG/Geometry/PairedContinuantBudget.lean) | 73 | prior |  |  |
+| [PairedGapFactors](../../LQG/Geometry/PairedGapFactors.lean) | 81 | prior |  |  |
+| [PairedInverseBudget](../../LQG/Geometry/PairedInverseBudget.lean) | 139 | prior |  |  |
+| [PairedInverseTransfer](../../LQG/Geometry/PairedInverseTransfer.lean) | 123 | prior |  |  |
+| [PairedLargePartner](../../LQG/Geometry/PairedLargePartner.lean) | 74 | prior |  |  |
+| [PairedMonomialTransfers](../../LQG/Geometry/PairedMonomialTransfers.lean) | 57 | prior |  |  |
+| [PairedOppositeAngle](../../LQG/Geometry/PairedOppositeAngle.lean) | 31 | prior |  |  |
+| [PairedPhysicalGap](../../LQG/Geometry/PairedPhysicalGap.lean) | 96 | prior |  |  |
+| [PairedPhysicalTransfer](../../LQG/Geometry/PairedPhysicalTransfer.lean) | 53 | prior |  |  |
+| [PairedSpectralParity](../../LQG/Geometry/PairedSpectralParity.lean) | 61 | prior |  |  |
+| [PairedSpinHaarSpan](../../LQG/Geometry/PairedSpinHaarSpan.lean) | 66 | prior |  |  |
+| [PairedSpinorLift](../../LQG/Geometry/PairedSpinorLift.lean) | 66 | prior |  |  |
+| [PairedVolumeColumns](../../LQG/Geometry/PairedVolumeColumns.lean) | 70 | prior |  |  |
+| [PairedVolumeFluctuation](../../LQG/Geometry/PairedVolumeFluctuation.lean) | 63 | prior |  |  |
+| [PairedVolumeMetric](../../LQG/Geometry/PairedVolumeMetric.lean) | 56 | prior |  |  |
+| [PairedVolumeSpectralReadout](../../LQG/Geometry/PairedVolumeSpectralReadout.lean) | 72 | prior |  |  |
+| [PairedVolumeTrace](../../LQG/Geometry/PairedVolumeTrace.lean) | 57 | prior |  |  |
+| [PauliGrasp](../../LQG/Geometry/PauliGrasp.lean) | 53 | prior |  |  |
+| [PhysicalGaussVolumeKernel](../../LQG/Geometry/PhysicalGaussVolumeKernel.lean) | 70 | prior |  |  |
+| [PhysicalGraspCasimir](../../LQG/Geometry/PhysicalGraspCasimir.lean) | 57 | prior |  |  |
+| [PhysicalPauliPermutations](../../LQG/Geometry/PhysicalPauliPermutations.lean) | 68 | prior |  |  |
+| [PhysicalPositiveVolumeMultiplicity](../../LQG/Geometry/PhysicalPositiveVolumeMultiplicity.lean) | 91 | prior |  |  |
+| [PhysicalSignedVolumeRank](../../LQG/Geometry/PhysicalSignedVolumeRank.lean) | 49 | prior |  |  |
+| [PhysicalVolumeFourthPower](../../LQG/Geometry/PhysicalVolumeFourthPower.lean) | 57 | prior |  |  |
+| [PlanarVolumeRank](../../LQG/Geometry/PlanarVolumeRank.lean) | 16 | prior |  |  |
+| [PolyhedralMetricReconstruction](../../LQG/Geometry/PolyhedralMetricReconstruction.lean) | 18 | prior |  |  |
+| [PolyhedronAxialCharacter](../../LQG/Geometry/PolyhedronAxialCharacter.lean) | 57 | prior |  |  |
+| [PolyhedronVolumeFlow](../../LQG/Geometry/PolyhedronVolumeFlow.lean) | 15 | prior |  |  |
+| [PortShapeTransfer](../../LQG/Geometry/PortShapeTransfer.lean) | 29 | prior |  |  |
+| [PrismDarkSectorWindow](../../LQG/Geometry/PrismDarkSectorWindow.lean) | 32 | prior |  |  |
+| [PrismDoubleArcsine](../../LQG/Geometry/PrismDoubleArcsine.lean) | 23 | prior |  |  |
+| [PrismVolumeParityIndex](../../LQG/Geometry/PrismVolumeParityIndex.lean) | 31 | prior |  |  |
+| [PrivateTetraVolumeSkeleton](../../LQG/Geometry/PrivateTetraVolumeSkeleton.lean) | 17 | prior |  |  |
+| [ProjectedBornHalf](../../LQG/Geometry/ProjectedBornHalf.lean) | 148 | prior |  |  |
+| [ProjectedGraspHalf](../../LQG/Geometry/ProjectedGraspHalf.lean) | 149 | prior |  |  |
+| [ProjectedLocalReadout](../../LQG/Geometry/ProjectedLocalReadout.lean) | 87 | prior |  |  |
+| [ProjectionProbeKernels](../../LQG/Geometry/ProjectionProbeKernels.lean) | 42 | prior |  |  |
+| [ProjectionReflectionDet](../../LQG/Geometry/ProjectionReflectionDet.lean) | 43 | prior |  |  |
+| [QSDArcHaarMetric](../../LQG/Geometry/QSDArcHaarMetric.lean) | 20 | prior |  |  |
+| [QSDArcParentPeeling](../../LQG/Geometry/QSDArcParentPeeling.lean) | 105 | prior |  |  |
+| [QSDClosedReggeBianchi](../../LQG/Geometry/QSDClosedReggeBianchi.lean) | 72 | prior |  |  |
+| [QSDClosedShapeStrength](../../LQG/Geometry/QSDClosedShapeStrength.lean) | 17 | prior |  |  |
+| [QSDCorrelatedRefinementVolume](../../LQG/Geometry/QSDCorrelatedRefinementVolume.lean) | 80 | prior |  |  |
+| [QSDCycleWard](../../LQG/Geometry/QSDCycleWard.lean) | 27 | prior |  |  |
+| [QSDDustFiniteTowerIsolation](../../LQG/Geometry/QSDDustFiniteTowerIsolation.lean) | 42 | prior |  |  |
+| [QSDDustGrowingOrderedLoop](../../LQG/Geometry/QSDDustGrowingOrderedLoop.lean) | 32 | prior |  |  |
+| [QSDDustJointAreaVelocityGap](../../LQG/Geometry/QSDDustJointAreaVelocityGap.lean) | 39 | prior |  |  |
+| [QSDDustMetricVelocityVariance](../../LQG/Geometry/QSDDustMetricVelocityVariance.lean) | 30 | prior |  |  |
+| [QSDExactHalfBranch](../../LQG/Geometry/QSDExactHalfBranch.lean) | 11 | prior |  |  |
+| [QSDExtendedCofactor](../../LQG/Geometry/QSDExtendedCofactor.lean) | 9 | prior |  |  |
+| [QSDFiberVolumeMoments](../../LQG/Geometry/QSDFiberVolumeMoments.lean) | 36 | prior |  |  |
+| [QSDGenericValenceGradient](../../LQG/Geometry/QSDGenericValenceGradient.lean) | 70 | prior |  |  |
+| [QSDGenericValenceParity](../../LQG/Geometry/QSDGenericValenceParity.lean) | 149 | prior |  |  |
+| [QSDGowdyDyadicChargeRefinement](../../LQG/Geometry/QSDGowdyDyadicChargeRefinement.lean) | 68 | current |  |  |
+| [QSDGowdyPhysicalFluctuationKernel](../../LQG/Geometry/QSDGowdyPhysicalFluctuationKernel.lean) | 62 | current |  |  |
+| [QSDGowdyVacuumSpinFilter](../../LQG/Geometry/QSDGowdyVacuumSpinFilter.lean) | 51 | current |  |  |
+| [QSDHyperbolicVacuumTwist](../../LQG/Geometry/QSDHyperbolicVacuumTwist.lean) | 22 | prior |  |  |
+| [QSDIntrinsicArcAddresses](../../LQG/Geometry/QSDIntrinsicArcAddresses.lean) | 56 | prior |  |  |
+| [QSDIsometricPhysicalLift](../../LQG/Geometry/QSDIsometricPhysicalLift.lean) | 12 | prior |  |  |
+| [QSDKleinJointRetuning](../../LQG/Geometry/QSDKleinJointRetuning.lean) | 60 | prior |  |  |
+| [QSDLevelOneFiber](../../LQG/Geometry/QSDLevelOneFiber.lean) | 9 | prior |  |  |
+| [QSDMasterALMExactVertexProduct](../../LQG/Geometry/QSDMasterALMExactVertexProduct.lean) | 34 | prior |  |  |
+| [QSDMasterALMInvariantIntegerSector](../../LQG/Geometry/QSDMasterALMInvariantIntegerSector.lean) | 50 | prior |  |  |
+| [QSDMasterALMLinkRetargetFirstJet](../../LQG/Geometry/QSDMasterALMLinkRetargetFirstJet.lean) | 27 | prior |  |  |
+| [QSDMasterALMMacroLinkWedge](../../LQG/Geometry/QSDMasterALMMacroLinkWedge.lean) | 33 | prior |  |  |
+| [QSDMasterALMNonlocalLinkPhaseClock](../../LQG/Geometry/QSDMasterALMNonlocalLinkPhaseClock.lean) | 37 | prior |  |  |
+| [QSDMasterALMOptionalWedgeRate](../../LQG/Geometry/QSDMasterALMOptionalWedgeRate.lean) | 26 | prior |  |  |
+| [QSDMasterALMRetargetFiniteClock](../../LQG/Geometry/QSDMasterALMRetargetFiniteClock.lean) | 33 | prior |  |  |
+| [QSDMasterALMScaledMetricStationarity](../../LQG/Geometry/QSDMasterALMScaledMetricStationarity.lean) | 20 | prior |  |  |
+| [QSDMasterAlternatingSeed](../../LQG/Geometry/QSDMasterAlternatingSeed.lean) | 136 | prior |  |  |
+| [QSDMasterDensityMismatch](../../LQG/Geometry/QSDMasterDensityMismatch.lean) | 21 | prior |  |  |
+| [QSDMasterJointMinors](../../LQG/Geometry/QSDMasterJointMinors.lean) | 94 | prior |  |  |
+| [QSDMasterMagneticJets](../../LQG/Geometry/QSDMasterMagneticJets.lean) | 67 | prior |  |  |
+| [QSDMasterMetricPreservingLinkInsertion](../../LQG/Geometry/QSDMasterMetricPreservingLinkInsertion.lean) | 37 | prior |  |  |
+| [QSDMasterRegularScale](../../LQG/Geometry/QSDMasterRegularScale.lean) | 35 | prior |  |  |
+| [QSDMasterSeparatedMoments](../../LQG/Geometry/QSDMasterSeparatedMoments.lean) | 45 | prior |  |  |
+| [QSDMasterSpectralColumns](../../LQG/Geometry/QSDMasterSpectralColumns.lean) | 44 | prior |  |  |
+| [QSDMasterTransferDominance](../../LQG/Geometry/QSDMasterTransferDominance.lean) | 20 | prior |  |  |
+| [QSDMasterTransportCoherenceWitness](../../LQG/Geometry/QSDMasterTransportCoherenceWitness.lean) | 30 | prior |  |  |
+| [QSDMasterTransportFixedColorBell](../../LQG/Geometry/QSDMasterTransportFixedColorBell.lean) | 36 | prior |  |  |
+| [QSDMasterTransportImperfectMatch](../../LQG/Geometry/QSDMasterTransportImperfectMatch.lean) | 25 | prior |  |  |
+| [QSDMasterVisibleFluxMatrix](../../LQG/Geometry/QSDMasterVisibleFluxMatrix.lean) | 32 | prior |  |  |
+| [QSDMetricPhaseRefinement](../../LQG/Geometry/QSDMetricPhaseRefinement.lean) | 37 | prior |  |  |
+| [QSDMilneBulkHeatSpectrum](../../LQG/Geometry/QSDMilneBulkHeatSpectrum.lean) | 99 | current |  |  |
+| [QSDMilneDustSlope](../../LQG/Geometry/QSDMilneDustSlope.lean) | 28 | prior |  |  |
+| [QSDMilneMeasuredDistance](../../LQG/Geometry/QSDMilneMeasuredDistance.lean) | 125 | current |  |  |
+| [QSDMixedLeftSolution](../../LQG/Geometry/QSDMixedLeftSolution.lean) | 14 | prior |  |  |
+| [QSDMultiReadoutRetune](../../LQG/Geometry/QSDMultiReadoutRetune.lean) | 56 | prior |  |  |
+| [QSDNestedBranchBounds](../../LQG/Geometry/QSDNestedBranchBounds.lean) | 10 | prior |  |  |
+| [QSDOverlappingWilsonComposition](../../LQG/Geometry/QSDOverlappingWilsonComposition.lean) | 53 | prior |  |  |
+| [QSDPellAreaGap](../../LQG/Geometry/QSDPellAreaGap.lean) | 87 | prior |  |  |
+| [QSDPhasePhysicalRefinement](../../LQG/Geometry/QSDPhasePhysicalRefinement.lean) | 57 | prior |  |  |
+| [QSDPhysicalCompositeCutoff](../../LQG/Geometry/QSDPhysicalCompositeCutoff.lean) | 42 | prior |  |  |
+| [QSDPhysicalGraphTransportClosure](../../LQG/Geometry/QSDPhysicalGraphTransportClosure.lean) | 46 | prior |  |  |
+| [QSDPhysicalReggeTwist](../../LQG/Geometry/QSDPhysicalReggeTwist.lean) | 43 | prior |  |  |
+| [QSDPhysicalVolumeWilsonDomain](../../LQG/Geometry/QSDPhysicalVolumeWilsonDomain.lean) | 44 | prior |  |  |
+| [QSDPhysicalWilsonBracketSpectrum](../../LQG/Geometry/QSDPhysicalWilsonBracketSpectrum.lean) | 40 | prior |  |  |
+| [QSDPhysicalWilsonColorTransfer](../../LQG/Geometry/QSDPhysicalWilsonColorTransfer.lean) | 84 | prior |  |  |
+| [QSDRefinedPhysicalGeometry](../../LQG/Geometry/QSDRefinedPhysicalGeometry.lean) | 107 | prior |  |  |
+| [QSDRefinementColorBands](../../LQG/Geometry/QSDRefinementColorBands.lean) | 36 | prior |  |  |
+| [QSDRefinementVolumeGap](../../LQG/Geometry/QSDRefinementVolumeGap.lean) | 40 | prior |  |  |
+| [QSDReggeTriangleCurvature](../../LQG/Geometry/QSDReggeTriangleCurvature.lean) | 50 | prior |  |  |
+| [QSDRegularTetraDustMetric](../../LQG/Geometry/QSDRegularTetraDustMetric.lean) | 72 | prior |  |  |
+| [QSDScalarArcHaar](../../LQG/Geometry/QSDScalarArcHaar.lean) | 9 | prior |  |  |
+| [QSDScalarLoopShapeRank](../../LQG/Geometry/QSDScalarLoopShapeRank.lean) | 40 | prior |  |  |
+| [QSDSharedVertexHabitat](../../LQG/Geometry/QSDSharedVertexHabitat.lean) | 58 | prior |  |  |
+| [QSDSpecialLoopVolumeSlope](../../LQG/Geometry/QSDSpecialLoopVolumeSlope.lean) | 40 | prior |  |  |
+| [QSDStellarPhysicalRefinement](../../LQG/Geometry/QSDStellarPhysicalRefinement.lean) | 58 | prior |  |  |
+| [QSDTransportedBoundaryRefinement](../../LQG/Geometry/QSDTransportedBoundaryRefinement.lean) | 51 | prior |  |  |
+| [QSDUnequalWilsonCycleComposition](../../LQG/Geometry/QSDUnequalWilsonCycleComposition.lean) | 44 | prior |  |  |
+| [QSDVacuumRoundClockConstraint](../../LQG/Geometry/QSDVacuumRoundClockConstraint.lean) | 40 | prior |  |  |
+| [QSDValenceFiveJointRank](../../LQG/Geometry/QSDValenceFiveJointRank.lean) | 78 | prior |  |  |
+| [QSDValenceFiveOrientation](../../LQG/Geometry/QSDValenceFiveOrientation.lean) | 53 | prior |  |  |
+| [QSDVertexAreaPolarization](../../LQG/Geometry/QSDVertexAreaPolarization.lean) | 47 | prior |  |  |
+| [QuantumTetraGram](../../LQG/Geometry/QuantumTetraGram.lean) | 12 | prior |  |  |
+| [RVAdaptiveMeshWeight](../../LQG/Geometry/RVAdaptiveMeshWeight.lean) | 19 | prior |  |  |
+| [RVCorrelatedVolumeReadout](../../LQG/Geometry/RVCorrelatedVolumeReadout.lean) | 20 | prior |  |  |
+| [RayMultiplicity](../../LQG/Geometry/RayMultiplicity.lean) | 123 | prior |  |  |
+| [RealBarberoSpinReadout](../../LQG/Geometry/RealBarberoSpinReadout.lean) | 16 | prior |  |  |
+| [ReggeActionHessian](../../LQG/Geometry/ReggeActionHessian.lean) | 116 | — |  | matched |
+| [ReggeAffineMoment](../../LQG/Geometry/ReggeAffineMoment.lean) | 277 | — |  | matched |
+| [ReggeBoundaryPhase](../../LQG/Geometry/ReggeBoundaryPhase.lean) | 15 | prior |  |  |
+| [ReggeBulkDensityTaylor](../../LQG/Geometry/ReggeBulkDensityTaylor.lean) | 221 | — |  | matched |
+| [ReggeBulkInverseTaylor](../../LQG/Geometry/ReggeBulkInverseTaylor.lean) | 163 | — |  | matched |
+| [ReggeBulkTaylor](../../LQG/Geometry/ReggeBulkTaylor.lean) | 257 | — |  | matched |
+| [ReggeFaceTraction](../../LQG/Geometry/ReggeFaceTraction.lean) | 182 | — |  | matched |
+| [ReggeHingeAreaVariation](../../LQG/Geometry/ReggeHingeAreaVariation.lean) | 105 | — |  | matched |
+| [ReggeInterfaceReflection](../../LQG/Geometry/ReggeInterfaceReflection.lean) | 20 | prior |  |  |
+| [ReggeNetworkNoise](../../LQG/Geometry/ReggeNetworkNoise.lean) | 15 | prior |  |  |
+| [ReggeNormalVariation](../../LQG/Geometry/ReggeNormalVariation.lean) | 258 | — |  | matched |
+| [ReggeStratumEstimate](../../LQG/Geometry/ReggeStratumEstimate.lean) | 90 | — |  | matched |
+| [ReggeWilsonHinge](../../LQG/Geometry/ReggeWilsonHinge.lean) | 22 | prior |  |  |
+| [RegularBianchiNoise](../../LQG/Geometry/RegularBianchiNoise.lean) | 53 | prior |  |  |
+| [RegularShapeCovariance](../../LQG/Geometry/RegularShapeCovariance.lean) | 107 | prior |  |  |
+| [RegularTetrahedralEdge](../../LQG/Geometry/RegularTetrahedralEdge.lean) | 95 | prior |  |  |
+| [ReindexedIntertwiner](../../LQG/Geometry/ReindexedIntertwiner.lean) | 82 | prior |  |  |
+| [SaturatedHaarRay](../../LQG/Geometry/SaturatedHaarRay.lean) | 124 | prior |  |  |
+| [ScherkVacuumOrbit](../../LQG/Geometry/ScherkVacuumOrbit.lean) | 22 | prior |  |  |
+| [SchwingerFockAdjoint](../../LQG/Geometry/SchwingerFockAdjoint.lean) | 89 | prior |  |  |
+| [SchwingerHighestNorm](../../LQG/Geometry/SchwingerHighestNorm.lean) | 86 | prior |  |  |
+| [SchwingerPairHighest](../../LQG/Geometry/SchwingerPairHighest.lean) | 60 | prior |  |  |
+| [SchwingerShapeReduction](../../LQG/Geometry/SchwingerShapeReduction.lean) | 56 | prior |  |  |
+| [ShapeCrossRatioInterpolation](../../LQG/Geometry/ShapeCrossRatioInterpolation.lean) | 88 | prior |  |  |
+| [ShapeParityDoublets](../../LQG/Geometry/ShapeParityDoublets.lean) | 48 | prior |  |  |
+| [ShapePolynomialUniqueness](../../LQG/Geometry/ShapePolynomialUniqueness.lean) | 97 | prior |  |  |
+| [SignedReggeDistribution](../../LQG/Geometry/SignedReggeDistribution.lean) | 178 | — |  | matched |
+| [SimplexFlatVertex](../../LQG/Geometry/SimplexFlatVertex.lean) | 21 | prior |  |  |
+| [SimplexMetricSpectrum](../../LQG/Geometry/SimplexMetricSpectrum.lean) | 26 | current |  |  |
+| [SingleFaceAxialGap](../../LQG/Geometry/SingleFaceAxialGap.lean) | 29 | prior |  |  |
+| [SingleFaceMetricTrine](../../LQG/Geometry/SingleFaceMetricTrine.lean) | 22 | prior |  |  |
+| [SingleFaceNondegenerateOrbit](../../LQG/Geometry/SingleFaceNondegenerateOrbit.lean) | 49 | prior |  |  |
+| [SingleFaceWilsonHistogram](../../LQG/Geometry/SingleFaceWilsonHistogram.lean) | 28 | prior |  |  |
+| [SingleFaceWilsonInversion](../../LQG/Geometry/SingleFaceWilsonInversion.lean) | 46 | prior |  |  |
+| [SingleFaceWilsonMixing](../../LQG/Geometry/SingleFaceWilsonMixing.lean) | 29 | prior |  |  |
+| [SingletEdgeDeletion](../../LQG/Geometry/SingletEdgeDeletion.lean) | 74 | prior |  |  |
+| [SingletKernel](../../LQG/Geometry/SingletKernel.lean) | 52 | prior |  |  |
+| [SingletPairVolumeResponse](../../LQG/Geometry/SingletPairVolumeResponse.lean) | 43 | prior |  |  |
+| [SingletPairVolumeWitness](../../LQG/Geometry/SingletPairVolumeWitness.lean) | 26 | prior |  |  |
+| [SixRayVolumeReadout](../../LQG/Geometry/SixRayVolumeReadout.lean) | 37 | prior |  |  |
+| [SmoothGraphHHHStructureStability](../../LQG/Geometry/SmoothGraphHHHStructureStability.lean) | 45 | prior |  |  |
+| [SpinCasimir](../../LQG/Geometry/SpinCasimir.lean) | 60 | prior |  |  |
+| [SpinCoherentFluctuations](../../LQG/Geometry/SpinCoherentFluctuations.lean) | 102 | prior |  |  |
+| [SpinCoherentProduct](../../LQG/Geometry/SpinCoherentProduct.lean) | 121 | prior |  |  |
+| [SpinDual](../../LQG/Geometry/SpinDual.lean) | 58 | prior |  |  |
+| [SpinOneCartesianGauss](../../LQG/Geometry/SpinOneCartesianGauss.lean) | 97 | prior |  |  |
+| [SpinOneHiddenHandedness](../../LQG/Geometry/SpinOneHiddenHandedness.lean) | 55 | prior |  |  |
+| [SpinOneShapeAlgebra](../../LQG/Geometry/SpinOneShapeAlgebra.lean) | 78 | prior |  |  |
+| [SpinOneShapeOperators](../../LQG/Geometry/SpinOneShapeOperators.lean) | 91 | prior |  |  |
+| [SpinOneShapeReadout](../../LQG/Geometry/SpinOneShapeReadout.lean) | 74 | prior |  |  |
+| [SpinOneShapeTomography](../../LQG/Geometry/SpinOneShapeTomography.lean) | 90 | prior |  |  |
+| [SpinOneSingletSpace](../../LQG/Geometry/SpinOneSingletSpace.lean) | 158 | prior |  |  |
+| [SpinParity](../../LQG/Geometry/SpinParity.lean) | 84 | prior |  |  |
+| [SpinParityProbabilities](../../LQG/Geometry/SpinParityProbabilities.lean) | 74 | prior |  |  |
+| [SpinorialLinkStar](../../LQG/Geometry/SpinorialLinkStar.lean) | 23 | prior |  |  |
+| [SubsetFluxCasimir](../../LQG/Geometry/SubsetFluxCasimir.lean) | 64 | prior |  |  |
+| [SurfaceAreaFusion](../../LQG/Geometry/SurfaceAreaFusion.lean) | 37 | prior |  |  |
+| [TangentDependenceReadout](../../LQG/Geometry/TangentDependenceReadout.lean) | 36 | prior |  |  |
+| [TetraBesselClosure](../../LQG/Geometry/TetraBesselClosure.lean) | 111 | prior |  |  |
+| [TetraChiralSelection](../../LQG/Geometry/TetraChiralSelection.lean) | 82 | prior |  |  |
+| [TetraDipoleJointReadout](../../LQG/Geometry/TetraDipoleJointReadout.lean) | 76 | prior |  |  |
+| [TetraEnergyWindow](../../LQG/Geometry/TetraEnergyWindow.lean) | 32 | prior |  |  |
+| [TetraGrasp](../../LQG/Geometry/TetraGrasp.lean) | 55 | superseded |  | matched |
+| [TetraMatterTransfer](../../LQG/Geometry/TetraMatterTransfer.lean) | 30 | prior |  |  |
+| [TetraOrderedProducts](../../LQG/Geometry/TetraOrderedProducts.lean) | 63 | prior |  |  |
+| [TetraShapeMagnetic](../../LQG/Geometry/TetraShapeMagnetic.lean) | 56 | prior |  |  |
+| [TetraShapePolarization](../../LQG/Geometry/TetraShapePolarization.lean) | 85 | prior |  |  |
+| [TetraShapeRealization](../../LQG/Geometry/TetraShapeRealization.lean) | 86 | prior |  |  |
+| [TetraShapeTomography](../../LQG/Geometry/TetraShapeTomography.lean) | 109 | prior |  |  |
+| [TetraShapeUncertainty](../../LQG/Geometry/TetraShapeUncertainty.lean) | 66 | prior |  |  |
+| [TetraVolumeResponse](../../LQG/Geometry/TetraVolumeResponse.lean) | 27 | prior |  |  |
+| [ThreeThreeBareSpectrum](../../LQG/Geometry/ThreeThreeBareSpectrum.lean) | 20 | prior |  |  |
+| [ThreeThreeSpinShell](../../LQG/Geometry/ThreeThreeSpinShell.lean) | 20 | prior |  |  |
+| [TreeBendingReadout](../../LQG/Geometry/TreeBendingReadout.lean) | 18 | prior |  |  |
+| [TriangleCongruence](../../LQG/Geometry/TriangleCongruence.lean) | 95 | prior |  |  |
+| [TriplePairCounting](../../LQG/Geometry/TriplePairCounting.lean) | 48 | prior |  |  |
+| [TwoBundleFluxMoments](../../LQG/Geometry/TwoBundleFluxMoments.lean) | 93 | prior |  |  |
+| [TwoBundleFluxNoise](../../LQG/Geometry/TwoBundleFluxNoise.lean) | 105 | prior |  |  |
+| [TwoBundleMatchingCounts](../../LQG/Geometry/TwoBundleMatchingCounts.lean) | 68 | prior |  |  |
+| [TwoRayCoherentIntertwiner](../../LQG/Geometry/TwoRayCoherentIntertwiner.lean) | 79 | prior |  |  |
+| [UnclampedPositiveFrame](../../LQG/Geometry/UnclampedPositiveFrame.lean) | 20 | prior |  |  |
+| [UnequalBidiagonalGrasps](../../LQG/Geometry/UnequalBidiagonalGrasps.lean) | 61 | prior |  |  |
+| [UnequalCurvatureQubit](../../LQG/Geometry/UnequalCurvatureQubit.lean) | 17 | prior |  |  |
+| [UnequalCutIdentification](../../LQG/Geometry/UnequalCutIdentification.lean) | 38 | prior |  |  |
+| [UnequalHeronCoordinates](../../LQG/Geometry/UnequalHeronCoordinates.lean) | 79 | prior |  |  |
+| [UnequalJacobiCrossing](../../LQG/Geometry/UnequalJacobiCrossing.lean) | 94 | prior |  |  |
+| [UnequalJacobiWaves](../../LQG/Geometry/UnequalJacobiWaves.lean) | 73 | prior |  |  |
+| [UnequalLeadingLink](../../LQG/Geometry/UnequalLeadingLink.lean) | 99 | prior |  |  |
+| [UnequalMagneticPackets](../../LQG/Geometry/UnequalMagneticPackets.lean) | 93 | prior |  |  |
+| [UnequalMagneticVolumeGap](../../LQG/Geometry/UnequalMagneticVolumeGap.lean) | 93 | prior |  |  |
+| [UnequalMeasuredChart](../../LQG/Geometry/UnequalMeasuredChart.lean) | 67 | prior |  |  |
+| [UnequalPhysicalContraction](../../LQG/Geometry/UnequalPhysicalContraction.lean) | 81 | prior |  |  |
+| [UnequalRacahBand](../../LQG/Geometry/UnequalRacahBand.lean) | 59 | prior |  |  |
+| [UnequalRacahCoefficients](../../LQG/Geometry/UnequalRacahCoefficients.lean) | 28 | prior |  |  |
+| [UnequalShapeEnvelope](../../LQG/Geometry/UnequalShapeEnvelope.lean) | 84 | prior |  |  |
+| [UnequalShapeGram](../../LQG/Geometry/UnequalShapeGram.lean) | 87 | prior |  |  |
+| [UnequalShapeWitness](../../LQG/Geometry/UnequalShapeWitness.lean) | 80 | prior |  |  |
+| [UnequalVolumeColumns](../../LQG/Geometry/UnequalVolumeColumns.lean) | 83 | prior |  |  |
+| [VertexAreaAdmissible](../../LQG/Geometry/VertexAreaAdmissible.lean) | 60 | prior |  |  |
+| [VertexAreaExactSupport](../../LQG/Geometry/VertexAreaExactSupport.lean) | 84 | prior |  |  |
+| [VertexAreaGap](../../LQG/Geometry/VertexAreaGap.lean) | 57 | prior |  |  |
+| [VertexAreaGapSharp](../../LQG/Geometry/VertexAreaGapSharp.lean) | 56 | prior |  |  |
+| [VertexAreaGeneral](../../LQG/Geometry/VertexAreaGeneral.lean) | 186 | prior |  |  |
+| [VertexAreaMultiplicity](../../LQG/Geometry/VertexAreaMultiplicity.lean) | 93 | prior |  |  |
+| [VertexGaugeFlow](../../LQG/Geometry/VertexGaugeFlow.lean) | 149 | prior |  |  |
+| [VertexGaugeGeometry](../../LQG/Geometry/VertexGaugeGeometry.lean) | 137 | prior |  |  |
+| [VertexJointAreaSpectrum](../../LQG/Geometry/VertexJointAreaSpectrum.lean) | 90 | prior |  |  |
+| [VertexJointCharacter](../../LQG/Geometry/VertexJointCharacter.lean) | 68 | prior |  |  |
+| [VertexJointGaussRank](../../LQG/Geometry/VertexJointGaussRank.lean) | 84 | prior |  |  |
+| [VertexMetricTube](../../LQG/Geometry/VertexMetricTube.lean) | 21 | prior |  |  |
+| [VertexPartitionProjectors](../../LQG/Geometry/VertexPartitionProjectors.lean) | 91 | prior |  |  |
+| [VertexPartitionTensor](../../LQG/Geometry/VertexPartitionTensor.lean) | 78 | prior |  |  |
+| [VertexSectorFilter](../../LQG/Geometry/VertexSectorFilter.lean) | 21 | prior |  |  |
+| [VertexSideSpectrum](../../LQG/Geometry/VertexSideSpectrum.lean) | 88 | prior |  |  |
+| [VolumeAngleConcentration](../../LQG/Geometry/VolumeAngleConcentration.lean) | 104 | prior |  |  |
+| [VolumeClassicalEnvelope](../../LQG/Geometry/VolumeClassicalEnvelope.lean) | 60 | prior |  |  |
+| [VolumeDiscreteCrest](../../LQG/Geometry/VolumeDiscreteCrest.lean) | 109 | prior |  |  |
+| [VolumeEdgeLimit](../../LQG/Geometry/VolumeEdgeLimit.lean) | 82 | prior |  |  |
+| [VolumeEdgeRigidity](../../LQG/Geometry/VolumeEdgeRigidity.lean) | 95 | prior |  |  |
+| [VolumeEigenChannel](../../LQG/Geometry/VolumeEigenChannel.lean) | 89 | prior |  |  |
+| [VolumeEigenWeights](../../LQG/Geometry/VolumeEigenWeights.lean) | 70 | prior |  |  |
+| [VolumeInsertionTomography](../../LQG/Geometry/VolumeInsertionTomography.lean) | 18 | prior |  |  |
+| [VolumeRayleighForm](../../LQG/Geometry/VolumeRayleighForm.lean) | 74 | prior |  |  |
+| [VolumeSexticDirections](../../LQG/Geometry/VolumeSexticDirections.lean) | 18 | prior |  |  |
+| [VolumeSharpEdge](../../LQG/Geometry/VolumeSharpEdge.lean) | 111 | prior |  |  |
+| [VolumeSpectralPolynomials](../../LQG/Geometry/VolumeSpectralPolynomials.lean) | 64 | prior |  |  |
+| [VolumeWindowAccuracy](../../LQG/Geometry/VolumeWindowAccuracy.lean) | 64 | prior |  |  |
+| [VolumeWindowTrials](../../LQG/Geometry/VolumeWindowTrials.lean) | 87 | prior |  |  |
+| [WeaveSpectralEscape](../../LQG/Geometry/WeaveSpectralEscape.lean) | 14 | prior |  |  |
+| [WedgeFlux](../../LQG/Geometry/WedgeFlux.lean) | 80 | prior |  |  |
+| [WeightedTripleIncidence](../../LQG/Geometry/WeightedTripleIncidence.lean) | 44 | prior |  |  |
+| [WilsonAreaClosure](../../LQG/Geometry/WilsonAreaClosure.lean) | 16 | prior |  |  |
+| [WilsonSpinResolution](../../LQG/Geometry/WilsonSpinResolution.lean) | 20 | prior |  |  |
+| [WilsonVolumePulseFrame](../../LQG/Geometry/WilsonVolumePulseFrame.lean) | 22 | prior |  |  |
+| [WindingRotorLadder](../../LQG/Geometry/WindingRotorLadder.lean) | 42 | prior |  |  |
+| [ZeroSpinAreaConsistency](../../LQG/Geometry/ZeroSpinAreaConsistency.lean) | 51 | — |  |  |
+| [ZeroSpinHaarConsistency](../../LQG/Geometry/ZeroSpinHaarConsistency.lean) | 45 | — |  |  |
+| [ZeroSpinLeg](../../LQG/Geometry/ZeroSpinLeg.lean) | 89 | — |  |  |
+| [ZeroSpinVolumeConsistency](../../LQG/Geometry/ZeroSpinVolumeConsistency.lean) | 87 | — |  |  |

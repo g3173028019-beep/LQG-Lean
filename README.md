@@ -2,7 +2,7 @@
 
 [中文导读](README.zh-CN.md) · [Theorem guide](docs/guide.md) · [Verification](docs/verification.md) · [Module index (CSV)](docs/modules.csv) · [Attribution](NOTICE.md)
 
-**6,142 modules · 383,992 source lines · Lean 4.37.1 · Mathlib v4.37.1**
+**6,613 modules · 447,767 source lines · Lean 4.37.1 · Mathlib v4.37.1**
 
 This AI-assisted library studies quantum geometry in three spatial dimensions and one time dimension. It follows the geometry of a spin network into questions about constraint evolution, how curvature is measured, and which continuum conclusions survive refinement. Each result belongs to a specified model.
 
@@ -22,18 +22,18 @@ lake build +LQG.Continuum.ReggeProductEinsteinTensor
 
 | Area | Topics | Modules | Analysis |
 |---|---|---:|---:|
-| [Kinematics](LQG/Kinematics/) | SU(2), holonomy, flux and spin networks | [1,349](docs/modules/Kinematics.md) | [499](docs/notes/Kinematics.md) |
-| [Canonical](LQG/Canonical/) | Constraints, reference fields and dust clocks | [1,129](docs/modules/Canonical.md) | [492](docs/notes/Canonical.md) |
-| [Geometry](LQG/Geometry/) | Area, volume, curvature and matter transport | [845](docs/modules/Geometry.md) | [451](docs/notes/Geometry.md) |
-| [SpinFoam](LQG/SpinFoam/) | EPRL amplitudes, summability and reflection | [868](docs/modules/SpinFoam.md) | [376](docs/notes/SpinFoam.md) |
-| [Continuum](LQG/Continuum/) | Regge tensors, stationary phase and refinement | [993](docs/modules/Continuum.md) | [550](docs/notes/Continuum.md) |
-| [Phenomenology](LQG/Phenomenology/) | Loop cosmology, Gowdy and perturbations | [958](docs/modules/Phenomenology.md) | [553](docs/notes/Phenomenology.md) |
+| [Kinematics](LQG/Kinematics/) | SU(2), holonomy, flux and spin networks | [1,383](docs/modules/Kinematics.md) | [499](docs/notes/Kinematics.md) |
+| [Canonical](LQG/Canonical/) | Constraints, reference fields and dust clocks | [1,208](docs/modules/Canonical.md) | [492](docs/notes/Canonical.md) |
+| [Geometry](LQG/Geometry/) | Area, volume, curvature and matter transport | [879](docs/modules/Geometry.md) | [451](docs/notes/Geometry.md) |
+| [SpinFoam](LQG/SpinFoam/) | EPRL amplitudes, summability and reflection | [989](docs/modules/SpinFoam.md) | [376](docs/notes/SpinFoam.md) |
+| [Continuum](LQG/Continuum/) | Regge tensors, stationary phase and refinement | [1,146](docs/modules/Continuum.md) | [550](docs/notes/Continuum.md) |
+| [Phenomenology](LQG/Phenomenology/) | Loop cosmology, Gowdy and perturbations | [1,008](docs/modules/Phenomenology.md) | [553](docs/notes/Phenomenology.md) |
 
 Each module index links to the exact source. The analysis indexes open **2,921 companion notes**. The [reading guide](docs/guide.md) shows where an argument uses a literature result or a separate analytical estimate.
 
 ## Scope of the release
 
-The archive records evidence for 5,710 modules. A local review checked the source inventory and ran ten selected modules. Seven passed and three reached the time limit. See the [verification ledger](docs/verification.md) for the overlap and an error corrected in the magnetic frame calculation. The [aggregate entry point](LQG.lean) retains the original import list. A clean build of the entire library has not been performed for this release.
+The [05:40 update](docs/verification.md) adds 471 modules and revises 20. The [EPRL research draft](research/EPRLNativeFaceJet.lean) is separate from the library. The local identification with the original Schur response is an explicit hypothesis. No whole-library build was run.
 
 The project leaves open a general physical state space for the original constraints, a generic curved continuum limit of the EPRL amplitudes, fixed-Planck-scale macroscopic evolution and a full self-adjoint realization of the coupled massive perturbation problem.
 

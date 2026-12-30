@@ -4,963 +4,1013 @@
 
 CP18 evidence is for the original sources. “Current” means a timestamp match at packaging. “Prior” means a historical source-hash match. Local checks are listed separately.
 
-| Module | Lines | CP18 | Local |
-|---|---:|---|---|
-| [ABCentralFocusObstruction](../../LQG/Phenomenology/ABCentralFocusObstruction.lean) | 40 | prior |  |
-| [ABDustEnergyInvariant](../../LQG/Phenomenology/ABDustEnergyInvariant.lean) | 47 | prior |  |
-| [ABDustShellCrossing](../../LQG/Phenomenology/ABDustShellCrossing.lean) | 45 | prior |  |
-| [ABGlobalNullVisibility](../../LQG/Phenomenology/ABGlobalNullVisibility.lean) | 37 | prior |  |
-| [ABRegularCenterEnergyTides](../../LQG/Phenomenology/ABRegularCenterEnergyTides.lean) | 38 | prior |  |
-| [AOSCMassScatteringPhase](../../LQG/Phenomenology/AOSCMassScatteringPhase.lean) | 25 | prior |  |
-| [AOSCPhysicalMassSpectralMeasure](../../LQG/Phenomenology/AOSCPhysicalMassSpectralMeasure.lean) | 34 | prior |  |
-| [AOSExactAreaBranches](../../LQG/Phenomenology/AOSExactAreaBranches.lean) | 50 | prior |  |
-| [AOSExtendedMassRigging](../../LQG/Phenomenology/AOSExtendedMassRigging.lean) | 36 | prior |  |
-| [AOSHorizonTemperatureCompatibility](../../LQG/Phenomenology/AOSHorizonTemperatureCompatibility.lean) | 40 | prior |  |
-| [AOSJacobiTransitionTransfer](../../LQG/Phenomenology/AOSJacobiTransitionTransfer.lean) | 39 | prior |  |
-| [AOSJointRegularSpectralRigging](../../LQG/Phenomenology/AOSJointRegularSpectralRigging.lean) | 24 | prior |  |
-| [AOSMMOSpectralShellCount](../../LQG/Phenomenology/AOSMMOSpectralShellCount.lean) | 37 | prior |  |
-| [AOSParallelTidalObserver](../../LQG/Phenomenology/AOSParallelTidalObserver.lean) | 37 | prior |  |
-| [AOSPhysicalMassAndOrbit](../../LQG/Phenomenology/AOSPhysicalMassAndOrbit.lean) | 31 | prior |  |
-| [AOSRadialNullFocusing](../../LQG/Phenomenology/AOSRadialNullFocusing.lean) | 49 | prior |  |
-| [AOSWeightedConstraintReality](../../LQG/Phenomenology/AOSWeightedConstraintReality.lean) | 29 | prior |  |
-| [APSDifferenceCore](../../LQG/Phenomenology/APSDifferenceCore.lean) | 145 | prior |  |
-| [AWEBianchiIIQuantumWall](../../LQG/Phenomenology/AWEBianchiIIQuantumWall.lean) | 47 | prior |  |
-| [AWEBianchiIISharpDensity](../../LQG/Phenomenology/AWEBianchiIISharpDensity.lean) | 57 | prior |  |
-| [AWEBianchiIIWallPhysicalDelay](../../LQG/Phenomenology/AWEBianchiIIWallPhysicalDelay.lean) | 43 | prior |  |
-| [AWEBianchiIIWallScatteringPacket](../../LQG/Phenomenology/AWEBianchiIIWallScatteringPacket.lean) | 48 | prior |  |
-| [AWEBianchiIShearCharge](../../LQG/Phenomenology/AWEBianchiIShearCharge.lean) | 39 | prior |  |
-| [AWEFullSectorEssentialSpectrum](../../LQG/Phenomenology/AWEFullSectorEssentialSpectrum.lean) | 36 | prior |  |
-| [AWEFullSectorExtensionLimit](../../LQG/Phenomenology/AWEFullSectorExtensionLimit.lean) | 38 | prior |  |
-| [AWERegularAnisotropyBand](../../LQG/Phenomenology/AWERegularAnisotropyBand.lean) | 45 | prior |  |
-| [AWESharpDensityBand](../../LQG/Phenomenology/AWESharpDensityBand.lean) | 38 | prior |  |
-| [AWEWheelerDeWittClockLimit](../../LQG/Phenomenology/AWEWheelerDeWittClockLimit.lean) | 46 | prior |  |
-| [AsymptoticTriadRatio](../../LQG/Phenomenology/AsymptoticTriadRatio.lean) | 54 | prior |  |
-| [BMOAsymptoticPhysicalMass](../../LQG/Phenomenology/BMOAsymptoticPhysicalMass.lean) | 27 | prior |  |
-| [BMOOpticalOrderedField](../../LQG/Phenomenology/BMOOpticalOrderedField.lean) | 62 | prior |  |
-| [BMOWhiteHorizonScalar](../../LQG/Phenomenology/BMOWhiteHorizonScalar.lean) | 31 | prior |  |
-| [BarotropicVolumeTransfer](../../LQG/Phenomenology/BarotropicVolumeTransfer.lean) | 92 | prior |  |
-| [BianchiAffineClock](../../LQG/Phenomenology/BianchiAffineClock.lean) | 70 | prior |  |
-| [BianchiAffineGeodesic](../../LQG/Phenomenology/BianchiAffineGeodesic.lean) | 60 | prior |  |
-| [BianchiAllDirectionMaxwell](../../LQG/Phenomenology/BianchiAllDirectionMaxwell.lean) | 40 | prior |  |
-| [BianchiAnisotropyCharge](../../LQG/Phenomenology/BianchiAnisotropyCharge.lean) | 95 | prior |  |
-| [BianchiAsymmetricBounce](../../LQG/Phenomenology/BianchiAsymmetricBounce.lean) | 59 | prior |  |
-| [BianchiBasinInitialData](../../LQG/Phenomenology/BianchiBasinInitialData.lean) | 133 | prior |  |
-| [BianchiCausalBounds](../../LQG/Phenomenology/BianchiCausalBounds.lean) | 55 | prior |  |
-| [BianchiCausalRay](../../LQG/Phenomenology/BianchiCausalRay.lean) | 57 | prior |  |
-| [BianchiChartDirections](../../LQG/Phenomenology/BianchiChartDirections.lean) | 95 | prior |  |
-| [BianchiCompleteCausalProbe](../../LQG/Phenomenology/BianchiCompleteCausalProbe.lean) | 57 | prior |  |
-| [BianchiCompleteFlow](../../LQG/Phenomenology/BianchiCompleteFlow.lean) | 72 | prior |  |
-| [BianchiConformalAnomaly](../../LQG/Phenomenology/BianchiConformalAnomaly.lean) | 31 | prior |  |
-| [BianchiContractingBranch](../../LQG/Phenomenology/BianchiContractingBranch.lean) | 123 | prior |  |
-| [BianchiFiniteWindow](../../LQG/Phenomenology/BianchiFiniteWindow.lean) | 98 | prior |  |
-| [BianchiFutureShape](../../LQG/Phenomenology/BianchiFutureShape.lean) | 85 | prior |  |
-| [BianchiHamiltonFlow](../../LQG/Phenomenology/BianchiHamiltonFlow.lean) | 167 | prior |  |
-| [BianchiHorizonMemory](../../LQG/Phenomenology/BianchiHorizonMemory.lean) | 49 | prior |  |
-| [BianchiIICoincidentWallBounce](../../LQG/Phenomenology/BianchiIICoincidentWallBounce.lean) | 79 | prior |  |
-| [BianchiIIOverlapKasnerScattering](../../LQG/Phenomenology/BianchiIIOverlapKasnerScattering.lean) | 74 | prior |  |
-| [BianchiIITriaxialKasnerBasin](../../LQG/Phenomenology/BianchiIITriaxialKasnerBasin.lean) | 48 | prior |  |
-| [BianchiIIWeakWallSingularScattering](../../LQG/Phenomenology/BianchiIIWeakWallSingularScattering.lean) | 38 | prior |  |
-| [BianchiIXCyclicAnisotropyFloquet](../../LQG/Phenomenology/BianchiIXCyclicAnisotropyFloquet.lean) | 57 | prior |  |
-| [BianchiIXOrderedFieldVolumeFloor](../../LQG/Phenomenology/BianchiIXOrderedFieldVolumeFloor.lean) | 133 | prior |  |
-| [BianchiIXVolumeBoundCurvatureGap](../../LQG/Phenomenology/BianchiIXVolumeBoundCurvatureGap.lean) | 63 | prior |  |
-| [BianchiInfraredShear](../../LQG/Phenomenology/BianchiInfraredShear.lean) | 88 | prior |  |
-| [BianchiKasnerMemory](../../LQG/Phenomenology/BianchiKasnerMemory.lean) | 62 | prior |  |
-| [BianchiKillingOptics](../../LQG/Phenomenology/BianchiKillingOptics.lean) | 68 | prior |  |
-| [BianchiLiftedFlow](../../LQG/Phenomenology/BianchiLiftedFlow.lean) | 83 | prior |  |
-| [BianchiLocalExistence](../../LQG/Phenomenology/BianchiLocalExistence.lean) | 100 | prior |  |
-| [BianchiMeanPhase](../../LQG/Phenomenology/BianchiMeanPhase.lean) | 111 | prior |  |
-| [BianchiObservableFraction](../../LQG/Phenomenology/BianchiObservableFraction.lean) | 112 | prior |  |
-| [BianchiOpticalShear](../../LQG/Phenomenology/BianchiOpticalShear.lean) | 60 | prior |  |
-| [BianchiOpticalTail](../../LQG/Phenomenology/BianchiOpticalTail.lean) | 74 | prior |  |
-| [BianchiPhotonAnisotropicStress](../../LQG/Phenomenology/BianchiPhotonAnisotropicStress.lean) | 24 | prior |  |
-| [BianchiPhotonNumber](../../LQG/Phenomenology/BianchiPhotonNumber.lean) | 25 | prior |  |
-| [BianchiProperTimeControl](../../LQG/Phenomenology/BianchiProperTimeControl.lean) | 99 | prior |  |
-| [BianchiRateBounds](../../LQG/Phenomenology/BianchiRateBounds.lean) | 115 | prior |  |
-| [BianchiShearLimit](../../LQG/Phenomenology/BianchiShearLimit.lean) | 141 | prior |  |
-| [BianchiShearTransfer](../../LQG/Phenomenology/BianchiShearTransfer.lean) | 78 | prior |  |
-| [BianchiStiffCharge](../../LQG/Phenomenology/BianchiStiffCharge.lean) | 127 | prior |  |
-| [BianchiStrongAxialInfrared](../../LQG/Phenomenology/BianchiStrongAxialInfrared.lean) | 23 | prior |  |
-| [BianchiStrongVacuumEnergyIR](../../LQG/Phenomenology/BianchiStrongVacuumEnergyIR.lean) | 27 | prior |  |
-| [BrDickeFrameCompleteness](../../LQG/Phenomenology/BrDickeFrameCompleteness.lean) | 28 | prior |  |
-| [ChiralMomentStrip](../../LQG/Phenomenology/ChiralMomentStrip.lean) | 135 | prior |  |
-| [ChiralPacketWitness](../../LQG/Phenomenology/ChiralPacketWitness.lean) | 91 | prior |  |
-| [ChiralVolumeDomainTest](../../LQG/Phenomenology/ChiralVolumeDomainTest.lean) | 86 | prior |  |
-| [ClosedConnectionAlternatingTimes](../../LQG/Phenomenology/ClosedConnectionAlternatingTimes.lean) | 40 | prior |  |
-| [ClosedConnectionPhysicalFullCycle](../../LQG/Phenomenology/ClosedConnectionPhysicalFullCycle.lean) | 50 | prior |  |
-| [ClosedConnectionPhysicalTimingReadout](../../LQG/Phenomenology/ClosedConnectionPhysicalTimingReadout.lean) | 45 | prior |  |
-| [ClosedConnectionPhysicalTwoBounces](../../LQG/Phenomenology/ClosedConnectionPhysicalTwoBounces.lean) | 37 | prior |  |
-| [ClosedConnectionPhysicalWeyl](../../LQG/Phenomenology/ClosedConnectionPhysicalWeyl.lean) | 55 | prior |  |
-| [ClosedLQCEffectivePeriod](../../LQG/Phenomenology/ClosedLQCEffectivePeriod.lean) | 55 | prior |  |
-| [ClosedLQCOffsetTunneling](../../LQG/Phenomenology/ClosedLQCOffsetTunneling.lean) | 49 | prior |  |
-| [ClosedLQCPhysicalCurvatureTrace](../../LQG/Phenomenology/ClosedLQCPhysicalCurvatureTrace.lean) | 53 | prior |  |
-| [ClosedLQCPhysicalCycleMoments](../../LQG/Phenomenology/ClosedLQCPhysicalCycleMoments.lean) | 47 | prior |  |
-| [ClosedLQCPhysicalTurningConfinement](../../LQG/Phenomenology/ClosedLQCPhysicalTurningConfinement.lean) | 60 | prior |  |
-| [ClosedLQCPhysicalWeyl](../../LQG/Phenomenology/ClosedLQCPhysicalWeyl.lean) | 76 | prior |  |
-| [CovariantElectrovacAretakisCharges](../../LQG/Phenomenology/CovariantElectrovacAretakisCharges.lean) | 80 | prior |  |
-| [CovariantElectrovacExtremalFirstLaw](../../LQG/Phenomenology/CovariantElectrovacExtremalFirstLaw.lean) | 40 | prior |  |
-| [CubicalBoundaryLayer](../../LQG/Phenomenology/CubicalBoundaryLayer.lean) | 81 | prior |  |
-| [CubicalChargeCharacteristic](../../LQG/Phenomenology/CubicalChargeCharacteristic.lean) | 72 | prior |  |
-| [CubicalChargeDistribution](../../LQG/Phenomenology/CubicalChargeDistribution.lean) | 63 | prior |  |
-| [CubicalChargeLaw](../../LQG/Phenomenology/CubicalChargeLaw.lean) | 86 | prior |  |
-| [CubicalDivergenceWitness](../../LQG/Phenomenology/CubicalDivergenceWitness.lean) | 80 | prior |  |
-| [CubicalGaussFidelity](../../LQG/Phenomenology/CubicalGaussFidelity.lean) | 120 | prior |  |
-| [CubicalGaussVariance](../../LQG/Phenomenology/CubicalGaussVariance.lean) | 75 | prior |  |
-| [CubicalGaussWitness](../../LQG/Phenomenology/CubicalGaussWitness.lean) | 78 | prior |  |
-| [CubicalGaussianLimit](../../LQG/Phenomenology/CubicalGaussianLimit.lean) | 83 | prior |  |
-| [CubicalHaarOverlap](../../LQG/Phenomenology/CubicalHaarOverlap.lean) | 84 | prior |  |
-| [CubicalHaarSaddle](../../LQG/Phenomenology/CubicalHaarSaddle.lean) | 87 | prior |  |
-| [CubicalLargeSpin](../../LQG/Phenomenology/CubicalLargeSpin.lean) | 57 | prior |  |
-| [CubicalOrthogonalFrames](../../LQG/Phenomenology/CubicalOrthogonalFrames.lean) | 60 | prior |  |
-| [CubicalRadialMoments](../../LQG/Phenomenology/CubicalRadialMoments.lean) | 65 | prior |  |
-| [CubicalRadialTail](../../LQG/Phenomenology/CubicalRadialTail.lean) | 49 | prior |  |
-| [CubicalRotatedFlux](../../LQG/Phenomenology/CubicalRotatedFlux.lean) | 82 | prior |  |
-| [CubicalSaddleEstimate](../../LQG/Phenomenology/CubicalSaddleEstimate.lean) | 78 | prior |  |
-| [CubicalSmallHolonomy](../../LQG/Phenomenology/CubicalSmallHolonomy.lean) | 53 | prior |  |
-| [CubicalTransverseMaster](../../LQG/Phenomenology/CubicalTransverseMaster.lean) | 85 | prior |  |
-| [CubicalUniformity](../../LQG/Phenomenology/CubicalUniformity.lean) | 74 | prior |  |
-| [DecemberBasinBarrier](../../LQG/Phenomenology/DecemberBasinBarrier.lean) | 133 | prior |  |
-| [DecemberCanonicalBasin](../../LQG/Phenomenology/DecemberCanonicalBasin.lean) | 154 | prior |  |
-| [DecemberConstraintGraph](../../LQG/Phenomenology/DecemberConstraintGraph.lean) | 105 | prior |  |
-| [DecemberFourierIdentity](../../LQG/Phenomenology/DecemberFourierIdentity.lean) | 85 | prior |  |
-| [DecemberRadialModes](../../LQG/Phenomenology/DecemberRadialModes.lean) | 133 | prior |  |
-| [DecemberShearCertificate](../../LQG/Phenomenology/DecemberShearCertificate.lean) | 123 | prior |  |
-| [DecemberTransverseGeometry](../../LQG/Phenomenology/DecemberTransverseGeometry.lean) | 125 | prior |  |
-| [DecemberUniformRadial](../../LQG/Phenomenology/DecemberUniformRadial.lean) | 140 | prior |  |
-| [DeformedCauchyTwoEndpointStateObstruction](../../LQG/Phenomenology/DeformedCauchyTwoEndpointStateObstruction.lean) | 61 | current |  |
-| [DeformedEllipticAdiabaticMatchedBoundary](../../LQG/Phenomenology/DeformedEllipticAdiabaticMatchedBoundary.lean) | 43 | current |  |
-| [DeformedMassiveCubicEllipticKernel](../../LQG/Phenomenology/DeformedMassiveCubicEllipticKernel.lean) | 51 | current |  |
-| [DeformedMassiveCubicTurningPrefactor](../../LQG/Phenomenology/DeformedMassiveCubicTurningPrefactor.lean) | 47 | current |  |
-| [DeformedMassiveCurvaturePhysicalReadout](../../LQG/Phenomenology/DeformedMassiveCurvaturePhysicalReadout.lean) | 81 | current |  |
-| [DeformedMassiveScalarGlobalConstraints](../../LQG/Phenomenology/DeformedMassiveScalarGlobalConstraints.lean) | 54 | current |  |
-| [DeformedScalarConstraintRegularity](../../LQG/Phenomenology/DeformedScalarConstraintRegularity.lean) | 31 | prior |  |
-| [DeformedScalarInfraredShear](../../LQG/Phenomenology/DeformedScalarInfraredShear.lean) | 24 | prior |  |
-| [DeformedTensorAiryPrefactor](../../LQG/Phenomenology/DeformedTensorAiryPrefactor.lean) | 23 | prior |  |
-| [DeformedTensorEllipticGaussian](../../LQG/Phenomenology/DeformedTensorEllipticGaussian.lean) | 54 | prior |  |
-| [DeformedTensorEuclideanTransfer](../../LQG/Phenomenology/DeformedTensorEuclideanTransfer.lean) | 29 | prior |  |
-| [DeformedTensorInfraredMemory](../../LQG/Phenomenology/DeformedTensorInfraredMemory.lean) | 25 | prior |  |
-| [DivergingPhysicalClock](../../LQG/Phenomenology/DivergingPhysicalClock.lean) | 47 | prior |  |
-| [DustClockAllOffsetEnergyVolume](../../LQG/Phenomenology/DustClockAllOffsetEnergyVolume.lean) | 31 | prior |  |
-| [DustClockApproximateEnergyBounce](../../LQG/Phenomenology/DustClockApproximateEnergyBounce.lean) | 25 | prior |  |
-| [DustClockExactSpectrumAndVolume](../../LQG/Phenomenology/DustClockExactSpectrumAndVolume.lean) | 22 | prior |  |
-| [DustClockPositiveEnergyVolumeObstruction](../../LQG/Phenomenology/DustClockPositiveEnergyVolumeObstruction.lean) | 29 | prior |  |
-| [EMGHawkingJointLowFrequency](../../LQG/Phenomenology/EMGHawkingJointLowFrequency.lean) | 28 | prior |  |
-| [EMGHawkingSmallMassBessel](../../LQG/Phenomenology/EMGHawkingSmallMassBessel.lean) | 33 | prior |  |
-| [EMGHawkingUniformFlux](../../LQG/Phenomenology/EMGHawkingUniformFlux.lean) | 41 | prior |  |
-| [EMGNonminimalQNMStability](../../LQG/Phenomenology/EMGNonminimalQNMStability.lean) | 73 | prior |  |
-| [EPRLApexWholeSlice](../../LQG/Phenomenology/EPRLApexWholeSlice.lean) | 33 | current |  |
-| [EPRLFreeABMixedOrientation](../../LQG/Phenomenology/EPRLFreeABMixedOrientation.lean) | 54 | current |  |
-| [EPRLInteriorAreaAtFixedCut](../../LQG/Phenomenology/EPRLInteriorAreaAtFixedCut.lean) | 64 | current |  |
-| [EPRLInteriorAreaVolumeObstruction](../../LQG/Phenomenology/EPRLInteriorAreaVolumeObstruction.lean) | 92 | current |  |
-| [EPRLUnmeasuredApexLeaf](../../LQG/Phenomenology/EPRLUnmeasuredApexLeaf.lean) | 69 | current |  |
-| [EffectiveBounceOrbit](../../LQG/Phenomenology/EffectiveBounceOrbit.lean) | 157 | prior |  |
-| [FlatFLRWHamiltonian](../../LQG/Phenomenology/FlatFLRWHamiltonian.lean) | 153 | prior |  |
-| [GOPExteriorGroupAveragingRank](../../LQG/Phenomenology/GOPExteriorGroupAveragingRank.lean) | 22 | prior |  |
-| [GOPExteriorHorizonSpectralAccumulation](../../LQG/Phenomenology/GOPExteriorHorizonSpectralAccumulation.lean) | 25 | prior |  |
-| [GOPExteriorOffsetMonotonicity](../../LQG/Phenomenology/GOPExteriorOffsetMonotonicity.lean) | 21 | prior |  |
-| [GOPExteriorRankAwareRigging](../../LQG/Phenomenology/GOPExteriorRankAwareRigging.lean) | 22 | prior |  |
-| [GOPInteriorUnscaledRigging](../../LQG/Phenomenology/GOPInteriorUnscaledRigging.lean) | 28 | prior |  |
-| [GOPMassMetricCurvatureAndNull](../../LQG/Phenomenology/GOPMassMetricCurvatureAndNull.lean) | 27 | prior |  |
-| [GOPMassMetricSignature](../../LQG/Phenomenology/GOPMassMetricSignature.lean) | 34 | prior |  |
-| [GOPMixedVertexRankRigging](../../LQG/Phenomenology/GOPMixedVertexRankRigging.lean) | 21 | prior |  |
-| [GOPRelationalScalarDressedModes](../../LQG/Phenomenology/GOPRelationalScalarDressedModes.lean) | 25 | prior |  |
-| [GOPScalarClockExactVertexBand](../../LQG/Phenomenology/GOPScalarClockExactVertexBand.lean) | 99 | prior |  |
-| [GOPScalarClockFiniteGraphRealization](../../LQG/Phenomenology/GOPScalarClockFiniteGraphRealization.lean) | 57 | prior |  |
-| [GOPScalarClockFiniteTimeFlow](../../LQG/Phenomenology/GOPScalarClockFiniteTimeFlow.lean) | 56 | prior |  |
-| [GOPScalarClockGradientObstruction](../../LQG/Phenomenology/GOPScalarClockGradientObstruction.lean) | 57 | prior |  |
-| [GOPScalarClockInitialDynamics](../../LQG/Phenomenology/GOPScalarClockInitialDynamics.lean) | 54 | prior |  |
-| [GOPScalarClockMesoscopicBridge](../../LQG/Phenomenology/GOPScalarClockMesoscopicBridge.lean) | 61 | prior |  |
-| [GOPScalarClockSqrtDomain](../../LQG/Phenomenology/GOPScalarClockSqrtDomain.lean) | 62 | prior |  |
-| [GOPScalarClockVacuumRadical](../../LQG/Phenomenology/GOPScalarClockVacuumRadical.lean) | 65 | prior |  |
-| [GOPScalarClockVacuumShell](../../LQG/Phenomenology/GOPScalarClockVacuumShell.lean) | 57 | prior |  |
-| [GOPScalarExactFockStability](../../LQG/Phenomenology/GOPScalarExactFockStability.lean) | 24 | prior |  |
-| [GOPVertexConstraintSpectrum](../../LQG/Phenomenology/GOPVertexConstraintSpectrum.lean) | 27 | prior |  |
-| [GOPVertexExceptionalMassShell](../../LQG/Phenomenology/GOPVertexExceptionalMassShell.lean) | 18 | prior |  |
-| [GaugeInvariantMSWeakMatrixUVDressing](../../LQG/Phenomenology/GaugeInvariantMSWeakMatrixUVDressing.lean) | 35 | current |  |
-| [GieselAsymmetricDustCrossingThreshold](../../LQG/Phenomenology/GieselAsymmetricDustCrossingThreshold.lean) | 27 | prior |  |
-| [GieselAsymmetricVacuumMassTides](../../LQG/Phenomenology/GieselAsymmetricVacuumMassTides.lean) | 30 | prior |  |
-| [GieselHaywardClockInnerHorizon](../../LQG/Phenomenology/GieselHaywardClockInnerHorizon.lean) | 31 | prior |  |
-| [GieselHaywardInnerHorizonTestFlux](../../LQG/Phenomenology/GieselHaywardInnerHorizonTestFlux.lean) | 21 | prior |  |
-| [GieselHaywardTruncationCurvatureLayer](../../LQG/Phenomenology/GieselHaywardTruncationCurvatureLayer.lean) | 30 | prior |  |
-| [GieselSymmetricVacuumClockCaustic](../../LQG/Phenomenology/GieselSymmetricVacuumClockCaustic.lean) | 32 | prior |  |
-| [GowdyInteractionExactSpectrum](../../LQG/Phenomenology/GowdyInteractionExactSpectrum.lean) | 40 | prior |  |
-| [GowdySchemeAAdaptiveMourre](../../LQG/Phenomenology/GowdySchemeAAdaptiveMourre.lean) | 44 | current |  |
-| [GowdySchemeAInitialSpectralData](../../LQG/Phenomenology/GowdySchemeAInitialSpectralData.lean) | 42 | current |  |
-| [GowdySchemeALargeTransverseFiniteDefect](../../LQG/Phenomenology/GowdySchemeALargeTransverseFiniteDefect.lean) | 34 | current |  |
-| [GowdySchemeALocalTraceRigging](../../LQG/Phenomenology/GowdySchemeALocalTraceRigging.lean) | 56 | current |  |
-| [GowdySchemeAOrdinarySpectralAverage](../../LQG/Phenomenology/GowdySchemeAOrdinarySpectralAverage.lean) | 35 | current |  |
-| [GowdySchemeARealityNormComparison](../../LQG/Phenomenology/GowdySchemeARealityNormComparison.lean) | 29 | current |  |
-| [HanLiuCovariantRadialCharacteristics](../../LQG/Phenomenology/HanLiuCovariantRadialCharacteristics.lean) | 51 | prior |  |
-| [HanLiuMimeticDustBounceJunction](../../LQG/Phenomenology/HanLiuMimeticDustBounceJunction.lean) | 29 | prior |  |
-| [HanLiuNariaiPhysicalModes](../../LQG/Phenomenology/HanLiuNariaiPhysicalModes.lean) | 32 | prior |  |
-| [HanLiuPlaquettePureGeometry](../../LQG/Phenomenology/HanLiuPlaquettePureGeometry.lean) | 68 | current |  |
-| [HorizonAlignedEntropy](../../LQG/Phenomenology/HorizonAlignedEntropy.lean) | 70 | prior |  |
-| [HorizonAllColorFluxTransfer](../../LQG/Phenomenology/HorizonAllColorFluxTransfer.lean) | 43 | prior |  |
-| [HorizonAllColorMetric](../../LQG/Phenomenology/HorizonAllColorMetric.lean) | 29 | prior |  |
-| [HorizonAllSpinBlocks](../../LQG/Phenomenology/HorizonAllSpinBlocks.lean) | 85 | prior |  |
-| [HorizonAllSpinFusion](../../LQG/Phenomenology/HorizonAllSpinFusion.lean) | 119 | prior |  |
-| [HorizonAnyPhysicalWindow](../../LQG/Phenomenology/HorizonAnyPhysicalWindow.lean) | 51 | prior |  |
-| [HorizonAreaRepacking](../../LQG/Phenomenology/HorizonAreaRepacking.lean) | 58 | prior |  |
-| [HorizonAreaShellRecursion](../../LQG/Phenomenology/HorizonAreaShellRecursion.lean) | 71 | prior |  |
-| [HorizonBraidBellReadout](../../LQG/Phenomenology/HorizonBraidBellReadout.lean) | 47 | prior |  |
-| [HorizonBraidBulkCompensation](../../LQG/Phenomenology/HorizonBraidBulkCompensation.lean) | 72 | prior |  |
-| [HorizonBraidGaugeCost](../../LQG/Phenomenology/HorizonBraidGaugeCost.lean) | 46 | prior |  |
-| [HorizonCanonicalAbscissa](../../LQG/Phenomenology/HorizonCanonicalAbscissa.lean) | 78 | prior |  |
-| [HorizonClosedAreaMeasurement](../../LQG/Phenomenology/HorizonClosedAreaMeasurement.lean) | 65 | prior |  |
-| [HorizonColoredPartition](../../LQG/Phenomenology/HorizonColoredPartition.lean) | 135 | prior |  |
-| [HorizonCriticalLevelLimit](../../LQG/Phenomenology/HorizonCriticalLevelLimit.lean) | 117 | prior |  |
-| [HorizonCurvedGramReadout](../../LQG/Phenomenology/HorizonCurvedGramReadout.lean) | 45 | prior |  |
-| [HorizonDiffusionModes](../../LQG/Phenomenology/HorizonDiffusionModes.lean) | 89 | prior |  |
-| [HorizonDiffusionPacket](../../LQG/Phenomenology/HorizonDiffusionPacket.lean) | 80 | prior |  |
-| [HorizonDiffusiveCrossover](../../LQG/Phenomenology/HorizonDiffusiveCrossover.lean) | 88 | prior |  |
-| [HorizonDiffusiveEntropy](../../LQG/Phenomenology/HorizonDiffusiveEntropy.lean) | 74 | prior |  |
-| [HorizonEntropySlope](../../LQG/Phenomenology/HorizonEntropySlope.lean) | 130 | prior |  |
-| [HorizonEqualAreaSpectralFloor](../../LQG/Phenomenology/HorizonEqualAreaSpectralFloor.lean) | 40 | prior |  |
-| [HorizonFixedLevelAreaLaw](../../LQG/Phenomenology/HorizonFixedLevelAreaLaw.lean) | 90 | prior |  |
-| [HorizonFixedPhysicalWindow](../../LQG/Phenomenology/HorizonFixedPhysicalWindow.lean) | 52 | prior |  |
-| [HorizonFramedBipyramid](../../LQG/Phenomenology/HorizonFramedBipyramid.lean) | 54 | prior |  |
-| [HorizonFrickeFlux](../../LQG/Phenomenology/HorizonFrickeFlux.lean) | 35 | prior |  |
-| [HorizonHalfSpinFusion](../../LQG/Phenomenology/HorizonHalfSpinFusion.lean) | 158 | prior |  |
-| [HorizonJoinCoarsening](../../LQG/Phenomenology/HorizonJoinCoarsening.lean) | 24 | prior |  |
-| [HorizonJointAreaLevel](../../LQG/Phenomenology/HorizonJointAreaLevel.lean) | 75 | prior |  |
-| [HorizonLargeLevelPressure](../../LQG/Phenomenology/HorizonLargeLevelPressure.lean) | 113 | prior |  |
-| [HorizonLocalObserverResponse](../../LQG/Phenomenology/HorizonLocalObserverResponse.lean) | 53 | prior |  |
-| [HorizonLocalWilsonFilters](../../LQG/Phenomenology/HorizonLocalWilsonFilters.lean) | 31 | prior |  |
-| [HorizonLogCorrection](../../LQG/Phenomenology/HorizonLogCorrection.lean) | 87 | prior |  |
-| [HorizonMacroscopicHalfSpin](../../LQG/Phenomenology/HorizonMacroscopicHalfSpin.lean) | 83 | prior |  |
-| [HorizonMicrocanonicalBounds](../../LQG/Phenomenology/HorizonMicrocanonicalBounds.lean) | 114 | prior |  |
-| [HorizonMicrocanonicalCore](../../LQG/Phenomenology/HorizonMicrocanonicalCore.lean) | 116 | prior |  |
-| [HorizonMixedAreaEnsemble](../../LQG/Phenomenology/HorizonMixedAreaEnsemble.lean) | 36 | prior |  |
-| [HorizonMovingLevelBounds](../../LQG/Phenomenology/HorizonMovingLevelBounds.lean) | 118 | prior |  |
-| [HorizonNarrowAreaCover](../../LQG/Phenomenology/HorizonNarrowAreaCover.lean) | 44 | prior |  |
-| [HorizonNestedFluxProcess](../../LQG/Phenomenology/HorizonNestedFluxProcess.lean) | 47 | prior |  |
-| [HorizonNeutralPolygon](../../LQG/Phenomenology/HorizonNeutralPolygon.lean) | 73 | prior |  |
-| [HorizonPatchGluing](../../LQG/Phenomenology/HorizonPatchGluing.lean) | 97 | prior |  |
-| [HorizonPressureRoot](../../LQG/Phenomenology/HorizonPressureRoot.lean) | 127 | prior |  |
-| [HorizonPureBraidFlux](../../LQG/Phenomenology/HorizonPureBraidFlux.lean) | 39 | prior |  |
-| [HorizonQuantumCasimirProjection](../../LQG/Phenomenology/HorizonQuantumCasimirProjection.lean) | 81 | prior |  |
-| [HorizonReturnPacketSpacing](../../LQG/Phenomenology/HorizonReturnPacketSpacing.lean) | 73 | prior |  |
-| [HorizonSharpAreaMultiplicity](../../LQG/Phenomenology/HorizonSharpAreaMultiplicity.lean) | 30 | prior |  |
-| [HorizonSharpSectorNeutrality](../../LQG/Phenomenology/HorizonSharpSectorNeutrality.lean) | 79 | prior |  |
-| [HorizonSharpWilsonBackaction](../../LQG/Phenomenology/HorizonSharpWilsonBackaction.lean) | 54 | prior |  |
-| [HorizonSineMeasure](../../LQG/Phenomenology/HorizonSineMeasure.lean) | 99 | prior |  |
-| [HorizonSixPunctureShapeSewing](../../LQG/Phenomenology/HorizonSixPunctureShapeSewing.lean) | 41 | prior |  |
-| [HorizonSphericalVolumeHessian](../../LQG/Phenomenology/HorizonSphericalVolumeHessian.lean) | 37 | prior |  |
-| [HorizonThermalNativeTurns](../../LQG/Phenomenology/HorizonThermalNativeTurns.lean) | 24 | prior |  |
-| [HorizonThermalVolumeEcho](../../LQG/Phenomenology/HorizonThermalVolumeEcho.lean) | 43 | prior |  |
-| [HorizonTypeIMicrocanonicalCup](../../LQG/Phenomenology/HorizonTypeIMicrocanonicalCup.lean) | 39 | prior |  |
-| [HorizonVacuumAreaBands](../../LQG/Phenomenology/HorizonVacuumAreaBands.lean) | 46 | prior |  |
-| [HorizonVerlinde](../../LQG/Phenomenology/HorizonVerlinde.lean) | 97 | prior |  |
-| [HorizonWilsonForbiddenCone](../../LQG/Phenomenology/HorizonWilsonForbiddenCone.lean) | 46 | prior |  |
-| [HorizonWilsonReadout](../../LQG/Phenomenology/HorizonWilsonReadout.lean) | 53 | prior |  |
-| [HorizonWilsonTypicality](../../LQG/Phenomenology/HorizonWilsonTypicality.lean) | 51 | prior |  |
-| [HybridGaugeInvariantCommonDomain](../../LQG/Phenomenology/HybridGaugeInvariantCommonDomain.lean) | 51 | current |  |
-| [HybridGaugeInvariantInverseOmegaThreshold](../../LQG/Phenomenology/HybridGaugeInvariantInverseOmegaThreshold.lean) | 113 | current |  |
-| [HybridGaugeInvariantJointForm](../../LQG/Phenomenology/HybridGaugeInvariantJointForm.lean) | 39 | current |  |
-| [HybridGaugeInvariantOddDenseDomain](../../LQG/Phenomenology/HybridGaugeInvariantOddDenseDomain.lean) | 55 | current |  |
-| [HybridGaugeInvariantOddNonESA](../../LQG/Phenomenology/HybridGaugeInvariantOddNonESA.lean) | 39 | current |  |
-| [HybridGaugeInvariantOddOmegaDomain](../../LQG/Phenomenology/HybridGaugeInvariantOddOmegaDomain.lean) | 70 | current |  |
-| [HybridGaugeInvariantOddScalarExtensions](../../LQG/Phenomenology/HybridGaugeInvariantOddScalarExtensions.lean) | 36 | current |  |
-| [HybridGaugeInvariantOddZeroSpectrum](../../LQG/Phenomenology/HybridGaugeInvariantOddZeroSpectrum.lean) | 33 | current |  |
-| [HybridInflatonActualDressedTailResponse](../../LQG/Phenomenology/HybridInflatonActualDressedTailResponse.lean) | 67 | current |  |
-| [HybridInflatonBackgroundAirySpectrum](../../LQG/Phenomenology/HybridInflatonBackgroundAirySpectrum.lean) | 51 | current |  |
-| [HybridInflatonCommutingNumberPairSource](../../LQG/Phenomenology/HybridInflatonCommutingNumberPairSource.lean) | 53 | current |  |
-| [HybridInflatonCompactSpectralGraphCore](../../LQG/Phenomenology/HybridInflatonCompactSpectralGraphCore.lean) | 44 | current |  |
-| [HybridInflatonConditionalPhysicalGraphDomain](../../LQG/Phenomenology/HybridInflatonConditionalPhysicalGraphDomain.lean) | 42 | current |  |
-| [HybridInflatonDressedEigenUVThreshold](../../LQG/Phenomenology/HybridInflatonDressedEigenUVThreshold.lean) | 45 | current |  |
-| [HybridInflatonDressedEnergyReadout](../../LQG/Phenomenology/HybridInflatonDressedEnergyReadout.lean) | 41 | current |  |
-| [HybridInflatonExactPairChargeSectors](../../LQG/Phenomenology/HybridInflatonExactPairChargeSectors.lean) | 104 | current |  |
-| [HybridInflatonFullBackgroundLeadingUV](../../LQG/Phenomenology/HybridInflatonFullBackgroundLeadingUV.lean) | 53 | current |  |
-| [HybridInflatonFullDressedDomain](../../LQG/Phenomenology/HybridInflatonFullDressedDomain.lean) | 50 | current |  |
-| [HybridInflatonFullFrequencyShellSignedDomains](../../LQG/Phenomenology/HybridInflatonFullFrequencyShellSignedDomains.lean) | 107 | current |  |
-| [HybridInflatonFullMinimalMasterConstraint](../../LQG/Phenomenology/HybridInflatonFullMinimalMasterConstraint.lean) | 44 | current |  |
-| [HybridInflatonFullNormalizedCutoffZeroWeyl](../../LQG/Phenomenology/HybridInflatonFullNormalizedCutoffZeroWeyl.lean) | 54 | current |  |
-| [HybridInflatonFullRenormalizedSpectralCompletion](../../LQG/Phenomenology/HybridInflatonFullRenormalizedSpectralCompletion.lean) | 51 | current |  |
-| [HybridInflatonFullSignedCutoffVolumeRecurrence](../../LQG/Phenomenology/HybridInflatonFullSignedCutoffVolumeRecurrence.lean) | 67 | current |  |
-| [HybridInflatonFullUVProfileUniversality](../../LQG/Phenomenology/HybridInflatonFullUVProfileUniversality.lean) | 46 | current |  |
-| [HybridInflatonLeadingUnstableZeroChannel](../../LQG/Phenomenology/HybridInflatonLeadingUnstableZeroChannel.lean) | 57 | current |  |
-| [HybridInflatonLongitudinalUV](../../LQG/Phenomenology/HybridInflatonLongitudinalUV.lean) | 36 | prior |  |
-| [HybridInflatonNoncommutingUVClosure](../../LQG/Phenomenology/HybridInflatonNoncommutingUVClosure.lean) | 56 | current |  |
-| [HybridInflatonOperatorCounterterm](../../LQG/Phenomenology/HybridInflatonOperatorCounterterm.lean) | 44 | prior |  |
-| [HybridInflatonOriginalBareRowUVResummation](../../LQG/Phenomenology/HybridInflatonOriginalBareRowUVResummation.lean) | 95 | current |  |
-| [HybridInflatonOriginalMixedSourceSquare](../../LQG/Phenomenology/HybridInflatonOriginalMixedSourceSquare.lean) | 90 | current |  |
-| [HybridInflatonOriginalSignedGraphCayley](../../LQG/Phenomenology/HybridInflatonOriginalSignedGraphCayley.lean) | 69 | current | pass |
-| [HybridInflatonOriginalUVRigidity](../../LQG/Phenomenology/HybridInflatonOriginalUVRigidity.lean) | 91 | current |  |
-| [HybridInflatonPerturbativeFiniteModeReadout](../../LQG/Phenomenology/HybridInflatonPerturbativeFiniteModeReadout.lean) | 63 | current |  |
-| [HybridInflatonPerturbativeVolumeUVDomain](../../LQG/Phenomenology/HybridInflatonPerturbativeVolumeUVDomain.lean) | 74 | current |  |
-| [HybridInflatonRegularPhysicalMetricTurning](../../LQG/Phenomenology/HybridInflatonRegularPhysicalMetricTurning.lean) | 108 | current |  |
-| [HybridInflatonStableExcitedZeroBranches](../../LQG/Phenomenology/HybridInflatonStableExcitedZeroBranches.lean) | 50 | current |  |
-| [HybridInflatonStableVacuumZeroThreshold](../../LQG/Phenomenology/HybridInflatonStableVacuumZeroThreshold.lean) | 49 | current |  |
-| [HybridMassiveScalarAllModeLateDetector](../../LQG/Phenomenology/HybridMassiveScalarAllModeLateDetector.lean) | 63 | current |  |
-| [HybridMassiveScalarCyclePhysicalReadout](../../LQG/Phenomenology/HybridMassiveScalarCyclePhysicalReadout.lean) | 49 | current |  |
-| [HybridMassiveScalarGlobalResonance](../../LQG/Phenomenology/HybridMassiveScalarGlobalResonance.lean) | 48 | current |  |
-| [HybridMassiveScalarPhysicalResolutionCurvatureNoise](../../LQG/Phenomenology/HybridMassiveScalarPhysicalResolutionCurvatureNoise.lean) | 52 | current |  |
-| [HybridMassiveScalarResonantCrossover](../../LQG/Phenomenology/HybridMassiveScalarResonantCrossover.lean) | 55 | current |  |
-| [HybridMassiveScalarResonantFockPolarization](../../LQG/Phenomenology/HybridMassiveScalarResonantFockPolarization.lean) | 44 | current |  |
-| [HybridMassiveTensorActualIRResonance](../../LQG/Phenomenology/HybridMassiveTensorActualIRResonance.lean) | 66 | current |  |
-| [HybridMassiveTensorBalancedCoarseGeometry](../../LQG/Phenomenology/HybridMassiveTensorBalancedCoarseGeometry.lean) | 65 | current |  |
-| [HybridMassiveTensorBalancedInfraredPhysicalState](../../LQG/Phenomenology/HybridMassiveTensorBalancedInfraredPhysicalState.lean) | 79 | current |  |
-| [HybridMassiveTensorCanonicalEnergyFluctuations](../../LQG/Phenomenology/HybridMassiveTensorCanonicalEnergyFluctuations.lean) | 65 | current |  |
-| [HybridMassiveTensorFiniteTimeEnergyTransfer](../../LQG/Phenomenology/HybridMassiveTensorFiniteTimeEnergyTransfer.lean) | 64 | current |  |
-| [HybridMassiveTensorGlobalIR](../../LQG/Phenomenology/HybridMassiveTensorGlobalIR.lean) | 50 | current |  |
-| [HybridMassiveTensorGlobalUV](../../LQG/Phenomenology/HybridMassiveTensorGlobalUV.lean) | 48 | current |  |
-| [HybridMassiveTensorLocalAdiabaticState](../../LQG/Phenomenology/HybridMassiveTensorLocalAdiabaticState.lean) | 46 | current |  |
-| [HybridMassiveTensorPhysicalIRAlgebra](../../LQG/Phenomenology/HybridMassiveTensorPhysicalIRAlgebra.lean) | 49 | current |  |
-| [HybridMasslessTensorLegendreIR](../../LQG/Phenomenology/HybridMasslessTensorLegendreIR.lean) | 29 | prior |  |
-| [HybridPublishedHamiltonianDiagonalization](../../LQG/Phenomenology/HybridPublishedHamiltonianDiagonalization.lean) | 52 | current |  |
-| [IncomingKasnerConstraint](../../LQG/Phenomenology/IncomingKasnerConstraint.lean) | 115 | prior |  |
-| [IncomingKasnerGeometry](../../LQG/Phenomenology/IncomingKasnerGeometry.lean) | 108 | prior |  |
-| [IncomingKasnerRates](../../LQG/Phenomenology/IncomingKasnerRates.lean) | 90 | prior |  |
-| [InflatonInstantaneousClockDomain](../../LQG/Phenomenology/InflatonInstantaneousClockDomain.lean) | 47 | prior |  |
-| [InflatonPositiveSectorDiscontinuity](../../LQG/Phenomenology/InflatonPositiveSectorDiscontinuity.lean) | 38 | prior |  |
-| [InflatonUndensitizedAllOrderOutgoingLocalResponse](../../LQG/Phenomenology/InflatonUndensitizedAllOrderOutgoingLocalResponse.lean) | 69 | current |  |
-| [InflatonUndensitizedMassiveSpectralChannel](../../LQG/Phenomenology/InflatonUndensitizedMassiveSpectralChannel.lean) | 51 | current |  |
-| [InflatonUndensitizedPhysicalWaveChannel](../../LQG/Phenomenology/InflatonUndensitizedPhysicalWaveChannel.lean) | 52 | current |  |
-| [InflatonVolumeClockHighScalarLimit](../../LQG/Phenomenology/InflatonVolumeClockHighScalarLimit.lean) | 53 | current |  |
-| [InflatonVolumeLagrangianClock](../../LQG/Phenomenology/InflatonVolumeLagrangianClock.lean) | 42 | current |  |
-| [InflatonVolumePairPhysicalTransport](../../LQG/Phenomenology/InflatonVolumePairPhysicalTransport.lean) | 70 | current |  |
-| [InflatonVolumeSpectralInitialDictionary](../../LQG/Phenomenology/InflatonVolumeSpectralInitialDictionary.lean) | 51 | current |  |
-| [InflatonZeroShellCanonicalDiracReadout](../../LQG/Phenomenology/InflatonZeroShellCanonicalDiracReadout.lean) | 49 | current |  |
-| [InflatonZeroShellJointClockResolution](../../LQG/Phenomenology/InflatonZeroShellJointClockResolution.lean) | 67 | current |  |
-| [InflatonZeroShellNormComparisonCriterion](../../LQG/Phenomenology/InflatonZeroShellNormComparisonCriterion.lean) | 60 | current |  |
-| [InfraredConstraintBranch](../../LQG/Phenomenology/InfraredConstraintBranch.lean) | 44 | prior |  |
-| [KSInteriorInverseMassCounting](../../LQG/Phenomenology/KSInteriorInverseMassCounting.lean) | 40 | prior |  |
-| [KSInteriorMassGapAnalytic](../../LQG/Phenomenology/KSInteriorMassGapAnalytic.lean) | 42 | prior |  |
-| [KSInteriorMassShellCounting](../../LQG/Phenomenology/KSInteriorMassShellCounting.lean) | 47 | prior |  |
-| [KSQSDLorentzianExtremeCyclicChargeBridge](../../LQG/Phenomenology/KSQSDLorentzianExtremeCyclicChargeBridge.lean) | 53 | current |  |
-| [KSWEextremalScalarGrowthTower](../../LQG/Phenomenology/KSWEextremalScalarGrowthTower.lean) | 37 | prior |  |
-| [KSWEntropyReleaseShock](../../LQG/Phenomenology/KSWEntropyReleaseShock.lean) | 63 | prior |  |
-| [KSWExteriorInteriorTail](../../LQG/Phenomenology/KSWExteriorInteriorTail.lean) | 24 | prior |  |
-| [KSWFiniteDelayTransfer](../../LQG/Phenomenology/KSWFiniteDelayTransfer.lean) | 177 | prior |  |
-| [KSWInteriorScalarDelay](../../LQG/Phenomenology/KSWInteriorScalarDelay.lean) | 36 | prior |  |
-| [KSWNearExtremalHawkingSpherical](../../LQG/Phenomenology/KSWNearExtremalHawkingSpherical.lean) | 41 | prior |  |
-| [KSWNearExtremalScalarModeCount](../../LQG/Phenomenology/KSWNearExtremalScalarModeCount.lean) | 44 | prior |  |
-| [KSWNonminimalScalarThreshold](../../LQG/Phenomenology/KSWNonminimalScalarThreshold.lean) | 52 | prior |  |
-| [KSWOrderedFieldHardyBound](../../LQG/Phenomenology/KSWOrderedFieldHardyBound.lean) | 109 | prior |  |
-| [KSWStaticMaxwellTidalResponse](../../LQG/Phenomenology/KSWStaticMaxwellTidalResponse.lean) | 52 | prior |  |
-| [KSWStaticScalarTidalResponse](../../LQG/Phenomenology/KSWStaticScalarTidalResponse.lean) | 54 | prior |  |
-| [KSWTotalHawkingAngular](../../LQG/Phenomenology/KSWTotalHawkingAngular.lean) | 31 | prior |  |
-| [LQCConformalVacuumAnomaly](../../LQG/Phenomenology/LQCConformalVacuumAnomaly.lean) | 26 | prior |  |
-| [LQCCriticalGlobalLayerAbelObstruction](../../LQG/Phenomenology/LQCCriticalGlobalLayerAbelObstruction.lean) | 34 | current |  |
-| [LQCCriticalPhysicalMovingWallLayer](../../LQG/Phenomenology/LQCCriticalPhysicalMovingWallLayer.lean) | 57 | current |  |
-| [LQCCriticalWallFluxAndAbelTransfer](../../LQG/Phenomenology/LQCCriticalWallFluxAndAbelTransfer.lean) | 47 | current |  |
-| [LQCExponentialActualGeometricDensityLaw](../../LQG/Phenomenology/LQCExponentialActualGeometricDensityLaw.lean) | 60 | current |  |
-| [LQCExponentialActualMatterEnergyBalance](../../LQG/Phenomenology/LQCExponentialActualMatterEnergyBalance.lean) | 60 | current |  |
-| [LQCExponentialActualModeCoupling](../../LQG/Phenomenology/LQCExponentialActualModeCoupling.lean) | 106 | current |  |
-| [LQCExponentialAllChannelPhaseAveragedRigging](../../LQG/Phenomenology/LQCExponentialAllChannelPhaseAveragedRigging.lean) | 73 | current |  |
-| [LQCExponentialAllChannelRiggingInversion](../../LQG/Phenomenology/LQCExponentialAllChannelRiggingInversion.lean) | 60 | current |  |
-| [LQCExponentialAllOrderPhysicalHopCone](../../LQG/Phenomenology/LQCExponentialAllOrderPhysicalHopCone.lean) | 150 | current |  |
-| [LQCExponentialAnchorSpectralReduction](../../LQG/Phenomenology/LQCExponentialAnchorSpectralReduction.lean) | 70 | current |  |
-| [LQCExponentialCalibratedWholeBandRigging](../../LQG/Phenomenology/LQCExponentialCalibratedWholeBandRigging.lean) | 51 | current |  |
-| [LQCExponentialClockAnchorIndependence](../../LQG/Phenomenology/LQCExponentialClockAnchorIndependence.lean) | 44 | current |  |
-| [LQCExponentialClockJoiningAndControl](../../LQG/Phenomenology/LQCExponentialClockJoiningAndControl.lean) | 83 | current |  |
-| [LQCExponentialClockSidebandCoherence](../../LQG/Phenomenology/LQCExponentialClockSidebandCoherence.lean) | 55 | current |  |
-| [LQCExponentialClockSourceSpectralMatching](../../LQG/Phenomenology/LQCExponentialClockSourceSpectralMatching.lean) | 75 | current |  |
-| [LQCExponentialClockThresholdMomentHierarchy](../../LQG/Phenomenology/LQCExponentialClockThresholdMomentHierarchy.lean) | 67 | current |  |
-| [LQCExponentialCompleteCausalPhaseEnsemble](../../LQG/Phenomenology/LQCExponentialCompleteCausalPhaseEnsemble.lean) | 70 | current |  |
-| [LQCExponentialCoupledEndpointScattering](../../LQG/Phenomenology/LQCExponentialCoupledEndpointScattering.lean) | 61 | current |  |
-| [LQCExponentialCriticalApexMeasurement](../../LQG/Phenomenology/LQCExponentialCriticalApexMeasurement.lean) | 86 | current |  |
-| [LQCExponentialCriticalEscapeThreshold](../../LQG/Phenomenology/LQCExponentialCriticalEscapeThreshold.lean) | 101 | current |  |
-| [LQCExponentialCriticalSpectralWeight](../../LQG/Phenomenology/LQCExponentialCriticalSpectralWeight.lean) | 94 | current |  |
-| [LQCExponentialDensityHardEdgeScaling](../../LQG/Phenomenology/LQCExponentialDensityHardEdgeScaling.lean) | 60 | current |  |
-| [LQCExponentialDilationVolumeLaw](../../LQG/Phenomenology/LQCExponentialDilationVolumeLaw.lean) | 58 | current |  |
-| [LQCExponentialDirichletCutoffDomainSelection](../../LQG/Phenomenology/LQCExponentialDirichletCutoffDomainSelection.lean) | 71 | current |  |
-| [LQCExponentialDoubleScaleVolumeSidebands](../../LQG/Phenomenology/LQCExponentialDoubleScaleVolumeSidebands.lean) | 59 | current |  |
-| [LQCExponentialDyadicPhysicalWeights](../../LQG/Phenomenology/LQCExponentialDyadicPhysicalWeights.lean) | 113 | current |  |
-| [LQCExponentialDyadicRampEnergy](../../LQG/Phenomenology/LQCExponentialDyadicRampEnergy.lean) | 131 | current |  |
-| [LQCExponentialEllipticDensitySpectralMeasure](../../LQG/Phenomenology/LQCExponentialEllipticDensitySpectralMeasure.lean) | 71 | current |  |
-| [LQCExponentialEndpointDensityReadout](../../LQG/Phenomenology/LQCExponentialEndpointDensityReadout.lean) | 81 | current |  |
-| [LQCExponentialExactInstantaneousSpectrum](../../LQG/Phenomenology/LQCExponentialExactInstantaneousSpectrum.lean) | 74 | current |  |
-| [LQCExponentialExactPhysicalClockNode](../../LQG/Phenomenology/LQCExponentialExactPhysicalClockNode.lean) | 74 | current |  |
-| [LQCExponentialFiniteSharpDetectorVolumeDomain](../../LQG/Phenomenology/LQCExponentialFiniteSharpDetectorVolumeDomain.lean) | 46 | current |  |
-| [LQCExponentialFrozenSignTotalMixing](../../LQG/Phenomenology/LQCExponentialFrozenSignTotalMixing.lean) | 55 | current |  |
-| [LQCExponentialHardEdgePostselectedVolume](../../LQG/Phenomenology/LQCExponentialHardEdgePostselectedVolume.lean) | 35 | current |  |
-| [LQCExponentialInstantaneousPhysicalGap](../../LQG/Phenomenology/LQCExponentialInstantaneousPhysicalGap.lean) | 144 | current |  |
-| [LQCExponentialIntensityOnlyExtensionTomography](../../LQG/Phenomenology/LQCExponentialIntensityOnlyExtensionTomography.lean) | 62 | current |  |
-| [LQCExponentialInverseDensityGreenKernel](../../LQG/Phenomenology/LQCExponentialInverseDensityGreenKernel.lean) | 64 | current |  |
-| [LQCExponentialJointVolumeDensityExperiment](../../LQG/Phenomenology/LQCExponentialJointVolumeDensityExperiment.lean) | 62 | current |  |
-| [LQCExponentialLogRiggingAverage](../../LQG/Phenomenology/LQCExponentialLogRiggingAverage.lean) | 125 | current |  |
-| [LQCExponentialLogVolumeDetector](../../LQG/Phenomenology/LQCExponentialLogVolumeDetector.lean) | 131 | current |  |
-| [LQCExponentialLowestVolumeHarmonicSignal](../../LQG/Phenomenology/LQCExponentialLowestVolumeHarmonicSignal.lean) | 78 | current |  |
-| [LQCExponentialMatchedComplexClockDynamics](../../LQG/Phenomenology/LQCExponentialMatchedComplexClockDynamics.lean) | 53 | current |  |
-| [LQCExponentialMovingInverseDensityResponse](../../LQG/Phenomenology/LQCExponentialMovingInverseDensityResponse.lean) | 33 | current |  |
-| [LQCExponentialNoUniformLatePositionClock](../../LQG/Phenomenology/LQCExponentialNoUniformLatePositionClock.lean) | 53 | current |  |
-| [LQCExponentialNullPacketZeroResponse](../../LQG/Phenomenology/LQCExponentialNullPacketZeroResponse.lean) | 48 | current |  |
-| [LQCExponentialOnShellClockPacketSynthesis](../../LQG/Phenomenology/LQCExponentialOnShellClockPacketSynthesis.lean) | 54 | current |  |
-| [LQCExponentialOpticalModeNorm](../../LQG/Phenomenology/LQCExponentialOpticalModeNorm.lean) | 96 | current |  |
-| [LQCExponentialOptimalFiniteVolumeLeakage](../../LQG/Phenomenology/LQCExponentialOptimalFiniteVolumeLeakage.lean) | 72 | current |  |
-| [LQCExponentialOriginalGapWindow](../../LQG/Phenomenology/LQCExponentialOriginalGapWindow.lean) | 144 | current |  |
-| [LQCExponentialOriginalRayleighTest](../../LQG/Phenomenology/LQCExponentialOriginalRayleighTest.lean) | 165 | current |  |
-| [LQCExponentialPastScalarTransport](../../LQG/Phenomenology/LQCExponentialPastScalarTransport.lean) | 95 | current |  |
-| [LQCExponentialPhaseAveragedRawThreshold](../../LQG/Phenomenology/LQCExponentialPhaseAveragedRawThreshold.lean) | 50 | current |  |
-| [LQCExponentialPhysicalClockSliceClassification](../../LQG/Phenomenology/LQCExponentialPhysicalClockSliceClassification.lean) | 62 | current |  |
-| [LQCExponentialPhysicalPhaseConditionalLaw](../../LQG/Phenomenology/LQCExponentialPhysicalPhaseConditionalLaw.lean) | 58 | current |  |
-| [LQCExponentialPhysicalZeroGreenWard](../../LQG/Phenomenology/LQCExponentialPhysicalZeroGreenWard.lean) | 85 | current |  |
-| [LQCExponentialPositiveAbelContrast](../../LQG/Phenomenology/LQCExponentialPositiveAbelContrast.lean) | 47 | current |  |
-| [LQCExponentialPositiveClockBandDensity](../../LQG/Phenomenology/LQCExponentialPositiveClockBandDensity.lean) | 50 | current |  |
-| [LQCExponentialPositiveLogClock](../../LQG/Phenomenology/LQCExponentialPositiveLogClock.lean) | 44 | current |  |
-| [LQCExponentialRelationalFluxReflection](../../LQG/Phenomenology/LQCExponentialRelationalFluxReflection.lean) | 72 | current |  |
-| [LQCExponentialRightMaximalBoundaryPair](../../LQG/Phenomenology/LQCExponentialRightMaximalBoundaryPair.lean) | 77 | current |  |
-| [LQCExponentialScalarChirp](../../LQG/Phenomenology/LQCExponentialScalarChirp.lean) | 30 | prior |  |
-| [LQCExponentialShallowDilationPackets](../../LQG/Phenomenology/LQCExponentialShallowDilationPackets.lean) | 59 | current |  |
-| [LQCExponentialShallowFixedDomainLogThreshold](../../LQG/Phenomenology/LQCExponentialShallowFixedDomainLogThreshold.lean) | 62 | current |  |
-| [LQCExponentialShallowFixedDomainWaveSynthesis](../../LQG/Phenomenology/LQCExponentialShallowFixedDomainWaveSynthesis.lean) | 62 | current |  |
-| [LQCExponentialShallowLogWindowWaveRigging](../../LQG/Phenomenology/LQCExponentialShallowLogWindowWaveRigging.lean) | 48 | current |  |
-| [LQCExponentialShallowNarrowNegativeSpectralTower](../../LQG/Phenomenology/LQCExponentialShallowNarrowNegativeSpectralTower.lean) | 40 | current |  |
-| [LQCExponentialShallowOpticalEnergy](../../LQG/Phenomenology/LQCExponentialShallowOpticalEnergy.lean) | 54 | current |  |
-| [LQCExponentialShallowSignedTangentSpectrum](../../LQG/Phenomenology/LQCExponentialShallowSignedTangentSpectrum.lean) | 50 | current |  |
-| [LQCExponentialShallowSmoothWindowWaveTangent](../../LQG/Phenomenology/LQCExponentialShallowSmoothWindowWaveTangent.lean) | 43 | current |  |
-| [LQCExponentialShallowVolumeReadout](../../LQG/Phenomenology/LQCExponentialShallowVolumeReadout.lean) | 50 | current |  |
-| [LQCExponentialShallowWallReflection](../../LQG/Phenomenology/LQCExponentialShallowWallReflection.lean) | 50 | current |  |
-| [LQCExponentialSharpZeroRigging](../../LQG/Phenomenology/LQCExponentialSharpZeroRigging.lean) | 52 | current |  |
-| [LQCExponentialSignedCalibrationRigging](../../LQG/Phenomenology/LQCExponentialSignedCalibrationRigging.lean) | 59 | current |  |
-| [LQCExponentialSignedDiracObservableAlgebra](../../LQG/Phenomenology/LQCExponentialSignedDiracObservableAlgebra.lean) | 40 | current |  |
-| [LQCExponentialSignedOnShellSynthesis](../../LQG/Phenomenology/LQCExponentialSignedOnShellSynthesis.lean) | 52 | current |  |
-| [LQCExponentialSmallestDetectorPhysicalNorm](../../LQG/Phenomenology/LQCExponentialSmallestDetectorPhysicalNorm.lean) | 47 | current |  |
-| [LQCExponentialSmallestVolumeTomography](../../LQG/Phenomenology/LQCExponentialSmallestVolumeTomography.lean) | 97 | current |  |
-| [LQCExponentialSteepFixedDomainRawRigging](../../LQG/Phenomenology/LQCExponentialSteepFixedDomainRawRigging.lean) | 46 | current |  |
-| [LQCExponentialSteepFixedDomainWaveSynthesis](../../LQG/Phenomenology/LQCExponentialSteepFixedDomainWaveSynthesis.lean) | 48 | current |  |
-| [LQCExponentialSteepNullPhysicalWavefunctional](../../LQG/Phenomenology/LQCExponentialSteepNullPhysicalWavefunctional.lean) | 47 | current |  |
-| [LQCExponentialTrueScalarClockGenerator](../../LQG/Phenomenology/LQCExponentialTrueScalarClockGenerator.lean) | 70 | current |  |
-| [LQCExponentialTrueVolumeNeighborSidebands](../../LQG/Phenomenology/LQCExponentialTrueVolumeNeighborSidebands.lean) | 61 | current |  |
-| [LQCExponentialTwoSidedThresholdRigging](../../LQG/Phenomenology/LQCExponentialTwoSidedThresholdRigging.lean) | 41 | current |  |
-| [LQCExponentialUltraVolumeArcsine](../../LQG/Phenomenology/LQCExponentialUltraVolumeArcsine.lean) | 49 | current |  |
-| [LQCExponentialUnifiedCriticalRigging](../../LQG/Phenomenology/LQCExponentialUnifiedCriticalRigging.lean) | 85 | current |  |
-| [LQCExponentialUniformVolumeMomentTransport](../../LQG/Phenomenology/LQCExponentialUniformVolumeMomentTransport.lean) | 65 | current |  |
-| [LQCExponentialVolumeClockTomography](../../LQG/Phenomenology/LQCExponentialVolumeClockTomography.lean) | 64 | current |  |
-| [LQCExponentialVolumeLinkHardy](../../LQG/Phenomenology/LQCExponentialVolumeLinkHardy.lean) | 186 | current |  |
-| [LQCExponentialWeakClockObservability](../../LQG/Phenomenology/LQCExponentialWeakClockObservability.lean) | 60 | current |  |
-| [LQCExponentialWeakRightTrace](../../LQG/Phenomenology/LQCExponentialWeakRightTrace.lean) | 67 | current |  |
-| [LQCExponentialWeakZeroNoAtom](../../LQG/Phenomenology/LQCExponentialWeakZeroNoAtom.lean) | 68 | current |  |
-| [LQCFullNegativeExponentialConstraintDeficiency](../../LQG/Phenomenology/LQCFullNegativeExponentialConstraintDeficiency.lean) | 29 | prior |  |
-| [LQCHalfDensityPoleUVMitigation](../../LQG/Phenomenology/LQCHalfDensityPoleUVMitigation.lean) | 25 | prior |  |
-| [LQCMasslessOriginalDualHahnScattering](../../LQG/Phenomenology/LQCMasslessOriginalDualHahnScattering.lean) | 128 | current |  |
-| [LQCMasslessOriginalLogVolumeMoments](../../LQG/Phenomenology/LQCMasslessOriginalLogVolumeMoments.lean) | 61 | current |  |
-| [LQCMasslessOriginalPhysicalClockVolumeScattering](../../LQG/Phenomenology/LQCMasslessOriginalPhysicalClockVolumeScattering.lean) | 62 | current |  |
-| [LQCMasslessOriginalPositiveVolumeDomainClock](../../LQG/Phenomenology/LQCMasslessOriginalPositiveVolumeDomainClock.lean) | 49 | current |  |
-| [LQCMasslessOriginalUndensitizedMomentumZeroRigging](../../LQG/Phenomenology/LQCMasslessOriginalUndensitizedMomentumZeroRigging.lean) | 72 | current |  |
-| [LQCMasslessOriginalZeroMomentumThreshold](../../LQG/Phenomenology/LQCMasslessOriginalZeroMomentumThreshold.lean) | 63 | current |  |
-| [LQCMasslessProducedRadiation](../../LQG/Phenomenology/LQCMasslessProducedRadiation.lean) | 29 | prior |  |
-| [LQCNegativeExponentialConstraintExtensions](../../LQG/Phenomenology/LQCNegativeExponentialConstraintExtensions.lean) | 24 | prior |  |
-| [LQCNegativeExponentialMatterReality](../../LQG/Phenomenology/LQCNegativeExponentialMatterReality.lean) | 24 | prior |  |
-| [LQCNegativeExponentialRiggingCone](../../LQG/Phenomenology/LQCNegativeExponentialRiggingCone.lean) | 109 | current |  |
-| [LQCNegativeExponentialSoftRigging](../../LQG/Phenomenology/LQCNegativeExponentialSoftRigging.lean) | 81 | current |  |
-| [LQCPressurePoleSpectatorUV](../../LQG/Phenomenology/LQCPressurePoleSpectatorUV.lean) | 29 | prior |  |
-| [LQCRadiationScalarClockExtensionSpectrum](../../LQG/Phenomenology/LQCRadiationScalarClockExtensionSpectrum.lean) | 46 | prior |  |
-| [LQCRadiationScalarClockHorizon](../../LQG/Phenomenology/LQCRadiationScalarClockHorizon.lean) | 53 | prior |  |
-| [LQCRadiationScalarClockLimitCircle](../../LQG/Phenomenology/LQCRadiationScalarClockLimitCircle.lean) | 48 | prior |  |
-| [LQCSteepZeroFiniteVolumeReadout](../../LQG/Phenomenology/LQCSteepZeroFiniteVolumeReadout.lean) | 52 | current |  |
-| [LQGCriticalPressurePoleRecollapse](../../LQG/Phenomenology/LQGCriticalPressurePoleRecollapse.lean) | 28 | prior |  |
-| [MLQCBianchiCriticalMatterStability](../../LQG/Phenomenology/MLQCBianchiCriticalMatterStability.lean) | 39 | prior |  |
-| [MLQCBianchiCriticalTides](../../LQG/Phenomenology/MLQCBianchiCriticalTides.lean) | 49 | prior |  |
-| [MassiveBounceReducedSymplecticChart](../../LQG/Phenomenology/MassiveBounceReducedSymplecticChart.lean) | 60 | current |  |
-| [MassiveHybridJointHomogeneousDeficiency](../../LQG/Phenomenology/MassiveHybridJointHomogeneousDeficiency.lean) | 46 | current |  |
-| [MasslessTensorUltravioletStokes](../../LQG/Phenomenology/MasslessTensorUltravioletStokes.lean) | 33 | prior |  |
-| [MaxwellDualityTransfer](../../LQG/Phenomenology/MaxwellDualityTransfer.lean) | 119 | prior |  |
-| [ModestoCompactPriceTail](../../LQG/Phenomenology/ModestoCompactPriceTail.lean) | 65 | prior |  |
-| [ModestoDualHawkingBalance](../../LQG/Phenomenology/ModestoDualHawkingBalance.lean) | 56 | prior |  |
-| [ModestoInnerHorizonScalarTransfer](../../LQG/Phenomenology/ModestoInnerHorizonScalarTransfer.lean) | 51 | prior |  |
-| [ModestoScalarRunningLove](../../LQG/Phenomenology/ModestoScalarRunningLove.lean) | 75 | prior |  |
-| [ModestoSmallMassGreybody](../../LQG/Phenomenology/ModestoSmallMassGreybody.lean) | 64 | prior |  |
-| [ModifiedLQCExponentialChirpInterference](../../LQG/Phenomenology/ModifiedLQCExponentialChirpInterference.lean) | 24 | prior |  |
-| [ModifiedLQCPressurePoleCancellation](../../LQG/Phenomenology/ModifiedLQCPressurePoleCancellation.lean) | 33 | prior |  |
-| [OpenLQCPhysicalClockBoundary](../../LQG/Phenomenology/OpenLQCPhysicalClockBoundary.lean) | 44 | prior |  |
-| [OpenLQCPhysicalGaussianVolume](../../LQG/Phenomenology/OpenLQCPhysicalGaussianVolume.lean) | 36 | prior |  |
-| [OpenLQCPhysicalInfinityPhase](../../LQG/Phenomenology/OpenLQCPhysicalInfinityPhase.lean) | 42 | prior |  |
-| [PositiveFrequencyObstruction](../../LQG/Phenomenology/PositiveFrequencyObstruction.lean) | 91 | prior |  |
-| [ProperTimeDissipation](../../LQG/Phenomenology/ProperTimeDissipation.lean) | 72 | prior |  |
-| [QSDOriginalTExtremeAmplitude](../../LQG/Phenomenology/QSDOriginalTExtremeAmplitude.lean) | 144 | current |  |
-| [QuantumCriticalSpectrum](../../LQG/Phenomenology/QuantumCriticalSpectrum.lean) | 50 | prior |  |
-| [QuantumDensityAbel](../../LQG/Phenomenology/QuantumDensityAbel.lean) | 82 | prior |  |
-| [QuantumDensityAction](../../LQG/Phenomenology/QuantumDensityAction.lean) | 96 | prior |  |
-| [QuantumDensityBand](../../LQG/Phenomenology/QuantumDensityBand.lean) | 89 | prior |  |
-| [QuantumDensityBloch](../../LQG/Phenomenology/QuantumDensityBloch.lean) | 73 | prior |  |
-| [QuantumDensityBorelLaw](../../LQG/Phenomenology/QuantumDensityBorelLaw.lean) | 102 | prior |  |
-| [QuantumDensityBound](../../LQG/Phenomenology/QuantumDensityBound.lean) | 74 | prior |  |
-| [QuantumDensityBulkCDF](../../LQG/Phenomenology/QuantumDensityBulkCDF.lean) | 77 | prior |  |
-| [QuantumDensityBulkLaw](../../LQG/Phenomenology/QuantumDensityBulkLaw.lean) | 85 | prior |  |
-| [QuantumDensityBulkMoments](../../LQG/Phenomenology/QuantumDensityBulkMoments.lean) | 74 | prior |  |
-| [QuantumDensityComplexEdge](../../LQG/Phenomenology/QuantumDensityComplexEdge.lean) | 88 | prior |  |
-| [QuantumDensityContinuous](../../LQG/Phenomenology/QuantumDensityContinuous.lean) | 84 | prior |  |
-| [QuantumDensityCriticalRatio](../../LQG/Phenomenology/QuantumDensityCriticalRatio.lean) | 81 | prior |  |
-| [QuantumDensityCyclic](../../LQG/Phenomenology/QuantumDensityCyclic.lean) | 45 | prior |  |
-| [QuantumDensityEdgeResponse](../../LQG/Phenomenology/QuantumDensityEdgeResponse.lean) | 80 | prior |  |
-| [QuantumDensityEdges](../../LQG/Phenomenology/QuantumDensityEdges.lean) | 93 | prior |  |
-| [QuantumDensityEndpointPolys](../../LQG/Phenomenology/QuantumDensityEndpointPolys.lean) | 74 | prior |  |
-| [QuantumDensityEndpoints](../../LQG/Phenomenology/QuantumDensityEndpoints.lean) | 81 | prior |  |
-| [QuantumDensityExterior](../../LQG/Phenomenology/QuantumDensityExterior.lean) | 78 | prior |  |
-| [QuantumDensityFluxConservation](../../LQG/Phenomenology/QuantumDensityFluxConservation.lean) | 78 | prior |  |
-| [QuantumDensityFluxLaw](../../LQG/Phenomenology/QuantumDensityFluxLaw.lean) | 72 | prior |  |
-| [QuantumDensityHilbert](../../LQG/Phenomenology/QuantumDensityHilbert.lean) | 92 | prior |  |
-| [QuantumDensityHopping](../../LQG/Phenomenology/QuantumDensityHopping.lean) | 60 | prior |  |
-| [QuantumDensityInverseDomain](../../LQG/Phenomenology/QuantumDensityInverseDomain.lean) | 94 | prior |  |
-| [QuantumDensityInverseMoments](../../LQG/Phenomenology/QuantumDensityInverseMoments.lean) | 95 | prior |  |
-| [QuantumDensityJacobi](../../LQG/Phenomenology/QuantumDensityJacobi.lean) | 85 | prior |  |
-| [QuantumDensityJointLocalization](../../LQG/Phenomenology/QuantumDensityJointLocalization.lean) | 72 | prior |  |
-| [QuantumDensityJostAmplitude](../../LQG/Phenomenology/QuantumDensityJostAmplitude.lean) | 90 | prior |  |
-| [QuantumDensityJostNormalization](../../LQG/Phenomenology/QuantumDensityJostNormalization.lean) | 104 | prior |  |
-| [QuantumDensityLineShape](../../LQG/Phenomenology/QuantumDensityLineShape.lean) | 100 | prior |  |
-| [QuantumDensityMomentumCore](../../LQG/Phenomenology/QuantumDensityMomentumCore.lean) | 62 | prior |  |
-| [QuantumDensityMomentumLimit](../../LQG/Phenomenology/QuantumDensityMomentumLimit.lean) | 58 | prior |  |
-| [QuantumDensityNorm](../../LQG/Phenomenology/QuantumDensityNorm.lean) | 88 | prior |  |
-| [QuantumDensityNotch](../../LQG/Phenomenology/QuantumDensityNotch.lean) | 81 | prior |  |
-| [QuantumDensityOperator](../../LQG/Phenomenology/QuantumDensityOperator.lean) | 92 | prior |  |
-| [QuantumDensityPackets](../../LQG/Phenomenology/QuantumDensityPackets.lean) | 62 | prior |  |
-| [QuantumDensityPhaseAngle](../../LQG/Phenomenology/QuantumDensityPhaseAngle.lean) | 49 | prior |  |
-| [QuantumDensityPhysicalSheet](../../LQG/Phenomenology/QuantumDensityPhysicalSheet.lean) | 106 | prior |  |
-| [QuantumDensityPoisson](../../LQG/Phenomenology/QuantumDensityPoisson.lean) | 91 | prior |  |
-| [QuantumDensityPreparedMeasures](../../LQG/Phenomenology/QuantumDensityPreparedMeasures.lean) | 90 | prior |  |
-| [QuantumDensityResolvent](../../LQG/Phenomenology/QuantumDensityResolvent.lean) | 97 | prior |  |
-| [QuantumDensitySharpPacket](../../LQG/Phenomenology/QuantumDensitySharpPacket.lean) | 69 | prior |  |
-| [QuantumDensitySoftEdges](../../LQG/Phenomenology/QuantumDensitySoftEdges.lean) | 91 | prior |  |
-| [QuantumDensitySpectralMeasure](../../LQG/Phenomenology/QuantumDensitySpectralMeasure.lean) | 62 | prior |  |
-| [QuantumDensitySpectrumType](../../LQG/Phenomenology/QuantumDensitySpectrumType.lean) | 72 | prior |  |
-| [QuantumDensityStieltjesWindows](../../LQG/Phenomenology/QuantumDensityStieltjesWindows.lean) | 108 | prior |  |
-| [QuantumDensityThresholdMeasure](../../LQG/Phenomenology/QuantumDensityThresholdMeasure.lean) | 104 | prior |  |
-| [QuantumDensityThresholdSeries](../../LQG/Phenomenology/QuantumDensityThresholdSeries.lean) | 101 | prior |  |
-| [QuantumDensityToeplitz](../../LQG/Phenomenology/QuantumDensityToeplitz.lean) | 60 | prior |  |
-| [QuantumDensityToroidal](../../LQG/Phenomenology/QuantumDensityToroidal.lean) | 93 | prior |  |
-| [QuantumDensityTransfer](../../LQG/Phenomenology/QuantumDensityTransfer.lean) | 104 | prior |  |
-| [QuantumDensityVolumeInterference](../../LQG/Phenomenology/QuantumDensityVolumeInterference.lean) | 80 | prior |  |
-| [QuantumDensityVolumeLaw](../../LQG/Phenomenology/QuantumDensityVolumeLaw.lean) | 56 | prior |  |
-| [QuantumDensityVolumePolys](../../LQG/Phenomenology/QuantumDensityVolumePolys.lean) | 83 | prior |  |
-| [QuantumDensityVolumeWeighted](../../LQG/Phenomenology/QuantumDensityVolumeWeighted.lean) | 49 | prior |  |
-| [QuantumDensityWindows](../../LQG/Phenomenology/QuantumDensityWindows.lean) | 80 | prior |  |
-| [RadiationClockSectorCrossover](../../LQG/Phenomenology/RadiationClockSectorCrossover.lean) | 24 | prior |  |
-| [RadiationLQCBounceFluctuation](../../LQG/Phenomenology/RadiationLQCBounceFluctuation.lean) | 27 | prior |  |
-| [RadiationLQCClockVolumeScaling](../../LQG/Phenomenology/RadiationLQCClockVolumeScaling.lean) | 34 | prior |  |
-| [RadiationLQCFluxTransfer](../../LQG/Phenomenology/RadiationLQCFluxTransfer.lean) | 26 | prior |  |
-| [RadiationLQCHighFrequencyPhase](../../LQG/Phenomenology/RadiationLQCHighFrequencyPhase.lean) | 34 | prior |  |
-| [RadiationLQCSoftSiteDensity](../../LQG/Phenomenology/RadiationLQCSoftSiteDensity.lean) | 22 | prior |  |
-| [RadiationLQCThresholdMomentRepair](../../LQG/Phenomenology/RadiationLQCThresholdMomentRepair.lean) | 26 | prior |  |
-| [RadiationLQCVolumeMomentDomain](../../LQG/Phenomenology/RadiationLQCVolumeMomentDomain.lean) | 25 | prior |  |
-| [RadiationLQCWeylDensity](../../LQG/Phenomenology/RadiationLQCWeylDensity.lean) | 23 | prior |  |
-| [RadiationLQGSemiclassicalBounce](../../LQG/Phenomenology/RadiationLQGSemiclassicalBounce.lean) | 29 | prior |  |
-| [RotatingHorizonAbsolutePhase](../../LQG/Phenomenology/RotatingHorizonAbsolutePhase.lean) | 138 | prior |  |
-| [RotatingHorizonAllColorChernoff](../../LQG/Phenomenology/RotatingHorizonAllColorChernoff.lean) | 41 | prior |  |
-| [RotatingHorizonAllColorImages](../../LQG/Phenomenology/RotatingHorizonAllColorImages.lean) | 177 | prior |  |
-| [RotatingHorizonAllColorTail](../../LQG/Phenomenology/RotatingHorizonAllColorTail.lean) | 45 | prior |  |
-| [RotatingHorizonAllColorTilt](../../LQG/Phenomenology/RotatingHorizonAllColorTilt.lean) | 47 | prior |  |
-| [RotatingHorizonAngularTail](../../LQG/Phenomenology/RotatingHorizonAngularTail.lean) | 58 | prior |  |
-| [RotatingHorizonBathNegativityLaw](../../LQG/Phenomenology/RotatingHorizonBathNegativityLaw.lean) | 91 | prior |  |
-| [RotatingHorizonBulkCut](../../LQG/Phenomenology/RotatingHorizonBulkCut.lean) | 88 | prior |  |
-| [RotatingHorizonCapacityComposition](../../LQG/Phenomenology/RotatingHorizonCapacityComposition.lean) | 110 | prior |  |
-| [RotatingHorizonCapacityLimit](../../LQG/Phenomenology/RotatingHorizonCapacityLimit.lean) | 46 | prior |  |
-| [RotatingHorizonCentralWindow](../../LQG/Phenomenology/RotatingHorizonCentralWindow.lean) | 66 | prior |  |
-| [RotatingHorizonClippedEntropy](../../LQG/Phenomenology/RotatingHorizonClippedEntropy.lean) | 65 | prior |  |
-| [RotatingHorizonCoherentRecovery](../../LQG/Phenomenology/RotatingHorizonCoherentRecovery.lean) | 76 | prior |  |
-| [RotatingHorizonColdTilt](../../LQG/Phenomenology/RotatingHorizonColdTilt.lean) | 45 | prior |  |
-| [RotatingHorizonColouredBathCounterexample](../../LQG/Phenomenology/RotatingHorizonColouredBathCounterexample.lean) | 103 | prior |  |
-| [RotatingHorizonDiffusionLimit](../../LQG/Phenomenology/RotatingHorizonDiffusionLimit.lean) | 54 | prior |  |
-| [RotatingHorizonDiffusionPacket](../../LQG/Phenomenology/RotatingHorizonDiffusionPacket.lean) | 78 | prior |  |
-| [RotatingHorizonEntropy](../../LQG/Phenomenology/RotatingHorizonEntropy.lean) | 57 | prior |  |
-| [RotatingHorizonExtensivePenalty](../../LQG/Phenomenology/RotatingHorizonExtensivePenalty.lean) | 58 | prior |  |
-| [RotatingHorizonExtensivePhase](../../LQG/Phenomenology/RotatingHorizonExtensivePhase.lean) | 95 | prior |  |
-| [RotatingHorizonFiniteBathThreshold](../../LQG/Phenomenology/RotatingHorizonFiniteBathThreshold.lean) | 144 | prior |  |
-| [RotatingHorizonFixedSpin](../../LQG/Phenomenology/RotatingHorizonFixedSpin.lean) | 58 | prior |  |
-| [RotatingHorizonFrameReadout](../../LQG/Phenomenology/RotatingHorizonFrameReadout.lean) | 47 | prior |  |
-| [RotatingHorizonGaugeMixture](../../LQG/Phenomenology/RotatingHorizonGaugeMixture.lean) | 90 | prior |  |
-| [RotatingHorizonHaarRareEvent](../../LQG/Phenomenology/RotatingHorizonHaarRareEvent.lean) | 76 | prior |  |
-| [RotatingHorizonHeatPositivity](../../LQG/Phenomenology/RotatingHorizonHeatPositivity.lean) | 91 | prior |  |
-| [RotatingHorizonHeraldedEntanglement](../../LQG/Phenomenology/RotatingHorizonHeraldedEntanglement.lean) | 41 | prior |  |
-| [RotatingHorizonImageLimit](../../LQG/Phenomenology/RotatingHorizonImageLimit.lean) | 57 | prior |  |
-| [RotatingHorizonImages](../../LQG/Phenomenology/RotatingHorizonImages.lean) | 56 | prior |  |
-| [RotatingHorizonKinematicEdge](../../LQG/Phenomenology/RotatingHorizonKinematicEdge.lean) | 49 | prior |  |
-| [RotatingHorizonLevelWall](../../LQG/Phenomenology/RotatingHorizonLevelWall.lean) | 66 | prior |  |
-| [RotatingHorizonMacroscopicBracket](../../LQG/Phenomenology/RotatingHorizonMacroscopicBracket.lean) | 57 | prior |  |
-| [RotatingHorizonManyColourArea](../../LQG/Phenomenology/RotatingHorizonManyColourArea.lean) | 95 | prior |  |
-| [RotatingHorizonMesoscopic](../../LQG/Phenomenology/RotatingHorizonMesoscopic.lean) | 68 | prior |  |
-| [RotatingHorizonMinimumMultiplicity](../../LQG/Phenomenology/RotatingHorizonMinimumMultiplicity.lean) | 49 | prior |  |
-| [RotatingHorizonMultiplicity](../../LQG/Phenomenology/RotatingHorizonMultiplicity.lean) | 67 | prior |  |
-| [RotatingHorizonPolarizedBlocks](../../LQG/Phenomenology/RotatingHorizonPolarizedBlocks.lean) | 171 | prior |  |
-| [RotatingHorizonProjectedMeasurement](../../LQG/Phenomenology/RotatingHorizonProjectedMeasurement.lean) | 57 | prior |  |
-| [RotatingHorizonPunctureKernel](../../LQG/Phenomenology/RotatingHorizonPunctureKernel.lean) | 68 | prior |  |
-| [RotatingHorizonPureCapacityFront](../../LQG/Phenomenology/RotatingHorizonPureCapacityFront.lean) | 50 | prior |  |
-| [RotatingHorizonQuarterSpinRay](../../LQG/Phenomenology/RotatingHorizonQuarterSpinRay.lean) | 60 | prior |  |
-| [RotatingHorizonRelativeWeight](../../LQG/Phenomenology/RotatingHorizonRelativeWeight.lean) | 41 | prior |  |
-| [RotatingHorizonResolvedEntropy](../../LQG/Phenomenology/RotatingHorizonResolvedEntropy.lean) | 55 | prior |  |
-| [RotatingHorizonResolvedLower](../../LQG/Phenomenology/RotatingHorizonResolvedLower.lean) | 50 | prior |  |
-| [RotatingHorizonSelfDualResidue](../../LQG/Phenomenology/RotatingHorizonSelfDualResidue.lean) | 87 | prior |  |
-| [RotatingHorizonSeparatedReadout](../../LQG/Phenomenology/RotatingHorizonSeparatedReadout.lean) | 73 | prior |  |
-| [RotatingHorizonSharpArea](../../LQG/Phenomenology/RotatingHorizonSharpArea.lean) | 58 | prior |  |
-| [RotatingHorizonSignedRecoupling](../../LQG/Phenomenology/RotatingHorizonSignedRecoupling.lean) | 178 | prior |  |
-| [RotatingHorizonSingleReturn](../../LQG/Phenomenology/RotatingHorizonSingleReturn.lean) | 51 | prior |  |
-| [RotatingHorizonStirling](../../LQG/Phenomenology/RotatingHorizonStirling.lean) | 64 | prior |  |
-| [RotatingHorizonSubextensiveSlope](../../LQG/Phenomenology/RotatingHorizonSubextensiveSlope.lean) | 51 | prior |  |
-| [RotatingHorizonThermalArea](../../LQG/Phenomenology/RotatingHorizonThermalArea.lean) | 61 | prior |  |
-| [RotatingHorizonTiltSusceptibility](../../LQG/Phenomenology/RotatingHorizonTiltSusceptibility.lean) | 45 | prior |  |
-| [RotatingHorizonTrueMagneticVariance](../../LQG/Phenomenology/RotatingHorizonTrueMagneticVariance.lean) | 86 | prior |  |
-| [RotatingHorizonTwoBath](../../LQG/Phenomenology/RotatingHorizonTwoBath.lean) | 67 | prior |  |
-| [RotatingLQGCloudModeBifurcation](../../LQG/Phenomenology/RotatingLQGCloudModeBifurcation.lean) | 61 | prior |  |
-| [RotatingLQGFixedPolymerFirstLaw](../../LQG/Phenomenology/RotatingLQGFixedPolymerFirstLaw.lean) | 55 | prior |  |
-| [RotatingLQGSynchronizedScalarClouds](../../LQG/Phenomenology/RotatingLQGSynchronizedScalarClouds.lean) | 52 | prior |  |
-| [RotatingLQGWormholeErgoregion](../../LQG/Phenomenology/RotatingLQGWormholeErgoregion.lean) | 77 | prior |  |
-| [SLQCDressedAdaptiveCurvature](../../LQG/Phenomenology/SLQCDressedAdaptiveCurvature.lean) | 44 | prior |  |
-| [SLQCDressedAdaptiveGlobalBounce](../../LQG/Phenomenology/SLQCDressedAdaptiveGlobalBounce.lean) | 48 | prior |  |
-| [SLQCDressedAdaptiveInfrared](../../LQG/Phenomenology/SLQCDressedAdaptiveInfrared.lean) | 42 | prior |  |
-| [SLQCDressedAdaptiveRadiation](../../LQG/Phenomenology/SLQCDressedAdaptiveRadiation.lean) | 41 | prior |  |
-| [SLQCDressedAdaptiveRepair](../../LQG/Phenomenology/SLQCDressedAdaptiveRepair.lean) | 47 | prior |  |
-| [SLQCDressedCutoffTails](../../LQG/Phenomenology/SLQCDressedCutoffTails.lean) | 46 | prior |  |
-| [SLQCDressedCutoffTensorTransfer](../../LQG/Phenomenology/SLQCDressedCutoffTensorTransfer.lean) | 56 | prior |  |
-| [SLQCDressedFiniteCutoffFuture](../../LQG/Phenomenology/SLQCDressedFiniteCutoffFuture.lean) | 55 | prior |  |
-| [SLQCDressedProjectionFactorization](../../LQG/Phenomenology/SLQCDressedProjectionFactorization.lean) | 50 | prior |  |
-| [SchemeAGowdyBandVirialDynamics](../../LQG/Phenomenology/SchemeAGowdyBandVirialDynamics.lean) | 60 | current |  |
-| [SchemeAGowdyEigenstateVolumeMoments](../../LQG/Phenomenology/SchemeAGowdyEigenstateVolumeMoments.lean) | 49 | current |  |
-| [SchemeAGowdyFluxThresholdRigging](../../LQG/Phenomenology/SchemeAGowdyFluxThresholdRigging.lean) | 62 | current |  |
-| [SchemeAGowdyPhysicalAsymptoticDecoupling](../../LQG/Phenomenology/SchemeAGowdyPhysicalAsymptoticDecoupling.lean) | 51 | current |  |
-| [SchemeAGowdyPhysicalEnergyLocalization](../../LQG/Phenomenology/SchemeAGowdyPhysicalEnergyLocalization.lean) | 79 | current |  |
-| [SchemeAGowdyRelationalVolumeVelocity](../../LQG/Phenomenology/SchemeAGowdyRelationalVolumeVelocity.lean) | 73 | current |  |
-| [SchemeAGowdySmallTransverseZeroThreshold](../../LQG/Phenomenology/SchemeAGowdySmallTransverseZeroThreshold.lean) | 57 | current |  |
-| [SchemeAGowdyTransverseThresholdCompactness](../../LQG/Phenomenology/SchemeAGowdyTransverseThresholdCompactness.lean) | 36 | current |  |
-| [SchemeBGowdyCoupledLogTriadLimit](../../LQG/Phenomenology/SchemeBGowdyCoupledLogTriadLimit.lean) | 59 | current |  |
-| [SchemeBGowdyCoupledModeBessel](../../LQG/Phenomenology/SchemeBGowdyCoupledModeBessel.lean) | 63 | current |  |
-| [SchemeBGowdyCriticalClockEnergyLaw](../../LQG/Phenomenology/SchemeBGowdyCriticalClockEnergyLaw.lean) | 56 | current |  |
-| [SchemeBGowdyCriticalEndpointCanonicalAlgebra](../../LQG/Phenomenology/SchemeBGowdyCriticalEndpointCanonicalAlgebra.lean) | 49 | current |  |
-| [SchemeBGowdyExactDiscreteTriadMatter](../../LQG/Phenomenology/SchemeBGowdyExactDiscreteTriadMatter.lean) | 62 | current |  |
-| [SchemeBGowdyForwardInstability](../../LQG/Phenomenology/SchemeBGowdyForwardInstability.lean) | 42 | prior |  |
-| [SchemeBGowdyFullLorentzianSpectralChannel](../../LQG/Phenomenology/SchemeBGowdyFullLorentzianSpectralChannel.lean) | 65 | current |  |
-| [SchemeBGowdyFullVacuumSpectralChannel](../../LQG/Phenomenology/SchemeBGowdyFullVacuumSpectralChannel.lean) | 66 | current |  |
-| [SchemeBGowdyLogCharacterInternalGravity](../../LQG/Phenomenology/SchemeBGowdyLogCharacterInternalGravity.lean) | 48 | current |  |
-| [SchemeBGowdyMatrixFockClosure](../../LQG/Phenomenology/SchemeBGowdyMatrixFockClosure.lean) | 45 | prior |  |
-| [SchemeBGowdyPhysicalGeometryResponse](../../LQG/Phenomenology/SchemeBGowdyPhysicalGeometryResponse.lean) | 62 | current |  |
-| [SchemeBGowdySignCharacterFragmentation](../../LQG/Phenomenology/SchemeBGowdySignCharacterFragmentation.lean) | 44 | current |  |
-| [SchemeBPositiveSliceTransport](../../LQG/Phenomenology/SchemeBPositiveSliceTransport.lean) | 34 | prior |  |
-| [SchemeBVolumeClockKernel](../../LQG/Phenomenology/SchemeBVolumeClockKernel.lean) | 76 | prior |  |
-| [SelfDualClosedClockSemigroup](../../LQG/Phenomenology/SelfDualClosedClockSemigroup.lean) | 74 | prior |  |
-| [SelfDualClosedRealityClock](../../LQG/Phenomenology/SelfDualClosedRealityClock.lean) | 111 | prior |  |
-| [ShellDustAsymptotics](../../LQG/Phenomenology/ShellDustAsymptotics.lean) | 82 | prior |  |
-| [ShellDustClock](../../LQG/Phenomenology/ShellDustClock.lean) | 96 | prior |  |
-| [ShellDustConservation](../../LQG/Phenomenology/ShellDustConservation.lean) | 73 | prior |  |
-| [ShellDustDictionary](../../LQG/Phenomenology/ShellDustDictionary.lean) | 66 | prior |  |
-| [ShellDustExpansionHistory](../../LQG/Phenomenology/ShellDustExpansionHistory.lean) | 99 | prior |  |
-| [ShellDustFriedmann](../../LQG/Phenomenology/ShellDustFriedmann.lean) | 65 | prior |  |
-| [ShellDustSpeed](../../LQG/Phenomenology/ShellDustSpeed.lean) | 68 | prior |  |
-| [ShellJunction](../../LQG/Phenomenology/ShellJunction.lean) | 78 | prior |  |
-| [ShellOrientedBranches](../../LQG/Phenomenology/ShellOrientedBranches.lean) | 84 | prior |  |
-| [ShellThroatTrajectory](../../LQG/Phenomenology/ShellThroatTrajectory.lean) | 86 | prior |  |
-| [ShellTwoSidedRegularity](../../LQG/Phenomenology/ShellTwoSidedRegularity.lean) | 70 | prior |  |
-| [ShellVacuumOrientation](../../LQG/Phenomenology/ShellVacuumOrientation.lean) | 68 | prior |  |
-| [SolvableBounceHistories](../../LQG/Phenomenology/SolvableBounceHistories.lean) | 77 | prior |  |
-| [SolvableClockAllImpulse](../../LQG/Phenomenology/SolvableClockAllImpulse.lean) | 55 | prior |  |
-| [SolvableClockAllMomentum](../../LQG/Phenomenology/SolvableClockAllMomentum.lean) | 61 | prior |  |
-| [SolvableClockAllStateDilution](../../LQG/Phenomenology/SolvableClockAllStateDilution.lean) | 74 | prior |  |
-| [SolvableClockAllVolumes](../../LQG/Phenomenology/SolvableClockAllVolumes.lean) | 71 | prior |  |
-| [SolvableClockChiralTransfer](../../LQG/Phenomenology/SolvableClockChiralTransfer.lean) | 79 | prior |  |
-| [SolvableClockCoherentImpulse](../../LQG/Phenomenology/SolvableClockCoherentImpulse.lean) | 71 | prior |  |
-| [SolvableClockConstraintGraph](../../LQG/Phenomenology/SolvableClockConstraintGraph.lean) | 62 | prior |  |
-| [SolvableClockConstraintSelfAdjoint](../../LQG/Phenomenology/SolvableClockConstraintSelfAdjoint.lean) | 60 | prior |  |
-| [SolvableClockConstructed](../../LQG/Phenomenology/SolvableClockConstructed.lean) | 44 | prior |  |
-| [SolvableClockCosineModes](../../LQG/Phenomenology/SolvableClockCosineModes.lean) | 64 | prior |  |
-| [SolvableClockCosineProbe](../../LQG/Phenomenology/SolvableClockCosineProbe.lean) | 44 | prior |  |
-| [SolvableClockDensityCommutator](../../LQG/Phenomenology/SolvableClockDensityCommutator.lean) | 68 | prior |  |
-| [SolvableClockDensityPeak](../../LQG/Phenomenology/SolvableClockDensityPeak.lean) | 55 | prior |  |
-| [SolvableClockDensityScattering](../../LQG/Phenomenology/SolvableClockDensityScattering.lean) | 63 | prior |  |
-| [SolvableClockDirichletBound](../../LQG/Phenomenology/SolvableClockDirichletBound.lean) | 90 | prior |  |
-| [SolvableClockDirichletFlux](../../LQG/Phenomenology/SolvableClockDirichletFlux.lean) | 58 | prior |  |
-| [SolvableClockDoublePeak](../../LQG/Phenomenology/SolvableClockDoublePeak.lean) | 67 | prior |  |
-| [SolvableClockEnergyTransport](../../LQG/Phenomenology/SolvableClockEnergyTransport.lean) | 73 | prior |  |
-| [SolvableClockEqualTime](../../LQG/Phenomenology/SolvableClockEqualTime.lean) | 58 | prior |  |
-| [SolvableClockEvanescentVolume](../../LQG/Phenomenology/SolvableClockEvanescentVolume.lean) | 41 | prior |  |
-| [SolvableClockExactQuadrature](../../LQG/Phenomenology/SolvableClockExactQuadrature.lean) | 59 | prior |  |
-| [SolvableClockFifthScale](../../LQG/Phenomenology/SolvableClockFifthScale.lean) | 56 | prior |  |
-| [SolvableClockFilteredSpectral](../../LQG/Phenomenology/SolvableClockFilteredSpectral.lean) | 67 | prior |  |
-| [SolvableClockFilteredWave](../../LQG/Phenomenology/SolvableClockFilteredWave.lean) | 58 | prior |  |
-| [SolvableClockFiniteDetectors](../../LQG/Phenomenology/SolvableClockFiniteDetectors.lean) | 56 | prior |  |
-| [SolvableClockFirstHarmonic](../../LQG/Phenomenology/SolvableClockFirstHarmonic.lean) | 68 | prior |  |
-| [SolvableClockFirstSite](../../LQG/Phenomenology/SolvableClockFirstSite.lean) | 49 | prior |  |
-| [SolvableClockFoldedTransform](../../LQG/Phenomenology/SolvableClockFoldedTransform.lean) | 60 | prior |  |
-| [SolvableClockFourierSeparation](../../LQG/Phenomenology/SolvableClockFourierSeparation.lean) | 30 | prior |  |
-| [SolvableClockFrequencyGrid](../../LQG/Phenomenology/SolvableClockFrequencyGrid.lean) | 81 | prior |  |
-| [SolvableClockFrontChange](../../LQG/Phenomenology/SolvableClockFrontChange.lean) | 78 | prior |  |
-| [SolvableClockFrontMatching](../../LQG/Phenomenology/SolvableClockFrontMatching.lean) | 80 | prior |  |
-| [SolvableClockFrontQuantile](../../LQG/Phenomenology/SolvableClockFrontQuantile.lean) | 66 | prior |  |
-| [SolvableClockFullVolumeDomain](../../LQG/Phenomenology/SolvableClockFullVolumeDomain.lean) | 65 | prior |  |
-| [SolvableClockGeneratorFar](../../LQG/Phenomenology/SolvableClockGeneratorFar.lean) | 76 | prior |  |
-| [SolvableClockGeneratorWindow](../../LQG/Phenomenology/SolvableClockGeneratorWindow.lean) | 61 | prior |  |
-| [SolvableClockHadamardTail](../../LQG/Phenomenology/SolvableClockHadamardTail.lean) | 47 | prior |  |
-| [SolvableClockImpulseParseval](../../LQG/Phenomenology/SolvableClockImpulseParseval.lean) | 73 | prior |  |
-| [SolvableClockImpulseReadouts](../../LQG/Phenomenology/SolvableClockImpulseReadouts.lean) | 65 | prior |  |
-| [SolvableClockImpulseVector](../../LQG/Phenomenology/SolvableClockImpulseVector.lean) | 51 | prior |  |
-| [SolvableClockInnerWindow](../../LQG/Phenomenology/SolvableClockInnerWindow.lean) | 73 | prior |  |
-| [SolvableClockInverseMoment](../../LQG/Phenomenology/SolvableClockInverseMoment.lean) | 71 | prior |  |
-| [SolvableClockJacobiRange](../../LQG/Phenomenology/SolvableClockJacobiRange.lean) | 61 | prior |  |
-| [SolvableClockJacobiResolvent](../../LQG/Phenomenology/SolvableClockJacobiResolvent.lean) | 55 | prior |  |
-| [SolvableClockKGWeight](../../LQG/Phenomenology/SolvableClockKGWeight.lean) | 78 | prior |  |
-| [SolvableClockLaplace](../../LQG/Phenomenology/SolvableClockLaplace.lean) | 52 | prior |  |
-| [SolvableClockLargeTime](../../LQG/Phenomenology/SolvableClockLargeTime.lean) | 63 | prior |  |
-| [SolvableClockLogDomain](../../LQG/Phenomenology/SolvableClockLogDomain.lean) | 48 | — |  |
-| [SolvableClockLogMesh](../../LQG/Phenomenology/SolvableClockLogMesh.lean) | 73 | prior |  |
-| [SolvableClockLogMomentTest](../../LQG/Phenomenology/SolvableClockLogMomentTest.lean) | 65 | prior |  |
-| [SolvableClockMeshEstimate](../../LQG/Phenomenology/SolvableClockMeshEstimate.lean) | 76 | prior |  |
-| [SolvableClockMomentAnalytic](../../LQG/Phenomenology/SolvableClockMomentAnalytic.lean) | 68 | prior |  |
-| [SolvableClockMomentDomain](../../LQG/Phenomenology/SolvableClockMomentDomain.lean) | 73 | prior |  |
-| [SolvableClockMoments](../../LQG/Phenomenology/SolvableClockMoments.lean) | 89 | prior |  |
-| [SolvableClockNegativeRow](../../LQG/Phenomenology/SolvableClockNegativeRow.lean) | 75 | prior |  |
-| [SolvableClockNormalization](../../LQG/Phenomenology/SolvableClockNormalization.lean) | 47 | prior |  |
-| [SolvableClockOneSidedGenerator](../../LQG/Phenomenology/SolvableClockOneSidedGenerator.lean) | 67 | prior |  |
-| [SolvableClockPeakExtrema](../../LQG/Phenomenology/SolvableClockPeakExtrema.lean) | 52 | prior |  |
-| [SolvableClockPeakRange](../../LQG/Phenomenology/SolvableClockPeakRange.lean) | 61 | prior |  |
-| [SolvableClockPhaseDiscrimination](../../LQG/Phenomenology/SolvableClockPhaseDiscrimination.lean) | 60 | prior |  |
-| [SolvableClockPhysicalResolution](../../LQG/Phenomenology/SolvableClockPhysicalResolution.lean) | 51 | prior |  |
-| [SolvableClockPoissonMultiplier](../../LQG/Phenomenology/SolvableClockPoissonMultiplier.lean) | 68 | prior |  |
-| [SolvableClockPolynomialFilter](../../LQG/Phenomenology/SolvableClockPolynomialFilter.lean) | 72 | prior |  |
-| [SolvableClockProbeClosure](../../LQG/Phenomenology/SolvableClockProbeClosure.lean) | 45 | prior |  |
-| [SolvableClockPropagationFront](../../LQG/Phenomenology/SolvableClockPropagationFront.lean) | 48 | prior |  |
-| [SolvableClockPulseBounds](../../LQG/Phenomenology/SolvableClockPulseBounds.lean) | 62 | prior |  |
-| [SolvableClockPulseLogDomain](../../LQG/Phenomenology/SolvableClockPulseLogDomain.lean) | 45 | prior |  |
-| [SolvableClockPulseProbability](../../LQG/Phenomenology/SolvableClockPulseProbability.lean) | 55 | prior |  |
-| [SolvableClockRadialTransfer](../../LQG/Phenomenology/SolvableClockRadialTransfer.lean) | 41 | prior |  |
-| [SolvableClockRapidJet](../../LQG/Phenomenology/SolvableClockRapidJet.lean) | 52 | prior |  |
-| [SolvableClockReturnSeries](../../LQG/Phenomenology/SolvableClockReturnSeries.lean) | 77 | prior |  |
-| [SolvableClockSeparatedStates](../../LQG/Phenomenology/SolvableClockSeparatedStates.lean) | 58 | prior |  |
-| [SolvableClockSineInversion](../../LQG/Phenomenology/SolvableClockSineInversion.lean) | 63 | prior |  |
-| [SolvableClockSinePropagation](../../LQG/Phenomenology/SolvableClockSinePropagation.lean) | 60 | prior |  |
-| [SolvableClockSpatialBornTail](../../LQG/Phenomenology/SolvableClockSpatialBornTail.lean) | 82 | prior |  |
-| [SolvableClockSpatialError](../../LQG/Phenomenology/SolvableClockSpatialError.lean) | 87 | prior |  |
-| [SolvableClockSpatialSurvival](../../LQG/Phenomenology/SolvableClockSpatialSurvival.lean) | 60 | prior |  |
-| [SolvableClockSpectralMultiplier](../../LQG/Phenomenology/SolvableClockSpectralMultiplier.lean) | 44 | prior |  |
-| [SolvableClockStripEstimate](../../LQG/Phenomenology/SolvableClockStripEstimate.lean) | 90 | prior |  |
-| [SolvableClockStrongTime](../../LQG/Phenomenology/SolvableClockStrongTime.lean) | 62 | prior |  |
-| [SolvableClockSubleadingKernel](../../LQG/Phenomenology/SolvableClockSubleadingKernel.lean) | 68 | prior |  |
-| [SolvableClockSymmetricPoles](../../LQG/Phenomenology/SolvableClockSymmetricPoles.lean) | 63 | prior |  |
-| [SolvableClockTailSum](../../LQG/Phenomenology/SolvableClockTailSum.lean) | 60 | prior |  |
-| [SolvableClockThresholdOrders](../../LQG/Phenomenology/SolvableClockThresholdOrders.lean) | 50 | prior |  |
-| [SolvableClockTransition](../../LQG/Phenomenology/SolvableClockTransition.lean) | 69 | prior |  |
-| [SolvableClockTwinSymmetry](../../LQG/Phenomenology/SolvableClockTwinSymmetry.lean) | 38 | prior |  |
-| [SolvableClockTwoTimeDomain](../../LQG/Phenomenology/SolvableClockTwoTimeDomain.lean) | 83 | prior |  |
-| [SolvableClockTwoVolume](../../LQG/Phenomenology/SolvableClockTwoVolume.lean) | 66 | prior |  |
-| [SolvableClockVolumeCompleteness](../../LQG/Phenomenology/SolvableClockVolumeCompleteness.lean) | 39 | prior |  |
-| [SolvableClockVolumeCore](../../LQG/Phenomenology/SolvableClockVolumeCore.lean) | 78 | prior |  |
-| [SolvableClockVolumeFront](../../LQG/Phenomenology/SolvableClockVolumeFront.lean) | 55 | prior |  |
-| [SolvableClockWDWBallisticReadout](../../LQG/Phenomenology/SolvableClockWDWBallisticReadout.lean) | 75 | prior |  |
-| [SolvableClockWDWCellIsometry](../../LQG/Phenomenology/SolvableClockWDWCellIsometry.lean) | 73 | prior |  |
-| [SolvableClockWDWCharacteristic](../../LQG/Phenomenology/SolvableClockWDWCharacteristic.lean) | 69 | prior |  |
-| [SolvableClockWDWClockIntertwiner](../../LQG/Phenomenology/SolvableClockWDWClockIntertwiner.lean) | 44 | — |  |
-| [SolvableClockWDWCoherentLimit](../../LQG/Phenomenology/SolvableClockWDWCoherentLimit.lean) | 65 | — |  |
-| [SolvableClockWDWCoherentRays](../../LQG/Phenomenology/SolvableClockWDWCoherentRays.lean) | 71 | prior |  |
-| [SolvableClockWDWConservedFlux](../../LQG/Phenomenology/SolvableClockWDWConservedFlux.lean) | 67 | prior |  |
-| [SolvableClockWDWCosmicRecall](../../LQG/Phenomenology/SolvableClockWDWCosmicRecall.lean) | 67 | prior |  |
-| [SolvableClockWDWDenseDetectors](../../LQG/Phenomenology/SolvableClockWDWDenseDetectors.lean) | 64 | prior |  |
-| [SolvableClockWDWDetectorCells](../../LQG/Phenomenology/SolvableClockWDWDetectorCells.lean) | 64 | prior |  |
-| [SolvableClockWDWDispersiveKernel](../../LQG/Phenomenology/SolvableClockWDWDispersiveKernel.lean) | 54 | prior |  |
-| [SolvableClockWDWEulerPhase](../../LQG/Phenomenology/SolvableClockWDWEulerPhase.lean) | 80 | prior |  |
-| [SolvableClockWDWEulerProduct](../../LQG/Phenomenology/SolvableClockWDWEulerProduct.lean) | 86 | prior |  |
-| [SolvableClockWDWFiniteBands](../../LQG/Phenomenology/SolvableClockWDWFiniteBands.lean) | 72 | prior |  |
-| [SolvableClockWDWFiniteRate](../../LQG/Phenomenology/SolvableClockWDWFiniteRate.lean) | 71 | prior |  |
-| [SolvableClockWDWFlux](../../LQG/Phenomenology/SolvableClockWDWFlux.lean) | 59 | prior |  |
-| [SolvableClockWDWFluxPlancherel](../../LQG/Phenomenology/SolvableClockWDWFluxPlancherel.lean) | 46 | prior |  |
-| [SolvableClockWDWLatticeRows](../../LQG/Phenomenology/SolvableClockWDWLatticeRows.lean) | 60 | prior |  |
-| [SolvableClockWDWMeasuredSpread](../../LQG/Phenomenology/SolvableClockWDWMeasuredSpread.lean) | 53 | prior |  |
-| [SolvableClockWDWPacketDomain](../../LQG/Phenomenology/SolvableClockWDWPacketDomain.lean) | 89 | prior |  |
-| [SolvableClockWDWPacketSampling](../../LQG/Phenomenology/SolvableClockWDWPacketSampling.lean) | 74 | prior |  |
-| [SolvableClockWDWPhaseCurvature](../../LQG/Phenomenology/SolvableClockWDWPhaseCurvature.lean) | 79 | prior |  |
-| [SolvableClockWDWPreparedPacket](../../LQG/Phenomenology/SolvableClockWDWPreparedPacket.lean) | 81 | prior |  |
-| [SolvableClockWDWPreparedReadout](../../LQG/Phenomenology/SolvableClockWDWPreparedReadout.lean) | 71 | prior |  |
-| [SolvableClockWDWQuantileError](../../LQG/Phenomenology/SolvableClockWDWQuantileError.lean) | 70 | prior |  |
-| [SolvableClockWDWRadialCorrection](../../LQG/Phenomenology/SolvableClockWDWRadialCorrection.lean) | 67 | prior |  |
-| [SolvableClockWDWRadiationTightness](../../LQG/Phenomenology/SolvableClockWDWRadiationTightness.lean) | 63 | prior |  |
-| [SolvableClockWDWReadout](../../LQG/Phenomenology/SolvableClockWDWReadout.lean) | 47 | prior |  |
-| [SolvableClockWDWRelativeReadout](../../LQG/Phenomenology/SolvableClockWDWRelativeReadout.lean) | 44 | prior |  |
-| [SolvableClockWDWScatteringOperator](../../LQG/Phenomenology/SolvableClockWDWScatteringOperator.lean) | 48 | prior |  |
-| [SolvableClockWDWSharpBenchmark](../../LQG/Phenomenology/SolvableClockWDWSharpBenchmark.lean) | 61 | prior |  |
-| [SolvableClockWDWSharpDetector](../../LQG/Phenomenology/SolvableClockWDWSharpDetector.lean) | 95 | prior |  |
-| [SolvableClockWDWSiteProjection](../../LQG/Phenomenology/SolvableClockWDWSiteProjection.lean) | 50 | prior |  |
-| [SolvableClockWDWStandingWave](../../LQG/Phenomenology/SolvableClockWDWStandingWave.lean) | 62 | prior |  |
-| [SolvableClockWDWStrongSampling](../../LQG/Phenomenology/SolvableClockWDWStrongSampling.lean) | 53 | prior |  |
-| [SolvableClockWDWSubleadingPhase](../../LQG/Phenomenology/SolvableClockWDWSubleadingPhase.lean) | 69 | prior |  |
-| [SolvableClockWDWTravelingPackets](../../LQG/Phenomenology/SolvableClockWDWTravelingPackets.lean) | 70 | prior |  |
-| [SolvableClockWDWVelocity](../../LQG/Phenomenology/SolvableClockWDWVelocity.lean) | 40 | prior |  |
-| [SolvableClockWDWWaveOperators](../../LQG/Phenomenology/SolvableClockWDWWaveOperators.lean) | 61 | — |  |
-| [SolvableClockWeightedFront](../../LQG/Phenomenology/SolvableClockWeightedFront.lean) | 59 | prior |  |
-| [SolvableClockWeightedModes](../../LQG/Phenomenology/SolvableClockWeightedModes.lean) | 51 | prior |  |
-| [SolvableClockWeightedTail](../../LQG/Phenomenology/SolvableClockWeightedTail.lean) | 72 | prior |  |
-| [SolvableLQCVolume](../../LQG/Phenomenology/SolvableLQCVolume.lean) | 143 | prior |  |
-| [SolvableLatticeFourier](../../LQG/Phenomenology/SolvableLatticeFourier.lean) | 98 | prior |  |
-| [SolvableQuantumConstraint](../../LQG/Phenomenology/SolvableQuantumConstraint.lean) | 104 | prior |  |
-| [SolvableSmallVolumeProbability](../../LQG/Phenomenology/SolvableSmallVolumeProbability.lean) | 116 | prior |  |
-| [SolvableSpectralClock](../../LQG/Phenomenology/SolvableSpectralClock.lean) | 124 | prior |  |
-| [SpectralWindowDominance](../../LQG/Phenomenology/SpectralWindowDominance.lean) | 47 | prior |  |
-| [StandardBianchiAveragedNullConvergence](../../LQG/Phenomenology/StandardBianchiAveragedNullConvergence.lean) | 44 | prior |  |
-| [StandardBianchiMaxwellScattering](../../LQG/Phenomenology/StandardBianchiMaxwellScattering.lean) | 77 | prior |  |
-| [StandardBianchiPolarizationHolonomy](../../LQG/Phenomenology/StandardBianchiPolarizationHolonomy.lean) | 73 | prior |  |
-| [StandardLQCCyclicPerturbationFloquet](../../LQG/Phenomenology/StandardLQCCyclicPerturbationFloquet.lean) | 61 | prior |  |
-| [StandardLQCCyclicSingularFloquet](../../LQG/Phenomenology/StandardLQCCyclicSingularFloquet.lean) | 45 | prior |  |
-| [TetraVolumePairEntanglement](../../LQG/Phenomenology/TetraVolumePairEntanglement.lean) | 40 | prior |  |
-| [ThiemannActualDensity](../../LQG/Phenomenology/ThiemannActualDensity.lean) | 110 | prior |  |
-| [ThiemannAllAngleEllipticTransmute](../../LQG/Phenomenology/ThiemannAllAngleEllipticTransmute.lean) | 45 | prior |  |
-| [ThiemannAllExtensionBinding](../../LQG/Phenomenology/ThiemannAllExtensionBinding.lean) | 42 | prior |  |
-| [ThiemannAllExtensionDensity](../../LQG/Phenomenology/ThiemannAllExtensionDensity.lean) | 64 | prior |  |
-| [ThiemannAllExtensionSpectralCut](../../LQG/Phenomenology/ThiemannAllExtensionSpectralCut.lean) | 72 | prior |  |
-| [ThiemannAllSiteSignKernels](../../LQG/Phenomenology/ThiemannAllSiteSignKernels.lean) | 89 | prior |  |
-| [ThiemannArbitraryMomentPreparation](../../LQG/Phenomenology/ThiemannArbitraryMomentPreparation.lean) | 64 | prior |  |
-| [ThiemannBandLimitedDensity](../../LQG/Phenomenology/ThiemannBandLimitedDensity.lean) | 31 | prior |  |
-| [ThiemannBandTransferTail](../../LQG/Phenomenology/ThiemannBandTransferTail.lean) | 90 | prior |  |
-| [ThiemannBandVisibility](../../LQG/Phenomenology/ThiemannBandVisibility.lean) | 101 | prior |  |
-| [ThiemannBenchmarkNoAtoms](../../LQG/Phenomenology/ThiemannBenchmarkNoAtoms.lean) | 65 | prior |  |
-| [ThiemannBounceFluctuation](../../LQG/Phenomenology/ThiemannBounceFluctuation.lean) | 66 | prior |  |
-| [ThiemannBoundClockDensity](../../LQG/Phenomenology/ThiemannBoundClockDensity.lean) | 42 | prior |  |
-| [ThiemannBoundDensityClock](../../LQG/Phenomenology/ThiemannBoundDensityClock.lean) | 25 | prior |  |
-| [ThiemannBoundDensityVolume](../../LQG/Phenomenology/ThiemannBoundDensityVolume.lean) | 27 | prior |  |
-| [ThiemannBoundTower](../../LQG/Phenomenology/ThiemannBoundTower.lean) | 118 | prior |  |
-| [ThiemannBroadWallReadout](../../LQG/Phenomenology/ThiemannBroadWallReadout.lean) | 57 | prior |  |
-| [ThiemannCauchyVolumeFront](../../LQG/Phenomenology/ThiemannCauchyVolumeFront.lean) | 58 | prior |  |
-| [ThiemannClockDensityBackaction](../../LQG/Phenomenology/ThiemannClockDensityBackaction.lean) | 30 | prior |  |
-| [ThiemannClockDensityScattering](../../LQG/Phenomenology/ThiemannClockDensityScattering.lean) | 28 | prior |  |
-| [ThiemannClockDetectorIslands](../../LQG/Phenomenology/ThiemannClockDetectorIslands.lean) | 27 | prior |  |
-| [ThiemannClockFarVolumeTail](../../LQG/Phenomenology/ThiemannClockFarVolumeTail.lean) | 68 | prior |  |
-| [ThiemannClockPhaseReadout](../../LQG/Phenomenology/ThiemannClockPhaseReadout.lean) | 18 | prior |  |
-| [ThiemannCompactJacobiGram](../../LQG/Phenomenology/ThiemannCompactJacobiGram.lean) | 225 | prior |  |
-| [ThiemannContinuumTransfer](../../LQG/Phenomenology/ThiemannContinuumTransfer.lean) | 41 | prior |  |
-| [ThiemannDelayAlgebra](../../LQG/Phenomenology/ThiemannDelayAlgebra.lean) | 79 | prior |  |
-| [ThiemannDensityForbiddenTrace](../../LQG/Phenomenology/ThiemannDensityForbiddenTrace.lean) | 109 | prior |  |
-| [ThiemannDensityOrderingTransfer](../../LQG/Phenomenology/ThiemannDensityOrderingTransfer.lean) | 68 | prior |  |
-| [ThiemannDensityTailSum](../../LQG/Phenomenology/ThiemannDensityTailSum.lean) | 68 | prior |  |
-| [ThiemannDetectorAllStates](../../LQG/Phenomenology/ThiemannDetectorAllStates.lean) | 69 | — |  |
-| [ThiemannDetectorAngularChart](../../LQG/Phenomenology/ThiemannDetectorAngularChart.lean) | 70 | — |  |
-| [ThiemannDetectorInnerRows](../../LQG/Phenomenology/ThiemannDetectorInnerRows.lean) | 77 | — |  |
-| [ThiemannDetectorJacobian](../../LQG/Phenomenology/ThiemannDetectorJacobian.lean) | 85 | — |  |
-| [ThiemannDetectorLowPass](../../LQG/Phenomenology/ThiemannDetectorLowPass.lean) | 79 | — |  |
-| [ThiemannDetectorOuterRows](../../LQG/Phenomenology/ThiemannDetectorOuterRows.lean) | 71 | — |  |
-| [ThiemannDetectorResidence](../../LQG/Phenomenology/ThiemannDetectorResidence.lean) | 105 | — |  |
-| [ThiemannDetectorSpectralRow](../../LQG/Phenomenology/ThiemannDetectorSpectralRow.lean) | 77 | — |  |
-| [ThiemannDirectionalRates](../../LQG/Phenomenology/ThiemannDirectionalRates.lean) | 143 | prior |  |
-| [ThiemannDoubleCorner](../../LQG/Phenomenology/ThiemannDoubleCorner.lean) | 19 | prior |  |
-| [ThiemannDurationDetector](../../LQG/Phenomenology/ThiemannDurationDetector.lean) | 42 | prior |  |
-| [ThiemannEllipticDensity](../../LQG/Phenomenology/ThiemannEllipticDensity.lean) | 74 | prior |  |
-| [ThiemannEmbeddedPhysicalClock](../../LQG/Phenomenology/ThiemannEmbeddedPhysicalClock.lean) | 52 | prior |  |
-| [ThiemannExactDensityColumn](../../LQG/Phenomenology/ThiemannExactDensityColumn.lean) | 225 | prior |  |
-| [ThiemannExtensionClockSojourn](../../LQG/Phenomenology/ThiemannExtensionClockSojourn.lean) | 73 | prior |  |
-| [ThiemannExtensionCriticalBinding](../../LQG/Phenomenology/ThiemannExtensionCriticalBinding.lean) | 28 | prior |  |
-| [ThiemannExtensionJacobiProjectors](../../LQG/Phenomenology/ThiemannExtensionJacobiProjectors.lean) | 79 | prior |  |
-| [ThiemannExtensionPrincipalAngles](../../LQG/Phenomenology/ThiemannExtensionPrincipalAngles.lean) | 77 | prior |  |
-| [ThiemannExtensionTransfer](../../LQG/Phenomenology/ThiemannExtensionTransfer.lean) | 47 | prior |  |
-| [ThiemannFiniteGammaTilt](../../LQG/Phenomenology/ThiemannFiniteGammaTilt.lean) | 42 | prior |  |
-| [ThiemannFiniteLocalization](../../LQG/Phenomenology/ThiemannFiniteLocalization.lean) | 76 | prior |  |
-| [ThiemannFiniteProbeTransform](../../LQG/Phenomenology/ThiemannFiniteProbeTransform.lean) | 97 | prior |  |
-| [ThiemannFirstSiteClock](../../LQG/Phenomenology/ThiemannFirstSiteClock.lean) | 66 | prior |  |
-| [ThiemannFirstSiteResidue](../../LQG/Phenomenology/ThiemannFirstSiteResidue.lean) | 129 | prior |  |
-| [ThiemannFixedExtension](../../LQG/Phenomenology/ThiemannFixedExtension.lean) | 58 | prior |  |
-| [ThiemannGenericDensityBand](../../LQG/Phenomenology/ThiemannGenericDensityBand.lean) | 25 | prior |  |
-| [ThiemannGenericDensityChannels](../../LQG/Phenomenology/ThiemannGenericDensityChannels.lean) | 31 | prior |  |
-| [ThiemannGenericOffsetChannels](../../LQG/Phenomenology/ThiemannGenericOffsetChannels.lean) | 55 | prior |  |
-| [ThiemannHalfOffsetAffineCap](../../LQG/Phenomenology/ThiemannHalfOffsetAffineCap.lean) | 42 | prior |  |
-| [ThiemannHalfOffsetCap](../../LQG/Phenomenology/ThiemannHalfOffsetCap.lean) | 39 | prior |  |
-| [ThiemannHalfOffsetScalar](../../LQG/Phenomenology/ThiemannHalfOffsetScalar.lean) | 34 | prior |  |
-| [ThiemannHankelBesselMoments](../../LQG/Phenomenology/ThiemannHankelBesselMoments.lean) | 168 | prior |  |
-| [ThiemannHorizontalDensitySpectrum](../../LQG/Phenomenology/ThiemannHorizontalDensitySpectrum.lean) | 77 | prior |  |
-| [ThiemannIntrinsicVolumeNoise](../../LQG/Phenomenology/ThiemannIntrinsicVolumeNoise.lean) | 44 | prior |  |
-| [ThiemannIsotropic](../../LQG/Phenomenology/ThiemannIsotropic.lean) | 145 | prior |  |
-| [ThiemannJointEffectSupport](../../LQG/Phenomenology/ThiemannJointEffectSupport.lean) | 74 | prior |  |
-| [ThiemannLocalFriedmann](../../LQG/Phenomenology/ThiemannLocalFriedmann.lean) | 95 | prior |  |
-| [ThiemannMirrorClock](../../LQG/Phenomenology/ThiemannMirrorClock.lean) | 36 | prior |  |
-| [ThiemannMismatchClock](../../LQG/Phenomenology/ThiemannMismatchClock.lean) | 58 | prior |  |
-| [ThiemannMixedProbeClosure](../../LQG/Phenomenology/ThiemannMixedProbeClosure.lean) | 80 | prior |  |
-| [ThiemannMulticlockVolumeCapacity](../../LQG/Phenomenology/ThiemannMulticlockVolumeCapacity.lean) | 74 | prior |  |
-| [ThiemannOpenSoftLine](../../LQG/Phenomenology/ThiemannOpenSoftLine.lean) | 40 | prior |  |
-| [ThiemannOriginalCauchyKernel](../../LQG/Phenomenology/ThiemannOriginalCauchyKernel.lean) | 65 | prior |  |
-| [ThiemannOriginalLaguerrePairing](../../LQG/Phenomenology/ThiemannOriginalLaguerrePairing.lean) | 183 | prior |  |
-| [ThiemannOriginalSmallVolume](../../LQG/Phenomenology/ThiemannOriginalSmallVolume.lean) | 83 | prior |  |
-| [ThiemannPhaseCurrentMeasure](../../LQG/Phenomenology/ThiemannPhaseCurrentMeasure.lean) | 102 | — |  |
-| [ThiemannPhysicalAtomReadout](../../LQG/Phenomenology/ThiemannPhysicalAtomReadout.lean) | 37 | prior |  |
-| [ThiemannPhysicalClockHankel](../../LQG/Phenomenology/ThiemannPhysicalClockHankel.lean) | 81 | prior |  |
-| [ThiemannPhysicalDensityMourre](../../LQG/Phenomenology/ThiemannPhysicalDensityMourre.lean) | 60 | prior |  |
-| [ThiemannPhysicalDensityPortCalibration](../../LQG/Phenomenology/ThiemannPhysicalDensityPortCalibration.lean) | 41 | prior |  |
-| [ThiemannPhysicalGammaCertificate](../../LQG/Phenomenology/ThiemannPhysicalGammaCertificate.lean) | 128 | prior |  |
-| [ThiemannPhysicalGammaData](../../LQG/Phenomenology/ThiemannPhysicalGammaData.lean) | 351 | prior |  |
-| [ThiemannPhysicalProjectorRadical](../../LQG/Phenomenology/ThiemannPhysicalProjectorRadical.lean) | 66 | prior |  |
-| [ThiemannPhysicalTailCurrent](../../LQG/Phenomenology/ThiemannPhysicalTailCurrent.lean) | 58 | prior |  |
-| [ThiemannPhysicalVolumeFormBounds](../../LQG/Phenomenology/ThiemannPhysicalVolumeFormBounds.lean) | 62 | prior |  |
-| [ThiemannPhysicalVolumeWeyl](../../LQG/Phenomenology/ThiemannPhysicalVolumeWeyl.lean) | 87 | prior |  |
-| [ThiemannPointwisePortScatter](../../LQG/Phenomenology/ThiemannPointwisePortScatter.lean) | 57 | prior |  |
-| [ThiemannPositiveClockWindows](../../LQG/Phenomenology/ThiemannPositiveClockWindows.lean) | 72 | prior |  |
-| [ThiemannPositiveMomentWeyl](../../LQG/Phenomenology/ThiemannPositiveMomentWeyl.lean) | 120 | prior |  |
-| [ThiemannProjectedGateInterference](../../LQG/Phenomenology/ThiemannProjectedGateInterference.lean) | 59 | prior |  |
-| [ThiemannProjectionDefect](../../LQG/Phenomenology/ThiemannProjectionDefect.lean) | 52 | prior |  |
-| [ThiemannProperSojourn](../../LQG/Phenomenology/ThiemannProperSojourn.lean) | 55 | prior |  |
-| [ThiemannQuantumCotChart](../../LQG/Phenomenology/ThiemannQuantumCotChart.lean) | 61 | — |  |
-| [ThiemannQuantumHolonomy](../../LQG/Phenomenology/ThiemannQuantumHolonomy.lean) | 74 | — |  |
-| [ThiemannQuantumInterface](../../LQG/Phenomenology/ThiemannQuantumInterface.lean) | 73 | — |  |
-| [ThiemannQuantumInterferometry](../../LQG/Phenomenology/ThiemannQuantumInterferometry.lean) | 57 | — |  |
-| [ThiemannQuantumNormalization](../../LQG/Phenomenology/ThiemannQuantumNormalization.lean) | 60 | — |  |
-| [ThiemannQuantumPackets](../../LQG/Phenomenology/ThiemannQuantumPackets.lean) | 69 | — |  |
-| [ThiemannQuantumScattering](../../LQG/Phenomenology/ThiemannQuantumScattering.lean) | 59 | — |  |
-| [ThiemannQuantumSuppression](../../LQG/Phenomenology/ThiemannQuantumSuppression.lean) | 64 | — |  |
-| [ThiemannRadialBesselActual](../../LQG/Phenomenology/ThiemannRadialBesselActual.lean) | 50 | — |  |
-| [ThiemannRadialCommonCore](../../LQG/Phenomenology/ThiemannRadialCommonCore.lean) | 61 | prior |  |
-| [ThiemannRadialTransform](../../LQG/Phenomenology/ThiemannRadialTransform.lean) | 99 | prior |  |
-| [ThiemannRawOrientation](../../LQG/Phenomenology/ThiemannRawOrientation.lean) | 46 | prior |  |
-| [ThiemannRawRiggingGerm](../../LQG/Phenomenology/ThiemannRawRiggingGerm.lean) | 108 | prior |  |
-| [ThiemannRelativeGreen](../../LQG/Phenomenology/ThiemannRelativeGreen.lean) | 46 | prior |  |
-| [ThiemannRiggingAllStateLift](../../LQG/Phenomenology/ThiemannRiggingAllStateLift.lean) | 115 | — |  |
-| [ThiemannRiggingBand](../../LQG/Phenomenology/ThiemannRiggingBand.lean) | 83 | — |  |
-| [ThiemannRiggingDressed](../../LQG/Phenomenology/ThiemannRiggingDressed.lean) | 110 | — |  |
-| [ThiemannRiggingFinitePartSign](../../LQG/Phenomenology/ThiemannRiggingFinitePartSign.lean) | 145 | prior |  |
-| [ThiemannRiggingLiftWindow](../../LQG/Phenomenology/ThiemannRiggingLiftWindow.lean) | 114 | prior |  |
-| [ThiemannRiggingPartitions](../../LQG/Phenomenology/ThiemannRiggingPartitions.lean) | 69 | prior |  |
-| [ThiemannRiggingShear](../../LQG/Phenomenology/ThiemannRiggingShear.lean) | 88 | — |  |
-| [ThiemannRiggingShell](../../LQG/Phenomenology/ThiemannRiggingShell.lean) | 88 | — |  |
-| [ThiemannRiggingTrace](../../LQG/Phenomenology/ThiemannRiggingTrace.lean) | 94 | prior |  |
-| [ThiemannRiggingVertex](../../LQG/Phenomenology/ThiemannRiggingVertex.lean) | 87 | — |  |
-| [ThiemannScalarBouncePacket](../../LQG/Phenomenology/ThiemannScalarBouncePacket.lean) | 75 | prior |  |
-| [ThiemannScatteringThresholdCount](../../LQG/Phenomenology/ThiemannScatteringThresholdCount.lean) | 41 | prior |  |
-| [ThiemannSeparatorVolumeCost](../../LQG/Phenomenology/ThiemannSeparatorVolumeCost.lean) | 32 | prior |  |
-| [ThiemannSignSeparatorSequence](../../LQG/Phenomenology/ThiemannSignSeparatorSequence.lean) | 54 | prior |  |
-| [ThiemannSingleSiteDomainTuning](../../LQG/Phenomenology/ThiemannSingleSiteDomainTuning.lean) | 65 | prior |  |
-| [ThiemannSingleSiteInverse](../../LQG/Phenomenology/ThiemannSingleSiteInverse.lean) | 63 | prior |  |
-| [ThiemannSmallGammaMirror](../../LQG/Phenomenology/ThiemannSmallGammaMirror.lean) | 57 | prior |  |
-| [ThiemannSoftClockOnset](../../LQG/Phenomenology/ThiemannSoftClockOnset.lean) | 46 | prior |  |
-| [ThiemannSoftVolumeRobin](../../LQG/Phenomenology/ThiemannSoftVolumeRobin.lean) | 60 | prior |  |
-| [ThiemannStrongResolventTransfer](../../LQG/Phenomenology/ThiemannStrongResolventTransfer.lean) | 86 | prior |  |
-| [ThiemannThresholdContrast](../../LQG/Phenomenology/ThiemannThresholdContrast.lean) | 80 | prior |  |
-| [ThiemannThresholdPreparation](../../LQG/Phenomenology/ThiemannThresholdPreparation.lean) | 60 | prior |  |
-| [ThiemannThresholdResolvedRigging](../../LQG/Phenomenology/ThiemannThresholdResolvedRigging.lean) | 61 | prior |  |
-| [ThiemannTwoArmBoundaryScatter](../../LQG/Phenomenology/ThiemannTwoArmBoundaryScatter.lean) | 50 | prior |  |
-| [ThiemannTwoBounceWallLaw](../../LQG/Phenomenology/ThiemannTwoBounceWallLaw.lean) | 107 | prior |  |
-| [ThiemannTwoClockAnalytic](../../LQG/Phenomenology/ThiemannTwoClockAnalytic.lean) | 115 | — |  |
-| [ThiemannTwoClockObstruction](../../LQG/Phenomenology/ThiemannTwoClockObstruction.lean) | 79 | prior |  |
-| [ThiemannTwoSidedDensityTail](../../LQG/Phenomenology/ThiemannTwoSidedDensityTail.lean) | 40 | prior |  |
-| [ThiemannTwoSitePowerTails](../../LQG/Phenomenology/ThiemannTwoSitePowerTails.lean) | 57 | prior |  |
-| [ThiemannTwoSiteReadout](../../LQG/Phenomenology/ThiemannTwoSiteReadout.lean) | 94 | prior |  |
-| [ThiemannUniformScalarClock](../../LQG/Phenomenology/ThiemannUniformScalarClock.lean) | 99 | prior |  |
-| [ThiemannUniversalBounceGate](../../LQG/Phenomenology/ThiemannUniversalBounceGate.lean) | 26 | prior |  |
-| [ThiemannUniversalSoftPreparation](../../LQG/Phenomenology/ThiemannUniversalSoftPreparation.lean) | 41 | prior |  |
-| [ThiemannVerticalCompleteCertificate](../../LQG/Phenomenology/ThiemannVerticalCompleteCertificate.lean) | 68 | prior |  |
-| [ThiemannVerticalCompleteData](../../LQG/Phenomenology/ThiemannVerticalCompleteData.lean) | 37 | prior |  |
-| [ThiemannVerticalEllipticPencil](../../LQG/Phenomenology/ThiemannVerticalEllipticPencil.lean) | 43 | prior |  |
-| [ThiemannVerticalNegativeIndex](../../LQG/Phenomenology/ThiemannVerticalNegativeIndex.lean) | 76 | prior |  |
-| [ThiemannVerticalResolvedLevel](../../LQG/Phenomenology/ThiemannVerticalResolvedLevel.lean) | 39 | prior |  |
-| [ThiemannVerticalWeakLimit](../../LQG/Phenomenology/ThiemannVerticalWeakLimit.lean) | 39 | prior |  |
-| [ThiemannVisibilityDisk](../../LQG/Phenomenology/ThiemannVisibilityDisk.lean) | 46 | prior |  |
-| [ThiemannVisibilityOptimum](../../LQG/Phenomenology/ThiemannVisibilityOptimum.lean) | 72 | prior |  |
-| [ThiemannVisibilityPhysical](../../LQG/Phenomenology/ThiemannVisibilityPhysical.lean) | 127 | — |  |
-| [ThiemannVolumeActualWall](../../LQG/Phenomenology/ThiemannVolumeActualWall.lean) | 89 | — |  |
-| [ThiemannVolumeBandSlope](../../LQG/Phenomenology/ThiemannVolumeBandSlope.lean) | 81 | — |  |
-| [ThiemannVolumeCarrierExtraction](../../LQG/Phenomenology/ThiemannVolumeCarrierExtraction.lean) | 45 | prior |  |
-| [ThiemannVolumeDomainEscape](../../LQG/Phenomenology/ThiemannVolumeDomainEscape.lean) | 77 | prior |  |
-| [ThiemannVolumeEdgeSignal](../../LQG/Phenomenology/ThiemannVolumeEdgeSignal.lean) | 72 | — |  |
-| [ThiemannVolumeEveryClock](../../LQG/Phenomenology/ThiemannVolumeEveryClock.lean) | 78 | — |  |
-| [ThiemannVolumeFiniteDetector](../../LQG/Phenomenology/ThiemannVolumeFiniteDetector.lean) | 49 | — |  |
-| [ThiemannVolumeFourierBound](../../LQG/Phenomenology/ThiemannVolumeFourierBound.lean) | 77 | — |  |
-| [ThiemannVolumeFourierReconstruction](../../LQG/Phenomenology/ThiemannVolumeFourierReconstruction.lean) | 65 | — |  |
-| [ThiemannVolumeGREnd](../../LQG/Phenomenology/ThiemannVolumeGREnd.lean) | 68 | — |  |
-| [ThiemannVolumeGammaPhase](../../LQG/Phenomenology/ThiemannVolumeGammaPhase.lean) | 79 | prior |  |
-| [ThiemannVolumeGlobalField](../../LQG/Phenomenology/ThiemannVolumeGlobalField.lean) | 94 | — |  |
-| [ThiemannVolumeJointReadout](../../LQG/Phenomenology/ThiemannVolumeJointReadout.lean) | 67 | prior |  |
-| [ThiemannVolumeObservable](../../LQG/Phenomenology/ThiemannVolumeObservable.lean) | 66 | — |  |
-| [ThiemannVolumeOscillatoryBand](../../LQG/Phenomenology/ThiemannVolumeOscillatoryBand.lean) | 59 | — |  |
-| [ThiemannVolumePositiveFourier](../../LQG/Phenomenology/ThiemannVolumePositiveFourier.lean) | 55 | — |  |
-| [ThiemannVolumePreparedBand](../../LQG/Phenomenology/ThiemannVolumePreparedBand.lean) | 81 | — |  |
-| [ThiemannVolumeSpectrumMoments](../../LQG/Phenomenology/ThiemannVolumeSpectrumMoments.lean) | 72 | prior |  |
-| [ThiemannVolumeWallChart](../../LQG/Phenomenology/ThiemannVolumeWallChart.lean) | 68 | — |  |
-| [ThiemannVolumeWeakTrace](../../LQG/Phenomenology/ThiemannVolumeWeakTrace.lean) | 89 | — |  |
-| [ThiemannWallHardyDensity](../../LQG/Phenomenology/ThiemannWallHardyDensity.lean) | 62 | prior |  |
-| [ThiemannWallHubbleReadout](../../LQG/Phenomenology/ThiemannWallHubbleReadout.lean) | 72 | prior |  |
-| [ThiemannWallPhaseDetector](../../LQG/Phenomenology/ThiemannWallPhaseDetector.lean) | 81 | prior |  |
-| [VanishingVolumeClock](../../LQG/Phenomenology/VanishingVolumeClock.lean) | 56 | prior |  |
-| [YDMClockVolumeTail](../../LQG/Phenomenology/YDMClockVolumeTail.lean) | 30 | prior |  |
-| [YDMCriticalLambdaVolume](../../LQG/Phenomenology/YDMCriticalLambdaVolume.lean) | 31 | prior |  |
-| [YDMCriticalRelationalClock](../../LQG/Phenomenology/YDMCriticalRelationalClock.lean) | 34 | prior |  |
-| [YDMNegativeLambdaCycles](../../LQG/Phenomenology/YDMNegativeLambdaCycles.lean) | 31 | prior |  |
-| [YDMPhysicalDensitySpectrum](../../LQG/Phenomenology/YDMPhysicalDensitySpectrum.lean) | 34 | prior |  |
-| [YDMPositiveLambdaClock](../../LQG/Phenomenology/YDMPositiveLambdaClock.lean) | 43 | prior |  |
-| [YDMRelationalBounce](../../LQG/Phenomenology/YDMRelationalBounce.lean) | 35 | prior |  |
-| [YDMRepulsiveClock](../../LQG/Phenomenology/YDMRepulsiveClock.lean) | 50 | prior |  |
+| Module | Lines | CP18 | Local | 05:40 |
+|---|---:|---|---|---|
+| [ABCentralFocusObstruction](../../LQG/Phenomenology/ABCentralFocusObstruction.lean) | 40 | prior |  |  |
+| [ABDustEnergyInvariant](../../LQG/Phenomenology/ABDustEnergyInvariant.lean) | 47 | prior |  |  |
+| [ABDustShellCrossing](../../LQG/Phenomenology/ABDustShellCrossing.lean) | 45 | prior |  |  |
+| [ABGlobalNullVisibility](../../LQG/Phenomenology/ABGlobalNullVisibility.lean) | 37 | prior |  |  |
+| [ABRegularCenterEnergyTides](../../LQG/Phenomenology/ABRegularCenterEnergyTides.lean) | 38 | prior |  |  |
+| [AOSCMassScatteringPhase](../../LQG/Phenomenology/AOSCMassScatteringPhase.lean) | 25 | prior |  |  |
+| [AOSCPhysicalMassSpectralMeasure](../../LQG/Phenomenology/AOSCPhysicalMassSpectralMeasure.lean) | 34 | prior |  |  |
+| [AOSExactAreaBranches](../../LQG/Phenomenology/AOSExactAreaBranches.lean) | 50 | prior |  |  |
+| [AOSExtendedMassRigging](../../LQG/Phenomenology/AOSExtendedMassRigging.lean) | 36 | prior |  |  |
+| [AOSHorizonTemperatureCompatibility](../../LQG/Phenomenology/AOSHorizonTemperatureCompatibility.lean) | 40 | prior |  |  |
+| [AOSJacobiTransitionTransfer](../../LQG/Phenomenology/AOSJacobiTransitionTransfer.lean) | 39 | prior |  |  |
+| [AOSJointRegularSpectralRigging](../../LQG/Phenomenology/AOSJointRegularSpectralRigging.lean) | 24 | prior |  |  |
+| [AOSMMOSpectralShellCount](../../LQG/Phenomenology/AOSMMOSpectralShellCount.lean) | 37 | prior |  |  |
+| [AOSParallelTidalObserver](../../LQG/Phenomenology/AOSParallelTidalObserver.lean) | 37 | prior |  |  |
+| [AOSPhysicalMassAndOrbit](../../LQG/Phenomenology/AOSPhysicalMassAndOrbit.lean) | 31 | prior |  |  |
+| [AOSRadialNullFocusing](../../LQG/Phenomenology/AOSRadialNullFocusing.lean) | 49 | prior |  |  |
+| [AOSWeightedConstraintReality](../../LQG/Phenomenology/AOSWeightedConstraintReality.lean) | 29 | prior |  |  |
+| [APSDifferenceCore](../../LQG/Phenomenology/APSDifferenceCore.lean) | 145 | prior |  |  |
+| [AWEBianchiIIQuantumWall](../../LQG/Phenomenology/AWEBianchiIIQuantumWall.lean) | 47 | prior |  |  |
+| [AWEBianchiIISharpDensity](../../LQG/Phenomenology/AWEBianchiIISharpDensity.lean) | 57 | prior |  |  |
+| [AWEBianchiIIWallPhysicalDelay](../../LQG/Phenomenology/AWEBianchiIIWallPhysicalDelay.lean) | 43 | prior |  |  |
+| [AWEBianchiIIWallScatteringPacket](../../LQG/Phenomenology/AWEBianchiIIWallScatteringPacket.lean) | 48 | prior |  |  |
+| [AWEBianchiIShearCharge](../../LQG/Phenomenology/AWEBianchiIShearCharge.lean) | 39 | prior |  |  |
+| [AWEFullSectorEssentialSpectrum](../../LQG/Phenomenology/AWEFullSectorEssentialSpectrum.lean) | 36 | prior |  |  |
+| [AWEFullSectorExtensionLimit](../../LQG/Phenomenology/AWEFullSectorExtensionLimit.lean) | 38 | prior |  |  |
+| [AWERegularAnisotropyBand](../../LQG/Phenomenology/AWERegularAnisotropyBand.lean) | 45 | prior |  |  |
+| [AWESharpDensityBand](../../LQG/Phenomenology/AWESharpDensityBand.lean) | 38 | prior |  |  |
+| [AWEWheelerDeWittClockLimit](../../LQG/Phenomenology/AWEWheelerDeWittClockLimit.lean) | 46 | prior |  |  |
+| [AsymptoticTriadRatio](../../LQG/Phenomenology/AsymptoticTriadRatio.lean) | 54 | prior |  |  |
+| [BMOAsymptoticPhysicalMass](../../LQG/Phenomenology/BMOAsymptoticPhysicalMass.lean) | 27 | prior |  |  |
+| [BMOOpticalOrderedField](../../LQG/Phenomenology/BMOOpticalOrderedField.lean) | 62 | prior |  |  |
+| [BMOWhiteHorizonScalar](../../LQG/Phenomenology/BMOWhiteHorizonScalar.lean) | 31 | prior |  |  |
+| [BarotropicVolumeTransfer](../../LQG/Phenomenology/BarotropicVolumeTransfer.lean) | 92 | prior |  |  |
+| [BianchiAffineClock](../../LQG/Phenomenology/BianchiAffineClock.lean) | 70 | prior |  |  |
+| [BianchiAffineGeodesic](../../LQG/Phenomenology/BianchiAffineGeodesic.lean) | 60 | prior |  |  |
+| [BianchiAllDirectionMaxwell](../../LQG/Phenomenology/BianchiAllDirectionMaxwell.lean) | 40 | prior |  |  |
+| [BianchiAnisotropyCharge](../../LQG/Phenomenology/BianchiAnisotropyCharge.lean) | 95 | prior |  |  |
+| [BianchiAsymmetricBounce](../../LQG/Phenomenology/BianchiAsymmetricBounce.lean) | 59 | prior |  |  |
+| [BianchiBasinInitialData](../../LQG/Phenomenology/BianchiBasinInitialData.lean) | 133 | prior |  |  |
+| [BianchiCausalBounds](../../LQG/Phenomenology/BianchiCausalBounds.lean) | 55 | prior |  |  |
+| [BianchiCausalRay](../../LQG/Phenomenology/BianchiCausalRay.lean) | 57 | prior |  |  |
+| [BianchiChartDirections](../../LQG/Phenomenology/BianchiChartDirections.lean) | 95 | prior |  |  |
+| [BianchiCompleteCausalProbe](../../LQG/Phenomenology/BianchiCompleteCausalProbe.lean) | 57 | prior |  |  |
+| [BianchiCompleteFlow](../../LQG/Phenomenology/BianchiCompleteFlow.lean) | 72 | prior |  |  |
+| [BianchiConformalAnomaly](../../LQG/Phenomenology/BianchiConformalAnomaly.lean) | 31 | prior |  |  |
+| [BianchiContractingBranch](../../LQG/Phenomenology/BianchiContractingBranch.lean) | 123 | prior |  |  |
+| [BianchiFiniteWindow](../../LQG/Phenomenology/BianchiFiniteWindow.lean) | 98 | prior |  |  |
+| [BianchiFutureShape](../../LQG/Phenomenology/BianchiFutureShape.lean) | 85 | prior |  |  |
+| [BianchiHamiltonFlow](../../LQG/Phenomenology/BianchiHamiltonFlow.lean) | 167 | prior |  |  |
+| [BianchiHorizonMemory](../../LQG/Phenomenology/BianchiHorizonMemory.lean) | 49 | prior |  |  |
+| [BianchiIICoincidentWallBounce](../../LQG/Phenomenology/BianchiIICoincidentWallBounce.lean) | 79 | prior |  |  |
+| [BianchiIIOverlapKasnerScattering](../../LQG/Phenomenology/BianchiIIOverlapKasnerScattering.lean) | 74 | prior |  |  |
+| [BianchiIITriaxialKasnerBasin](../../LQG/Phenomenology/BianchiIITriaxialKasnerBasin.lean) | 48 | prior |  |  |
+| [BianchiIIWeakWallSingularScattering](../../LQG/Phenomenology/BianchiIIWeakWallSingularScattering.lean) | 38 | prior |  |  |
+| [BianchiIXCyclicAnisotropyFloquet](../../LQG/Phenomenology/BianchiIXCyclicAnisotropyFloquet.lean) | 57 | prior |  |  |
+| [BianchiIXOrderedFieldVolumeFloor](../../LQG/Phenomenology/BianchiIXOrderedFieldVolumeFloor.lean) | 133 | prior |  |  |
+| [BianchiIXVolumeBoundCurvatureGap](../../LQG/Phenomenology/BianchiIXVolumeBoundCurvatureGap.lean) | 63 | prior |  |  |
+| [BianchiInfraredShear](../../LQG/Phenomenology/BianchiInfraredShear.lean) | 88 | prior |  |  |
+| [BianchiKasnerMemory](../../LQG/Phenomenology/BianchiKasnerMemory.lean) | 62 | prior |  |  |
+| [BianchiKillingOptics](../../LQG/Phenomenology/BianchiKillingOptics.lean) | 68 | prior |  |  |
+| [BianchiLiftedFlow](../../LQG/Phenomenology/BianchiLiftedFlow.lean) | 83 | prior |  |  |
+| [BianchiLocalExistence](../../LQG/Phenomenology/BianchiLocalExistence.lean) | 100 | prior |  |  |
+| [BianchiMeanPhase](../../LQG/Phenomenology/BianchiMeanPhase.lean) | 111 | prior |  |  |
+| [BianchiObservableFraction](../../LQG/Phenomenology/BianchiObservableFraction.lean) | 112 | prior |  |  |
+| [BianchiOpticalShear](../../LQG/Phenomenology/BianchiOpticalShear.lean) | 60 | prior |  |  |
+| [BianchiOpticalTail](../../LQG/Phenomenology/BianchiOpticalTail.lean) | 74 | prior |  |  |
+| [BianchiPhotonAnisotropicStress](../../LQG/Phenomenology/BianchiPhotonAnisotropicStress.lean) | 24 | prior |  |  |
+| [BianchiPhotonNumber](../../LQG/Phenomenology/BianchiPhotonNumber.lean) | 25 | prior |  |  |
+| [BianchiProperTimeControl](../../LQG/Phenomenology/BianchiProperTimeControl.lean) | 99 | prior |  |  |
+| [BianchiRateBounds](../../LQG/Phenomenology/BianchiRateBounds.lean) | 115 | prior |  |  |
+| [BianchiShearLimit](../../LQG/Phenomenology/BianchiShearLimit.lean) | 141 | prior |  |  |
+| [BianchiShearTransfer](../../LQG/Phenomenology/BianchiShearTransfer.lean) | 78 | prior |  |  |
+| [BianchiStiffCharge](../../LQG/Phenomenology/BianchiStiffCharge.lean) | 127 | prior |  |  |
+| [BianchiStrongAxialInfrared](../../LQG/Phenomenology/BianchiStrongAxialInfrared.lean) | 23 | prior |  |  |
+| [BianchiStrongVacuumEnergyIR](../../LQG/Phenomenology/BianchiStrongVacuumEnergyIR.lean) | 27 | prior |  |  |
+| [BrDickeFrameCompleteness](../../LQG/Phenomenology/BrDickeFrameCompleteness.lean) | 28 | prior |  |  |
+| [ChiralMomentStrip](../../LQG/Phenomenology/ChiralMomentStrip.lean) | 135 | prior |  |  |
+| [ChiralPacketWitness](../../LQG/Phenomenology/ChiralPacketWitness.lean) | 91 | prior |  |  |
+| [ChiralVolumeDomainTest](../../LQG/Phenomenology/ChiralVolumeDomainTest.lean) | 86 | prior |  |  |
+| [ClosedConnectionAlternatingTimes](../../LQG/Phenomenology/ClosedConnectionAlternatingTimes.lean) | 40 | prior |  |  |
+| [ClosedConnectionPhysicalFullCycle](../../LQG/Phenomenology/ClosedConnectionPhysicalFullCycle.lean) | 50 | prior |  |  |
+| [ClosedConnectionPhysicalTimingReadout](../../LQG/Phenomenology/ClosedConnectionPhysicalTimingReadout.lean) | 45 | prior |  |  |
+| [ClosedConnectionPhysicalTwoBounces](../../LQG/Phenomenology/ClosedConnectionPhysicalTwoBounces.lean) | 37 | prior |  |  |
+| [ClosedConnectionPhysicalWeyl](../../LQG/Phenomenology/ClosedConnectionPhysicalWeyl.lean) | 55 | prior |  |  |
+| [ClosedLQCEffectivePeriod](../../LQG/Phenomenology/ClosedLQCEffectivePeriod.lean) | 55 | prior |  |  |
+| [ClosedLQCOffsetTunneling](../../LQG/Phenomenology/ClosedLQCOffsetTunneling.lean) | 49 | prior |  |  |
+| [ClosedLQCPhysicalCurvatureTrace](../../LQG/Phenomenology/ClosedLQCPhysicalCurvatureTrace.lean) | 53 | prior |  |  |
+| [ClosedLQCPhysicalCycleMoments](../../LQG/Phenomenology/ClosedLQCPhysicalCycleMoments.lean) | 47 | prior |  |  |
+| [ClosedLQCPhysicalTurningConfinement](../../LQG/Phenomenology/ClosedLQCPhysicalTurningConfinement.lean) | 60 | prior |  |  |
+| [ClosedLQCPhysicalWeyl](../../LQG/Phenomenology/ClosedLQCPhysicalWeyl.lean) | 76 | prior |  |  |
+| [CovariantElectrovacAretakisCharges](../../LQG/Phenomenology/CovariantElectrovacAretakisCharges.lean) | 80 | prior |  |  |
+| [CovariantElectrovacExtremalFirstLaw](../../LQG/Phenomenology/CovariantElectrovacExtremalFirstLaw.lean) | 40 | prior |  |  |
+| [CubicalBoundaryLayer](../../LQG/Phenomenology/CubicalBoundaryLayer.lean) | 81 | prior |  |  |
+| [CubicalChargeCharacteristic](../../LQG/Phenomenology/CubicalChargeCharacteristic.lean) | 72 | prior |  |  |
+| [CubicalChargeDistribution](../../LQG/Phenomenology/CubicalChargeDistribution.lean) | 63 | prior |  |  |
+| [CubicalChargeLaw](../../LQG/Phenomenology/CubicalChargeLaw.lean) | 86 | prior |  |  |
+| [CubicalDivergenceWitness](../../LQG/Phenomenology/CubicalDivergenceWitness.lean) | 80 | prior |  |  |
+| [CubicalGaussFidelity](../../LQG/Phenomenology/CubicalGaussFidelity.lean) | 120 | prior |  |  |
+| [CubicalGaussVariance](../../LQG/Phenomenology/CubicalGaussVariance.lean) | 75 | prior |  |  |
+| [CubicalGaussWitness](../../LQG/Phenomenology/CubicalGaussWitness.lean) | 78 | prior |  |  |
+| [CubicalGaussianLimit](../../LQG/Phenomenology/CubicalGaussianLimit.lean) | 83 | prior |  |  |
+| [CubicalHaarOverlap](../../LQG/Phenomenology/CubicalHaarOverlap.lean) | 84 | prior |  |  |
+| [CubicalHaarSaddle](../../LQG/Phenomenology/CubicalHaarSaddle.lean) | 87 | prior |  |  |
+| [CubicalLargeSpin](../../LQG/Phenomenology/CubicalLargeSpin.lean) | 57 | prior |  |  |
+| [CubicalOrthogonalFrames](../../LQG/Phenomenology/CubicalOrthogonalFrames.lean) | 60 | prior |  |  |
+| [CubicalRadialMoments](../../LQG/Phenomenology/CubicalRadialMoments.lean) | 65 | prior |  |  |
+| [CubicalRadialTail](../../LQG/Phenomenology/CubicalRadialTail.lean) | 49 | prior |  |  |
+| [CubicalRotatedFlux](../../LQG/Phenomenology/CubicalRotatedFlux.lean) | 82 | prior |  |  |
+| [CubicalSaddleEstimate](../../LQG/Phenomenology/CubicalSaddleEstimate.lean) | 78 | prior |  |  |
+| [CubicalSmallHolonomy](../../LQG/Phenomenology/CubicalSmallHolonomy.lean) | 53 | prior |  |  |
+| [CubicalTransverseMaster](../../LQG/Phenomenology/CubicalTransverseMaster.lean) | 85 | prior |  |  |
+| [CubicalUniformity](../../LQG/Phenomenology/CubicalUniformity.lean) | 74 | prior |  |  |
+| [DecemberBasinBarrier](../../LQG/Phenomenology/DecemberBasinBarrier.lean) | 133 | prior |  |  |
+| [DecemberCanonicalBasin](../../LQG/Phenomenology/DecemberCanonicalBasin.lean) | 154 | prior |  |  |
+| [DecemberConstraintGraph](../../LQG/Phenomenology/DecemberConstraintGraph.lean) | 105 | prior |  |  |
+| [DecemberFourierIdentity](../../LQG/Phenomenology/DecemberFourierIdentity.lean) | 85 | prior |  |  |
+| [DecemberRadialModes](../../LQG/Phenomenology/DecemberRadialModes.lean) | 133 | prior |  |  |
+| [DecemberShearCertificate](../../LQG/Phenomenology/DecemberShearCertificate.lean) | 123 | prior |  |  |
+| [DecemberTransverseGeometry](../../LQG/Phenomenology/DecemberTransverseGeometry.lean) | 125 | prior |  |  |
+| [DecemberUniformRadial](../../LQG/Phenomenology/DecemberUniformRadial.lean) | 140 | prior |  |  |
+| [DeformedCauchyTwoEndpointStateObstruction](../../LQG/Phenomenology/DeformedCauchyTwoEndpointStateObstruction.lean) | 61 | current |  |  |
+| [DeformedEllipticAdiabaticMatchedBoundary](../../LQG/Phenomenology/DeformedEllipticAdiabaticMatchedBoundary.lean) | 43 | current |  |  |
+| [DeformedMassiveCubicEllipticKernel](../../LQG/Phenomenology/DeformedMassiveCubicEllipticKernel.lean) | 51 | current |  |  |
+| [DeformedMassiveCubicTurningPrefactor](../../LQG/Phenomenology/DeformedMassiveCubicTurningPrefactor.lean) | 47 | current |  |  |
+| [DeformedMassiveCurvaturePhysicalReadout](../../LQG/Phenomenology/DeformedMassiveCurvaturePhysicalReadout.lean) | 81 | current |  |  |
+| [DeformedMassiveScalarGlobalConstraints](../../LQG/Phenomenology/DeformedMassiveScalarGlobalConstraints.lean) | 54 | current |  |  |
+| [DeformedScalarConstraintRegularity](../../LQG/Phenomenology/DeformedScalarConstraintRegularity.lean) | 31 | prior |  |  |
+| [DeformedScalarInfraredShear](../../LQG/Phenomenology/DeformedScalarInfraredShear.lean) | 24 | prior |  |  |
+| [DeformedTensorAiryPrefactor](../../LQG/Phenomenology/DeformedTensorAiryPrefactor.lean) | 23 | prior |  |  |
+| [DeformedTensorEllipticGaussian](../../LQG/Phenomenology/DeformedTensorEllipticGaussian.lean) | 54 | prior |  |  |
+| [DeformedTensorEuclideanTransfer](../../LQG/Phenomenology/DeformedTensorEuclideanTransfer.lean) | 29 | prior |  |  |
+| [DeformedTensorInfraredMemory](../../LQG/Phenomenology/DeformedTensorInfraredMemory.lean) | 25 | prior |  |  |
+| [DivergingPhysicalClock](../../LQG/Phenomenology/DivergingPhysicalClock.lean) | 47 | prior |  |  |
+| [DustClockAllOffsetEnergyVolume](../../LQG/Phenomenology/DustClockAllOffsetEnergyVolume.lean) | 31 | prior |  |  |
+| [DustClockApproximateEnergyBounce](../../LQG/Phenomenology/DustClockApproximateEnergyBounce.lean) | 25 | prior |  |  |
+| [DustClockExactSpectrumAndVolume](../../LQG/Phenomenology/DustClockExactSpectrumAndVolume.lean) | 22 | prior |  |  |
+| [DustClockPositiveEnergyVolumeObstruction](../../LQG/Phenomenology/DustClockPositiveEnergyVolumeObstruction.lean) | 29 | prior |  |  |
+| [EMGHawkingJointLowFrequency](../../LQG/Phenomenology/EMGHawkingJointLowFrequency.lean) | 28 | prior |  |  |
+| [EMGHawkingSmallMassBessel](../../LQG/Phenomenology/EMGHawkingSmallMassBessel.lean) | 33 | prior |  |  |
+| [EMGHawkingUniformFlux](../../LQG/Phenomenology/EMGHawkingUniformFlux.lean) | 41 | prior |  |  |
+| [EMGNonminimalQNMStability](../../LQG/Phenomenology/EMGNonminimalQNMStability.lean) | 73 | prior |  |  |
+| [EPRLApexWholeSlice](../../LQG/Phenomenology/EPRLApexWholeSlice.lean) | 33 | current |  |  |
+| [EPRLFreeABMixedOrientation](../../LQG/Phenomenology/EPRLFreeABMixedOrientation.lean) | 54 | current |  |  |
+| [EPRLInteriorAreaAtFixedCut](../../LQG/Phenomenology/EPRLInteriorAreaAtFixedCut.lean) | 64 | current |  |  |
+| [EPRLInteriorAreaVolumeObstruction](../../LQG/Phenomenology/EPRLInteriorAreaVolumeObstruction.lean) | 92 | current |  |  |
+| [EPRLUnmeasuredApexLeaf](../../LQG/Phenomenology/EPRLUnmeasuredApexLeaf.lean) | 69 | current |  |  |
+| [EffectiveBounceOrbit](../../LQG/Phenomenology/EffectiveBounceOrbit.lean) | 157 | prior |  |  |
+| [FlatFLRWHamiltonian](../../LQG/Phenomenology/FlatFLRWHamiltonian.lean) | 153 | prior |  |  |
+| [GOPExteriorGroupAveragingRank](../../LQG/Phenomenology/GOPExteriorGroupAveragingRank.lean) | 22 | prior |  |  |
+| [GOPExteriorHorizonSpectralAccumulation](../../LQG/Phenomenology/GOPExteriorHorizonSpectralAccumulation.lean) | 25 | prior |  |  |
+| [GOPExteriorOffsetMonotonicity](../../LQG/Phenomenology/GOPExteriorOffsetMonotonicity.lean) | 21 | prior |  |  |
+| [GOPExteriorRankAwareRigging](../../LQG/Phenomenology/GOPExteriorRankAwareRigging.lean) | 22 | prior |  |  |
+| [GOPInteriorUnscaledRigging](../../LQG/Phenomenology/GOPInteriorUnscaledRigging.lean) | 28 | prior |  |  |
+| [GOPMassMetricCurvatureAndNull](../../LQG/Phenomenology/GOPMassMetricCurvatureAndNull.lean) | 27 | prior |  |  |
+| [GOPMassMetricSignature](../../LQG/Phenomenology/GOPMassMetricSignature.lean) | 34 | prior |  |  |
+| [GOPMixedVertexRankRigging](../../LQG/Phenomenology/GOPMixedVertexRankRigging.lean) | 21 | prior |  |  |
+| [GOPRelationalScalarDressedModes](../../LQG/Phenomenology/GOPRelationalScalarDressedModes.lean) | 25 | prior |  |  |
+| [GOPScalarClockExactVertexBand](../../LQG/Phenomenology/GOPScalarClockExactVertexBand.lean) | 99 | prior |  |  |
+| [GOPScalarClockFiniteGraphRealization](../../LQG/Phenomenology/GOPScalarClockFiniteGraphRealization.lean) | 57 | prior |  |  |
+| [GOPScalarClockFiniteTimeFlow](../../LQG/Phenomenology/GOPScalarClockFiniteTimeFlow.lean) | 56 | prior |  |  |
+| [GOPScalarClockGradientObstruction](../../LQG/Phenomenology/GOPScalarClockGradientObstruction.lean) | 57 | prior |  |  |
+| [GOPScalarClockInitialDynamics](../../LQG/Phenomenology/GOPScalarClockInitialDynamics.lean) | 54 | prior |  |  |
+| [GOPScalarClockMesoscopicBridge](../../LQG/Phenomenology/GOPScalarClockMesoscopicBridge.lean) | 61 | prior |  |  |
+| [GOPScalarClockSqrtDomain](../../LQG/Phenomenology/GOPScalarClockSqrtDomain.lean) | 62 | prior |  |  |
+| [GOPScalarClockVacuumRadical](../../LQG/Phenomenology/GOPScalarClockVacuumRadical.lean) | 65 | prior |  |  |
+| [GOPScalarClockVacuumShell](../../LQG/Phenomenology/GOPScalarClockVacuumShell.lean) | 57 | prior |  |  |
+| [GOPScalarExactFockStability](../../LQG/Phenomenology/GOPScalarExactFockStability.lean) | 24 | prior |  |  |
+| [GOPVertexConstraintSpectrum](../../LQG/Phenomenology/GOPVertexConstraintSpectrum.lean) | 27 | prior |  |  |
+| [GOPVertexExceptionalMassShell](../../LQG/Phenomenology/GOPVertexExceptionalMassShell.lean) | 18 | prior |  |  |
+| [GaugeInvariantMSWeakMatrixUVDressing](../../LQG/Phenomenology/GaugeInvariantMSWeakMatrixUVDressing.lean) | 35 | current |  |  |
+| [GieselAsymmetricDustCrossingThreshold](../../LQG/Phenomenology/GieselAsymmetricDustCrossingThreshold.lean) | 27 | prior |  |  |
+| [GieselAsymmetricVacuumMassTides](../../LQG/Phenomenology/GieselAsymmetricVacuumMassTides.lean) | 30 | prior |  |  |
+| [GieselHaywardClockInnerHorizon](../../LQG/Phenomenology/GieselHaywardClockInnerHorizon.lean) | 31 | prior |  |  |
+| [GieselHaywardInnerHorizonTestFlux](../../LQG/Phenomenology/GieselHaywardInnerHorizonTestFlux.lean) | 21 | prior |  |  |
+| [GieselHaywardTruncationCurvatureLayer](../../LQG/Phenomenology/GieselHaywardTruncationCurvatureLayer.lean) | 30 | prior |  |  |
+| [GieselSymmetricVacuumClockCaustic](../../LQG/Phenomenology/GieselSymmetricVacuumClockCaustic.lean) | 32 | prior |  |  |
+| [GowdyAdaptiveMatterRepair](../../LQG/Phenomenology/GowdyAdaptiveMatterRepair.lean) | 175 | — |  | matched |
+| [GowdyAdaptiveWeightRepair](../../LQG/Phenomenology/GowdyAdaptiveWeightRepair.lean) | 226 | — |  | matched |
+| [GowdyFockReindexRepair](../../LQG/Phenomenology/GowdyFockReindexRepair.lean) | 41 | — |  | matched |
+| [GowdyInteractionExactSpectrum](../../LQG/Phenomenology/GowdyInteractionExactSpectrum.lean) | 40 | prior |  |  |
+| [GowdyOriginalFockBasisRepair](../../LQG/Phenomenology/GowdyOriginalFockBasisRepair.lean) | 94 | — |  | matched |
+| [GowdyOriginalFockCompactResolventRepair](../../LQG/Phenomenology/GowdyOriginalFockCompactResolventRepair.lean) | 228 | — |  | matched |
+| [GowdyOriginalFockNumberRepair](../../LQG/Phenomenology/GowdyOriginalFockNumberRepair.lean) | 63 | — |  | matched |
+| [GowdyOriginalFockRepair](../../LQG/Phenomenology/GowdyOriginalFockRepair.lean) | 47 | — |  | matched |
+| [GowdyOriginalFockRowsRepair](../../LQG/Phenomenology/GowdyOriginalFockRowsRepair.lean) | 45 | — |  | matched |
+| [GowdyOriginalHoppingRepair](../../LQG/Phenomenology/GowdyOriginalHoppingRepair.lean) | 160 | — |  | matched |
+| [GowdyOriginalInteractionFactorRepair](../../LQG/Phenomenology/GowdyOriginalInteractionFactorRepair.lean) | 287 | — |  | matched |
+| [GowdyOriginalJacobiDeficiencyRepair](../../LQG/Phenomenology/GowdyOriginalJacobiDeficiencyRepair.lean) | 164 | — |  | matched |
+| [GowdyOriginalTriadLogRepair](../../LQG/Phenomenology/GowdyOriginalTriadLogRepair.lean) | 63 | — |  | matched |
+| [GowdyOriginalTriadTailRepair](../../LQG/Phenomenology/GowdyOriginalTriadTailRepair.lean) | 108 | — |  | matched |
+| [GowdyOriginalVolumeFockFormRepair](../../LQG/Phenomenology/GowdyOriginalVolumeFockFormRepair.lean) | 189 | — |  | matched |
+| [GowdyPhysicalClockBandRepair](../../LQG/Phenomenology/GowdyPhysicalClockBandRepair.lean) | 86 | — |  | matched |
+| [GowdyPhysicalClockDuhamelTailRepair](../../LQG/Phenomenology/GowdyPhysicalClockDuhamelTailRepair.lean) | 143 | — |  | matched |
+| [GowdyPhysicalClockJacobianRepair](../../LQG/Phenomenology/GowdyPhysicalClockJacobianRepair.lean) | 144 | — |  | matched |
+| [GowdyPhysicalClockSylvesterFlowRepair](../../LQG/Phenomenology/GowdyPhysicalClockSylvesterFlowRepair.lean) | 102 | — |  | matched |
+| [GowdyPhysicalClockSylvesterRepair](../../LQG/Phenomenology/GowdyPhysicalClockSylvesterRepair.lean) | 156 | — |  | matched |
+| [GowdyPhysicalProjectedWaveRepair](../../LQG/Phenomenology/GowdyPhysicalProjectedWaveRepair.lean) | 123 | — |  | matched |
+| [GowdyScatteringAnalyticRepair](../../LQG/Phenomenology/GowdyScatteringAnalyticRepair.lean) | 147 | — |  | matched |
+| [GowdySchemeAAdaptiveMourre](../../LQG/Phenomenology/GowdySchemeAAdaptiveMourre.lean) | 44 | current |  |  |
+| [GowdySchemeAInitialSpectralData](../../LQG/Phenomenology/GowdySchemeAInitialSpectralData.lean) | 42 | current |  |  |
+| [GowdySchemeALargeTransverseFiniteDefect](../../LQG/Phenomenology/GowdySchemeALargeTransverseFiniteDefect.lean) | 34 | current |  |  |
+| [GowdySchemeALocalTraceRigging](../../LQG/Phenomenology/GowdySchemeALocalTraceRigging.lean) | 56 | current |  |  |
+| [GowdySchemeAOrdinarySpectralAverage](../../LQG/Phenomenology/GowdySchemeAOrdinarySpectralAverage.lean) | 35 | current |  |  |
+| [GowdySchemeARealityNormComparison](../../LQG/Phenomenology/GowdySchemeARealityNormComparison.lean) | 29 | current |  |  |
+| [GowdyWeakDuhamelRepair](../../LQG/Phenomenology/GowdyWeakDuhamelRepair.lean) | 94 | — |  | matched |
+| [HanLiuCovariantRadialCharacteristics](../../LQG/Phenomenology/HanLiuCovariantRadialCharacteristics.lean) | 51 | prior |  |  |
+| [HanLiuMimeticDustBounceJunction](../../LQG/Phenomenology/HanLiuMimeticDustBounceJunction.lean) | 29 | prior |  |  |
+| [HanLiuNariaiPhysicalModes](../../LQG/Phenomenology/HanLiuNariaiPhysicalModes.lean) | 32 | prior |  |  |
+| [HanLiuPlaquettePureGeometry](../../LQG/Phenomenology/HanLiuPlaquettePureGeometry.lean) | 68 | current |  |  |
+| [HorizonAlignedEntropy](../../LQG/Phenomenology/HorizonAlignedEntropy.lean) | 70 | prior |  |  |
+| [HorizonAllColorFluxTransfer](../../LQG/Phenomenology/HorizonAllColorFluxTransfer.lean) | 43 | prior |  |  |
+| [HorizonAllColorMetric](../../LQG/Phenomenology/HorizonAllColorMetric.lean) | 29 | prior |  |  |
+| [HorizonAllSpinBlocks](../../LQG/Phenomenology/HorizonAllSpinBlocks.lean) | 85 | prior |  |  |
+| [HorizonAllSpinFusion](../../LQG/Phenomenology/HorizonAllSpinFusion.lean) | 119 | prior |  |  |
+| [HorizonAnyPhysicalWindow](../../LQG/Phenomenology/HorizonAnyPhysicalWindow.lean) | 51 | prior |  |  |
+| [HorizonAreaRepacking](../../LQG/Phenomenology/HorizonAreaRepacking.lean) | 58 | prior |  |  |
+| [HorizonAreaShellRecursion](../../LQG/Phenomenology/HorizonAreaShellRecursion.lean) | 71 | prior |  |  |
+| [HorizonBraidBellReadout](../../LQG/Phenomenology/HorizonBraidBellReadout.lean) | 47 | prior |  |  |
+| [HorizonBraidBulkCompensation](../../LQG/Phenomenology/HorizonBraidBulkCompensation.lean) | 72 | prior |  |  |
+| [HorizonBraidGaugeCost](../../LQG/Phenomenology/HorizonBraidGaugeCost.lean) | 46 | prior |  |  |
+| [HorizonCanonicalAbscissa](../../LQG/Phenomenology/HorizonCanonicalAbscissa.lean) | 78 | prior |  |  |
+| [HorizonClosedAreaMeasurement](../../LQG/Phenomenology/HorizonClosedAreaMeasurement.lean) | 65 | prior |  |  |
+| [HorizonColoredPartition](../../LQG/Phenomenology/HorizonColoredPartition.lean) | 135 | prior |  |  |
+| [HorizonCriticalLevelLimit](../../LQG/Phenomenology/HorizonCriticalLevelLimit.lean) | 117 | prior |  |  |
+| [HorizonCurvedGramReadout](../../LQG/Phenomenology/HorizonCurvedGramReadout.lean) | 45 | prior |  |  |
+| [HorizonDiffusionModes](../../LQG/Phenomenology/HorizonDiffusionModes.lean) | 89 | prior |  |  |
+| [HorizonDiffusionPacket](../../LQG/Phenomenology/HorizonDiffusionPacket.lean) | 80 | prior |  |  |
+| [HorizonDiffusiveCrossover](../../LQG/Phenomenology/HorizonDiffusiveCrossover.lean) | 88 | prior |  |  |
+| [HorizonDiffusiveEntropy](../../LQG/Phenomenology/HorizonDiffusiveEntropy.lean) | 74 | prior |  |  |
+| [HorizonEntropySlope](../../LQG/Phenomenology/HorizonEntropySlope.lean) | 130 | prior |  |  |
+| [HorizonEqualAreaSpectralFloor](../../LQG/Phenomenology/HorizonEqualAreaSpectralFloor.lean) | 40 | prior |  |  |
+| [HorizonFixedLevelAreaLaw](../../LQG/Phenomenology/HorizonFixedLevelAreaLaw.lean) | 90 | prior |  |  |
+| [HorizonFixedPhysicalWindow](../../LQG/Phenomenology/HorizonFixedPhysicalWindow.lean) | 52 | prior |  |  |
+| [HorizonFramedBipyramid](../../LQG/Phenomenology/HorizonFramedBipyramid.lean) | 54 | prior |  |  |
+| [HorizonFrickeFlux](../../LQG/Phenomenology/HorizonFrickeFlux.lean) | 35 | prior |  |  |
+| [HorizonHalfSpinFusion](../../LQG/Phenomenology/HorizonHalfSpinFusion.lean) | 158 | prior |  |  |
+| [HorizonJoinCoarsening](../../LQG/Phenomenology/HorizonJoinCoarsening.lean) | 24 | prior |  |  |
+| [HorizonJointAreaLevel](../../LQG/Phenomenology/HorizonJointAreaLevel.lean) | 75 | prior |  |  |
+| [HorizonLargeLevelPressure](../../LQG/Phenomenology/HorizonLargeLevelPressure.lean) | 113 | prior |  |  |
+| [HorizonLocalObserverResponse](../../LQG/Phenomenology/HorizonLocalObserverResponse.lean) | 53 | prior |  |  |
+| [HorizonLocalWilsonFilters](../../LQG/Phenomenology/HorizonLocalWilsonFilters.lean) | 31 | prior |  |  |
+| [HorizonLogCorrection](../../LQG/Phenomenology/HorizonLogCorrection.lean) | 87 | prior |  |  |
+| [HorizonMacroscopicHalfSpin](../../LQG/Phenomenology/HorizonMacroscopicHalfSpin.lean) | 83 | prior |  |  |
+| [HorizonMicrocanonicalBounds](../../LQG/Phenomenology/HorizonMicrocanonicalBounds.lean) | 114 | prior |  |  |
+| [HorizonMicrocanonicalCore](../../LQG/Phenomenology/HorizonMicrocanonicalCore.lean) | 116 | prior |  |  |
+| [HorizonMixedAreaEnsemble](../../LQG/Phenomenology/HorizonMixedAreaEnsemble.lean) | 36 | prior |  |  |
+| [HorizonMovingLevelBounds](../../LQG/Phenomenology/HorizonMovingLevelBounds.lean) | 118 | prior |  |  |
+| [HorizonNarrowAreaCover](../../LQG/Phenomenology/HorizonNarrowAreaCover.lean) | 44 | prior |  |  |
+| [HorizonNestedFluxProcess](../../LQG/Phenomenology/HorizonNestedFluxProcess.lean) | 47 | prior |  |  |
+| [HorizonNeutralPolygon](../../LQG/Phenomenology/HorizonNeutralPolygon.lean) | 73 | prior |  |  |
+| [HorizonPatchGluing](../../LQG/Phenomenology/HorizonPatchGluing.lean) | 97 | prior |  |  |
+| [HorizonPressureRoot](../../LQG/Phenomenology/HorizonPressureRoot.lean) | 127 | prior |  |  |
+| [HorizonPureBraidFlux](../../LQG/Phenomenology/HorizonPureBraidFlux.lean) | 39 | prior |  |  |
+| [HorizonQuantumCasimirProjection](../../LQG/Phenomenology/HorizonQuantumCasimirProjection.lean) | 81 | prior |  |  |
+| [HorizonReturnPacketSpacing](../../LQG/Phenomenology/HorizonReturnPacketSpacing.lean) | 73 | prior |  |  |
+| [HorizonSharpAreaMultiplicity](../../LQG/Phenomenology/HorizonSharpAreaMultiplicity.lean) | 30 | prior |  |  |
+| [HorizonSharpSectorNeutrality](../../LQG/Phenomenology/HorizonSharpSectorNeutrality.lean) | 79 | prior |  |  |
+| [HorizonSharpWilsonBackaction](../../LQG/Phenomenology/HorizonSharpWilsonBackaction.lean) | 54 | prior |  |  |
+| [HorizonSineMeasure](../../LQG/Phenomenology/HorizonSineMeasure.lean) | 99 | prior |  |  |
+| [HorizonSixPunctureShapeSewing](../../LQG/Phenomenology/HorizonSixPunctureShapeSewing.lean) | 41 | prior |  |  |
+| [HorizonSphericalVolumeHessian](../../LQG/Phenomenology/HorizonSphericalVolumeHessian.lean) | 37 | prior |  |  |
+| [HorizonThermalNativeTurns](../../LQG/Phenomenology/HorizonThermalNativeTurns.lean) | 24 | prior |  |  |
+| [HorizonThermalVolumeEcho](../../LQG/Phenomenology/HorizonThermalVolumeEcho.lean) | 43 | prior |  |  |
+| [HorizonTypeIMicrocanonicalCup](../../LQG/Phenomenology/HorizonTypeIMicrocanonicalCup.lean) | 39 | prior |  |  |
+| [HorizonVacuumAreaBands](../../LQG/Phenomenology/HorizonVacuumAreaBands.lean) | 46 | prior |  |  |
+| [HorizonVerlinde](../../LQG/Phenomenology/HorizonVerlinde.lean) | 97 | prior |  |  |
+| [HorizonWilsonForbiddenCone](../../LQG/Phenomenology/HorizonWilsonForbiddenCone.lean) | 46 | prior |  |  |
+| [HorizonWilsonReadout](../../LQG/Phenomenology/HorizonWilsonReadout.lean) | 53 | prior |  |  |
+| [HorizonWilsonTypicality](../../LQG/Phenomenology/HorizonWilsonTypicality.lean) | 51 | prior |  |  |
+| [HybridFockOccupationRepair](../../LQG/Phenomenology/HybridFockOccupationRepair.lean) | 147 | — |  | matched |
+| [HybridGaugeInvariantCommonDomain](../../LQG/Phenomenology/HybridGaugeInvariantCommonDomain.lean) | 51 | current |  |  |
+| [HybridGaugeInvariantInverseOmegaThreshold](../../LQG/Phenomenology/HybridGaugeInvariantInverseOmegaThreshold.lean) | 113 | current |  |  |
+| [HybridGaugeInvariantJointForm](../../LQG/Phenomenology/HybridGaugeInvariantJointForm.lean) | 39 | current |  |  |
+| [HybridGaugeInvariantOddDenseDomain](../../LQG/Phenomenology/HybridGaugeInvariantOddDenseDomain.lean) | 55 | current |  |  |
+| [HybridGaugeInvariantOddNonESA](../../LQG/Phenomenology/HybridGaugeInvariantOddNonESA.lean) | 39 | current |  |  |
+| [HybridGaugeInvariantOddOmegaDomain](../../LQG/Phenomenology/HybridGaugeInvariantOddOmegaDomain.lean) | 70 | current |  |  |
+| [HybridGaugeInvariantOddScalarExtensions](../../LQG/Phenomenology/HybridGaugeInvariantOddScalarExtensions.lean) | 36 | current |  |  |
+| [HybridGaugeInvariantOddZeroSpectrum](../../LQG/Phenomenology/HybridGaugeInvariantOddZeroSpectrum.lean) | 33 | current |  |  |
+| [HybridInflatonActualDressedTailResponse](../../LQG/Phenomenology/HybridInflatonActualDressedTailResponse.lean) | 67 | current |  |  |
+| [HybridInflatonBackgroundAirySpectrum](../../LQG/Phenomenology/HybridInflatonBackgroundAirySpectrum.lean) | 51 | current |  |  |
+| [HybridInflatonCommutingNumberPairSource](../../LQG/Phenomenology/HybridInflatonCommutingNumberPairSource.lean) | 53 | current |  |  |
+| [HybridInflatonCompactSpectralGraphCore](../../LQG/Phenomenology/HybridInflatonCompactSpectralGraphCore.lean) | 44 | current |  |  |
+| [HybridInflatonConditionalPhysicalGraphDomain](../../LQG/Phenomenology/HybridInflatonConditionalPhysicalGraphDomain.lean) | 42 | current |  |  |
+| [HybridInflatonDressedEigenUVThreshold](../../LQG/Phenomenology/HybridInflatonDressedEigenUVThreshold.lean) | 45 | current |  |  |
+| [HybridInflatonDressedEnergyReadout](../../LQG/Phenomenology/HybridInflatonDressedEnergyReadout.lean) | 41 | current |  |  |
+| [HybridInflatonExactPairChargeSectors](../../LQG/Phenomenology/HybridInflatonExactPairChargeSectors.lean) | 104 | current |  |  |
+| [HybridInflatonFullBackgroundLeadingUV](../../LQG/Phenomenology/HybridInflatonFullBackgroundLeadingUV.lean) | 53 | current |  |  |
+| [HybridInflatonFullDressedDomain](../../LQG/Phenomenology/HybridInflatonFullDressedDomain.lean) | 50 | current |  |  |
+| [HybridInflatonFullFrequencyShellSignedDomains](../../LQG/Phenomenology/HybridInflatonFullFrequencyShellSignedDomains.lean) | 107 | current |  |  |
+| [HybridInflatonFullMinimalMasterConstraint](../../LQG/Phenomenology/HybridInflatonFullMinimalMasterConstraint.lean) | 44 | current |  |  |
+| [HybridInflatonFullNormalizedCutoffZeroWeyl](../../LQG/Phenomenology/HybridInflatonFullNormalizedCutoffZeroWeyl.lean) | 54 | current |  |  |
+| [HybridInflatonFullRenormalizedSpectralCompletion](../../LQG/Phenomenology/HybridInflatonFullRenormalizedSpectralCompletion.lean) | 51 | current |  |  |
+| [HybridInflatonFullSignedCutoffVolumeRecurrence](../../LQG/Phenomenology/HybridInflatonFullSignedCutoffVolumeRecurrence.lean) | 67 | current |  |  |
+| [HybridInflatonFullUVProfileUniversality](../../LQG/Phenomenology/HybridInflatonFullUVProfileUniversality.lean) | 46 | current |  |  |
+| [HybridInflatonLeadingUnstableZeroChannel](../../LQG/Phenomenology/HybridInflatonLeadingUnstableZeroChannel.lean) | 57 | current |  |  |
+| [HybridInflatonLongitudinalUV](../../LQG/Phenomenology/HybridInflatonLongitudinalUV.lean) | 36 | prior |  |  |
+| [HybridInflatonNoncommutingUVClosure](../../LQG/Phenomenology/HybridInflatonNoncommutingUVClosure.lean) | 56 | current |  |  |
+| [HybridInflatonOperatorCounterterm](../../LQG/Phenomenology/HybridInflatonOperatorCounterterm.lean) | 44 | prior |  |  |
+| [HybridInflatonOriginalBareRowUVResummation](../../LQG/Phenomenology/HybridInflatonOriginalBareRowUVResummation.lean) | 95 | current |  |  |
+| [HybridInflatonOriginalMixedSourceSquare](../../LQG/Phenomenology/HybridInflatonOriginalMixedSourceSquare.lean) | 90 | current |  |  |
+| [HybridInflatonOriginalSignedGraphCayley](../../LQG/Phenomenology/HybridInflatonOriginalSignedGraphCayley.lean) | 69 | current | pass |  |
+| [HybridInflatonOriginalUVRigidity](../../LQG/Phenomenology/HybridInflatonOriginalUVRigidity.lean) | 91 | current |  |  |
+| [HybridInflatonPerturbativeFiniteModeReadout](../../LQG/Phenomenology/HybridInflatonPerturbativeFiniteModeReadout.lean) | 63 | current |  |  |
+| [HybridInflatonPerturbativeVolumeUVDomain](../../LQG/Phenomenology/HybridInflatonPerturbativeVolumeUVDomain.lean) | 74 | current |  |  |
+| [HybridInflatonRegularPhysicalMetricTurning](../../LQG/Phenomenology/HybridInflatonRegularPhysicalMetricTurning.lean) | 108 | current |  |  |
+| [HybridInflatonStableExcitedZeroBranches](../../LQG/Phenomenology/HybridInflatonStableExcitedZeroBranches.lean) | 50 | current |  |  |
+| [HybridInflatonStableVacuumZeroThreshold](../../LQG/Phenomenology/HybridInflatonStableVacuumZeroThreshold.lean) | 49 | current |  |  |
+| [HybridMSCommonFormAnalyticRepair](../../LQG/Phenomenology/HybridMSCommonFormAnalyticRepair.lean) | 220 | — |  | matched |
+| [HybridMSModeSeriesRepair](../../LQG/Phenomenology/HybridMSModeSeriesRepair.lean) | 112 | — |  | matched |
+| [HybridMSOriginalChargeConnectionRepair](../../LQG/Phenomenology/HybridMSOriginalChargeConnectionRepair.lean) | 120 | — |  | matched |
+| [HybridMSOriginalCompactMapRepair](../../LQG/Phenomenology/HybridMSOriginalCompactMapRepair.lean) | 211 | — |  | matched |
+| [HybridMSOriginalEnergyIdentityRepair](../../LQG/Phenomenology/HybridMSOriginalEnergyIdentityRepair.lean) | 135 | — |  | matched |
+| [HybridMSOriginalEnergyRepair](../../LQG/Phenomenology/HybridMSOriginalEnergyRepair.lean) | 143 | — |  | matched |
+| [HybridMSOriginalFormTaperLimitRepair](../../LQG/Phenomenology/HybridMSOriginalFormTaperLimitRepair.lean) | 92 | — |  | matched |
+| [HybridMSOriginalFormTaperRepair](../../LQG/Phenomenology/HybridMSOriginalFormTaperRepair.lean) | 138 | — |  | matched |
+| [HybridMSOriginalGradientDensityRepair](../../LQG/Phenomenology/HybridMSOriginalGradientDensityRepair.lean) | 191 | — |  | matched |
+| [HybridMSOriginalGreenRepair](../../LQG/Phenomenology/HybridMSOriginalGreenRepair.lean) | 204 | — |  | matched |
+| [HybridMSOriginalHardyLimitRepair](../../LQG/Phenomenology/HybridMSOriginalHardyLimitRepair.lean) | 142 | — |  | matched |
+| [HybridMSOriginalHardyRepair](../../LQG/Phenomenology/HybridMSOriginalHardyRepair.lean) | 134 | — |  | matched |
+| [HybridMSOriginalInverseGraphRepair](../../LQG/Phenomenology/HybridMSOriginalInverseGraphRepair.lean) | 161 | — |  | matched |
+| [HybridMSOriginalInverseRowRepair](../../LQG/Phenomenology/HybridMSOriginalInverseRowRepair.lean) | 136 | — |  | matched |
+| [HybridMSOriginalLogTailRepair](../../LQG/Phenomenology/HybridMSOriginalLogTailRepair.lean) | 100 | — |  | matched |
+| [HybridMSOriginalNeutralRepair](../../LQG/Phenomenology/HybridMSOriginalNeutralRepair.lean) | 279 | — |  | matched |
+| [HybridMSOriginalOddBoundaryOperatorRepair](../../LQG/Phenomenology/HybridMSOriginalOddBoundaryOperatorRepair.lean) | 142 | — |  | matched |
+| [HybridMSOriginalOddBoundedMapRepair](../../LQG/Phenomenology/HybridMSOriginalOddBoundedMapRepair.lean) | 119 | — |  | matched |
+| [HybridMSOriginalOddEnergyRepair](../../LQG/Phenomenology/HybridMSOriginalOddEnergyRepair.lean) | 109 | — |  | matched |
+| [HybridMSOriginalOddMultiplierRepair](../../LQG/Phenomenology/HybridMSOriginalOddMultiplierRepair.lean) | 232 | — |  | matched |
+| [HybridMSOriginalParityDomainRepair](../../LQG/Phenomenology/HybridMSOriginalParityDomainRepair.lean) | 152 | — |  | matched |
+| [HybridMSOriginalParityInverseRepair](../../LQG/Phenomenology/HybridMSOriginalParityInverseRepair.lean) | 127 | — |  | matched |
+| [HybridMSOriginalParityLimitRepair](../../LQG/Phenomenology/HybridMSOriginalParityLimitRepair.lean) | 123 | — |  | matched |
+| [HybridMSOriginalSourceRangeRepair](../../LQG/Phenomenology/HybridMSOriginalSourceRangeRepair.lean) | 100 | — |  | matched |
+| [HybridMSOriginalSourceStabilityRepair](../../LQG/Phenomenology/HybridMSOriginalSourceStabilityRepair.lean) | 131 | — |  | matched |
+| [HybridMSOriginalSquareFormRepair](../../LQG/Phenomenology/HybridMSOriginalSquareFormRepair.lean) | 102 | — |  | matched |
+| [HybridMSTorusLatticeRepair](../../LQG/Phenomenology/HybridMSTorusLatticeRepair.lean) | 137 | — |  | matched |
+| [HybridMassiveScalarAllModeLateDetector](../../LQG/Phenomenology/HybridMassiveScalarAllModeLateDetector.lean) | 63 | current |  |  |
+| [HybridMassiveScalarCyclePhysicalReadout](../../LQG/Phenomenology/HybridMassiveScalarCyclePhysicalReadout.lean) | 49 | current |  |  |
+| [HybridMassiveScalarGlobalResonance](../../LQG/Phenomenology/HybridMassiveScalarGlobalResonance.lean) | 48 | current |  |  |
+| [HybridMassiveScalarPhysicalResolutionCurvatureNoise](../../LQG/Phenomenology/HybridMassiveScalarPhysicalResolutionCurvatureNoise.lean) | 52 | current |  |  |
+| [HybridMassiveScalarResonantCrossover](../../LQG/Phenomenology/HybridMassiveScalarResonantCrossover.lean) | 55 | current |  |  |
+| [HybridMassiveScalarResonantFockPolarization](../../LQG/Phenomenology/HybridMassiveScalarResonantFockPolarization.lean) | 44 | current |  |  |
+| [HybridMassiveTensorActualIRResonance](../../LQG/Phenomenology/HybridMassiveTensorActualIRResonance.lean) | 66 | current |  |  |
+| [HybridMassiveTensorBalancedCoarseGeometry](../../LQG/Phenomenology/HybridMassiveTensorBalancedCoarseGeometry.lean) | 65 | current |  |  |
+| [HybridMassiveTensorBalancedInfraredPhysicalState](../../LQG/Phenomenology/HybridMassiveTensorBalancedInfraredPhysicalState.lean) | 79 | current |  |  |
+| [HybridMassiveTensorCanonicalEnergyFluctuations](../../LQG/Phenomenology/HybridMassiveTensorCanonicalEnergyFluctuations.lean) | 65 | current |  |  |
+| [HybridMassiveTensorFiniteTimeEnergyTransfer](../../LQG/Phenomenology/HybridMassiveTensorFiniteTimeEnergyTransfer.lean) | 64 | current |  |  |
+| [HybridMassiveTensorGlobalIR](../../LQG/Phenomenology/HybridMassiveTensorGlobalIR.lean) | 50 | current |  |  |
+| [HybridMassiveTensorGlobalUV](../../LQG/Phenomenology/HybridMassiveTensorGlobalUV.lean) | 48 | current |  |  |
+| [HybridMassiveTensorLocalAdiabaticState](../../LQG/Phenomenology/HybridMassiveTensorLocalAdiabaticState.lean) | 46 | current |  |  |
+| [HybridMassiveTensorPhysicalIRAlgebra](../../LQG/Phenomenology/HybridMassiveTensorPhysicalIRAlgebra.lean) | 49 | current |  |  |
+| [HybridMasslessTensorLegendreIR](../../LQG/Phenomenology/HybridMasslessTensorLegendreIR.lean) | 29 | prior |  |  |
+| [HybridPublishedHamiltonianDiagonalization](../../LQG/Phenomenology/HybridPublishedHamiltonianDiagonalization.lean) | 52 | current |  |  |
+| [IncomingKasnerConstraint](../../LQG/Phenomenology/IncomingKasnerConstraint.lean) | 115 | prior |  |  |
+| [IncomingKasnerGeometry](../../LQG/Phenomenology/IncomingKasnerGeometry.lean) | 108 | prior |  |  |
+| [IncomingKasnerRates](../../LQG/Phenomenology/IncomingKasnerRates.lean) | 90 | prior |  |  |
+| [InflatonInstantaneousClockDomain](../../LQG/Phenomenology/InflatonInstantaneousClockDomain.lean) | 47 | prior |  |  |
+| [InflatonPositiveSectorDiscontinuity](../../LQG/Phenomenology/InflatonPositiveSectorDiscontinuity.lean) | 38 | prior |  |  |
+| [InflatonUndensitizedAllOrderOutgoingLocalResponse](../../LQG/Phenomenology/InflatonUndensitizedAllOrderOutgoingLocalResponse.lean) | 69 | current |  |  |
+| [InflatonUndensitizedMassiveSpectralChannel](../../LQG/Phenomenology/InflatonUndensitizedMassiveSpectralChannel.lean) | 51 | current |  |  |
+| [InflatonUndensitizedPhysicalWaveChannel](../../LQG/Phenomenology/InflatonUndensitizedPhysicalWaveChannel.lean) | 52 | current |  |  |
+| [InflatonVolumeClockHighScalarLimit](../../LQG/Phenomenology/InflatonVolumeClockHighScalarLimit.lean) | 53 | current |  |  |
+| [InflatonVolumeLagrangianClock](../../LQG/Phenomenology/InflatonVolumeLagrangianClock.lean) | 42 | current |  |  |
+| [InflatonVolumePairPhysicalTransport](../../LQG/Phenomenology/InflatonVolumePairPhysicalTransport.lean) | 70 | current |  |  |
+| [InflatonVolumeSpectralInitialDictionary](../../LQG/Phenomenology/InflatonVolumeSpectralInitialDictionary.lean) | 51 | current |  |  |
+| [InflatonZeroShellCanonicalDiracReadout](../../LQG/Phenomenology/InflatonZeroShellCanonicalDiracReadout.lean) | 49 | current |  |  |
+| [InflatonZeroShellJointClockResolution](../../LQG/Phenomenology/InflatonZeroShellJointClockResolution.lean) | 67 | current |  |  |
+| [InflatonZeroShellNormComparisonCriterion](../../LQG/Phenomenology/InflatonZeroShellNormComparisonCriterion.lean) | 60 | current |  |  |
+| [InfraredConstraintBranch](../../LQG/Phenomenology/InfraredConstraintBranch.lean) | 44 | prior |  |  |
+| [KSInteriorInverseMassCounting](../../LQG/Phenomenology/KSInteriorInverseMassCounting.lean) | 40 | prior |  |  |
+| [KSInteriorMassGapAnalytic](../../LQG/Phenomenology/KSInteriorMassGapAnalytic.lean) | 42 | prior |  |  |
+| [KSInteriorMassShellCounting](../../LQG/Phenomenology/KSInteriorMassShellCounting.lean) | 47 | prior |  |  |
+| [KSQSDLorentzianExtremeCyclicChargeBridge](../../LQG/Phenomenology/KSQSDLorentzianExtremeCyclicChargeBridge.lean) | 53 | current |  |  |
+| [KSWEextremalScalarGrowthTower](../../LQG/Phenomenology/KSWEextremalScalarGrowthTower.lean) | 37 | prior |  |  |
+| [KSWEntropyReleaseShock](../../LQG/Phenomenology/KSWEntropyReleaseShock.lean) | 63 | prior |  |  |
+| [KSWExteriorInteriorTail](../../LQG/Phenomenology/KSWExteriorInteriorTail.lean) | 24 | prior |  |  |
+| [KSWFiniteDelayTransfer](../../LQG/Phenomenology/KSWFiniteDelayTransfer.lean) | 177 | prior |  |  |
+| [KSWInteriorScalarDelay](../../LQG/Phenomenology/KSWInteriorScalarDelay.lean) | 36 | prior |  |  |
+| [KSWNearExtremalHawkingSpherical](../../LQG/Phenomenology/KSWNearExtremalHawkingSpherical.lean) | 41 | prior |  |  |
+| [KSWNearExtremalScalarModeCount](../../LQG/Phenomenology/KSWNearExtremalScalarModeCount.lean) | 44 | prior |  |  |
+| [KSWNonminimalScalarThreshold](../../LQG/Phenomenology/KSWNonminimalScalarThreshold.lean) | 52 | prior |  |  |
+| [KSWOrderedFieldHardyBound](../../LQG/Phenomenology/KSWOrderedFieldHardyBound.lean) | 109 | prior |  |  |
+| [KSWStaticMaxwellTidalResponse](../../LQG/Phenomenology/KSWStaticMaxwellTidalResponse.lean) | 52 | prior |  |  |
+| [KSWStaticScalarTidalResponse](../../LQG/Phenomenology/KSWStaticScalarTidalResponse.lean) | 54 | prior |  |  |
+| [KSWTotalHawkingAngular](../../LQG/Phenomenology/KSWTotalHawkingAngular.lean) | 31 | prior |  |  |
+| [LQCConformalVacuumAnomaly](../../LQG/Phenomenology/LQCConformalVacuumAnomaly.lean) | 26 | prior |  |  |
+| [LQCCriticalGlobalLayerAbelObstruction](../../LQG/Phenomenology/LQCCriticalGlobalLayerAbelObstruction.lean) | 34 | current |  |  |
+| [LQCCriticalPhysicalMovingWallLayer](../../LQG/Phenomenology/LQCCriticalPhysicalMovingWallLayer.lean) | 57 | current |  |  |
+| [LQCCriticalWallFluxAndAbelTransfer](../../LQG/Phenomenology/LQCCriticalWallFluxAndAbelTransfer.lean) | 47 | current |  |  |
+| [LQCExponentialActualGeometricDensityLaw](../../LQG/Phenomenology/LQCExponentialActualGeometricDensityLaw.lean) | 60 | current |  |  |
+| [LQCExponentialActualMatterEnergyBalance](../../LQG/Phenomenology/LQCExponentialActualMatterEnergyBalance.lean) | 60 | current |  |  |
+| [LQCExponentialActualModeCoupling](../../LQG/Phenomenology/LQCExponentialActualModeCoupling.lean) | 106 | current |  |  |
+| [LQCExponentialAllChannelPhaseAveragedRigging](../../LQG/Phenomenology/LQCExponentialAllChannelPhaseAveragedRigging.lean) | 73 | current |  |  |
+| [LQCExponentialAllChannelRiggingInversion](../../LQG/Phenomenology/LQCExponentialAllChannelRiggingInversion.lean) | 60 | current |  |  |
+| [LQCExponentialAllOrderPhysicalHopCone](../../LQG/Phenomenology/LQCExponentialAllOrderPhysicalHopCone.lean) | 150 | current |  |  |
+| [LQCExponentialAnchorSpectralReduction](../../LQG/Phenomenology/LQCExponentialAnchorSpectralReduction.lean) | 70 | current |  |  |
+| [LQCExponentialCalibratedWholeBandRigging](../../LQG/Phenomenology/LQCExponentialCalibratedWholeBandRigging.lean) | 51 | current |  |  |
+| [LQCExponentialClockAnchorIndependence](../../LQG/Phenomenology/LQCExponentialClockAnchorIndependence.lean) | 44 | current |  |  |
+| [LQCExponentialClockJoiningAndControl](../../LQG/Phenomenology/LQCExponentialClockJoiningAndControl.lean) | 83 | current |  |  |
+| [LQCExponentialClockSidebandCoherence](../../LQG/Phenomenology/LQCExponentialClockSidebandCoherence.lean) | 55 | current |  |  |
+| [LQCExponentialClockSourceSpectralMatching](../../LQG/Phenomenology/LQCExponentialClockSourceSpectralMatching.lean) | 75 | current |  |  |
+| [LQCExponentialClockThresholdMomentHierarchy](../../LQG/Phenomenology/LQCExponentialClockThresholdMomentHierarchy.lean) | 67 | current |  |  |
+| [LQCExponentialCompleteCausalPhaseEnsemble](../../LQG/Phenomenology/LQCExponentialCompleteCausalPhaseEnsemble.lean) | 70 | current |  |  |
+| [LQCExponentialCoupledEndpointScattering](../../LQG/Phenomenology/LQCExponentialCoupledEndpointScattering.lean) | 61 | current |  |  |
+| [LQCExponentialCriticalApexMeasurement](../../LQG/Phenomenology/LQCExponentialCriticalApexMeasurement.lean) | 86 | current |  |  |
+| [LQCExponentialCriticalEscapeThreshold](../../LQG/Phenomenology/LQCExponentialCriticalEscapeThreshold.lean) | 101 | current |  |  |
+| [LQCExponentialCriticalSpectralWeight](../../LQG/Phenomenology/LQCExponentialCriticalSpectralWeight.lean) | 94 | current |  |  |
+| [LQCExponentialDensityHardEdgeScaling](../../LQG/Phenomenology/LQCExponentialDensityHardEdgeScaling.lean) | 60 | current |  |  |
+| [LQCExponentialDilationVolumeLaw](../../LQG/Phenomenology/LQCExponentialDilationVolumeLaw.lean) | 58 | current |  |  |
+| [LQCExponentialDirichletCutoffDomainSelection](../../LQG/Phenomenology/LQCExponentialDirichletCutoffDomainSelection.lean) | 71 | current |  |  |
+| [LQCExponentialDoubleScaleVolumeSidebands](../../LQG/Phenomenology/LQCExponentialDoubleScaleVolumeSidebands.lean) | 59 | current |  |  |
+| [LQCExponentialDyadicPhysicalWeights](../../LQG/Phenomenology/LQCExponentialDyadicPhysicalWeights.lean) | 113 | current |  |  |
+| [LQCExponentialDyadicRampEnergy](../../LQG/Phenomenology/LQCExponentialDyadicRampEnergy.lean) | 131 | current |  |  |
+| [LQCExponentialEllipticDensitySpectralMeasure](../../LQG/Phenomenology/LQCExponentialEllipticDensitySpectralMeasure.lean) | 71 | current |  |  |
+| [LQCExponentialEndpointDensityReadout](../../LQG/Phenomenology/LQCExponentialEndpointDensityReadout.lean) | 81 | current |  |  |
+| [LQCExponentialExactInstantaneousSpectrum](../../LQG/Phenomenology/LQCExponentialExactInstantaneousSpectrum.lean) | 74 | current |  |  |
+| [LQCExponentialExactPhysicalClockNode](../../LQG/Phenomenology/LQCExponentialExactPhysicalClockNode.lean) | 74 | current |  |  |
+| [LQCExponentialFiniteSharpDetectorVolumeDomain](../../LQG/Phenomenology/LQCExponentialFiniteSharpDetectorVolumeDomain.lean) | 46 | current |  |  |
+| [LQCExponentialFrozenSignTotalMixing](../../LQG/Phenomenology/LQCExponentialFrozenSignTotalMixing.lean) | 55 | current |  |  |
+| [LQCExponentialHardEdgePostselectedVolume](../../LQG/Phenomenology/LQCExponentialHardEdgePostselectedVolume.lean) | 35 | current |  |  |
+| [LQCExponentialInstantaneousPhysicalGap](../../LQG/Phenomenology/LQCExponentialInstantaneousPhysicalGap.lean) | 144 | current |  |  |
+| [LQCExponentialIntensityOnlyExtensionTomography](../../LQG/Phenomenology/LQCExponentialIntensityOnlyExtensionTomography.lean) | 62 | current |  |  |
+| [LQCExponentialInverseDensityGreenKernel](../../LQG/Phenomenology/LQCExponentialInverseDensityGreenKernel.lean) | 64 | current |  |  |
+| [LQCExponentialJointVolumeDensityExperiment](../../LQG/Phenomenology/LQCExponentialJointVolumeDensityExperiment.lean) | 62 | current |  |  |
+| [LQCExponentialLogRiggingAverage](../../LQG/Phenomenology/LQCExponentialLogRiggingAverage.lean) | 125 | current |  |  |
+| [LQCExponentialLogVolumeDetector](../../LQG/Phenomenology/LQCExponentialLogVolumeDetector.lean) | 131 | current |  |  |
+| [LQCExponentialLowestVolumeHarmonicSignal](../../LQG/Phenomenology/LQCExponentialLowestVolumeHarmonicSignal.lean) | 78 | current |  |  |
+| [LQCExponentialMatchedComplexClockDynamics](../../LQG/Phenomenology/LQCExponentialMatchedComplexClockDynamics.lean) | 53 | current |  |  |
+| [LQCExponentialMovingInverseDensityResponse](../../LQG/Phenomenology/LQCExponentialMovingInverseDensityResponse.lean) | 33 | current |  |  |
+| [LQCExponentialNoUniformLatePositionClock](../../LQG/Phenomenology/LQCExponentialNoUniformLatePositionClock.lean) | 53 | current |  |  |
+| [LQCExponentialNullPacketZeroResponse](../../LQG/Phenomenology/LQCExponentialNullPacketZeroResponse.lean) | 48 | current |  |  |
+| [LQCExponentialOnShellClockPacketSynthesis](../../LQG/Phenomenology/LQCExponentialOnShellClockPacketSynthesis.lean) | 54 | current |  |  |
+| [LQCExponentialOpticalModeNorm](../../LQG/Phenomenology/LQCExponentialOpticalModeNorm.lean) | 96 | current |  |  |
+| [LQCExponentialOptimalFiniteVolumeLeakage](../../LQG/Phenomenology/LQCExponentialOptimalFiniteVolumeLeakage.lean) | 72 | current |  |  |
+| [LQCExponentialOriginalGapWindow](../../LQG/Phenomenology/LQCExponentialOriginalGapWindow.lean) | 144 | current |  |  |
+| [LQCExponentialOriginalRayleighTest](../../LQG/Phenomenology/LQCExponentialOriginalRayleighTest.lean) | 165 | current |  |  |
+| [LQCExponentialPastScalarTransport](../../LQG/Phenomenology/LQCExponentialPastScalarTransport.lean) | 95 | current |  |  |
+| [LQCExponentialPhaseAveragedRawThreshold](../../LQG/Phenomenology/LQCExponentialPhaseAveragedRawThreshold.lean) | 50 | current |  |  |
+| [LQCExponentialPhysicalClockSliceClassification](../../LQG/Phenomenology/LQCExponentialPhysicalClockSliceClassification.lean) | 62 | current |  |  |
+| [LQCExponentialPhysicalPhaseConditionalLaw](../../LQG/Phenomenology/LQCExponentialPhysicalPhaseConditionalLaw.lean) | 58 | current |  |  |
+| [LQCExponentialPhysicalZeroGreenWard](../../LQG/Phenomenology/LQCExponentialPhysicalZeroGreenWard.lean) | 85 | current |  |  |
+| [LQCExponentialPositiveAbelContrast](../../LQG/Phenomenology/LQCExponentialPositiveAbelContrast.lean) | 47 | current |  |  |
+| [LQCExponentialPositiveClockBandDensity](../../LQG/Phenomenology/LQCExponentialPositiveClockBandDensity.lean) | 50 | current |  |  |
+| [LQCExponentialPositiveLogClock](../../LQG/Phenomenology/LQCExponentialPositiveLogClock.lean) | 44 | current |  |  |
+| [LQCExponentialRelationalFluxReflection](../../LQG/Phenomenology/LQCExponentialRelationalFluxReflection.lean) | 72 | current |  |  |
+| [LQCExponentialRightMaximalBoundaryPair](../../LQG/Phenomenology/LQCExponentialRightMaximalBoundaryPair.lean) | 77 | current |  |  |
+| [LQCExponentialScalarChirp](../../LQG/Phenomenology/LQCExponentialScalarChirp.lean) | 30 | prior |  |  |
+| [LQCExponentialShallowDilationPackets](../../LQG/Phenomenology/LQCExponentialShallowDilationPackets.lean) | 59 | current |  |  |
+| [LQCExponentialShallowFixedDomainLogThreshold](../../LQG/Phenomenology/LQCExponentialShallowFixedDomainLogThreshold.lean) | 62 | current |  |  |
+| [LQCExponentialShallowFixedDomainWaveSynthesis](../../LQG/Phenomenology/LQCExponentialShallowFixedDomainWaveSynthesis.lean) | 62 | current |  |  |
+| [LQCExponentialShallowLogWindowWaveRigging](../../LQG/Phenomenology/LQCExponentialShallowLogWindowWaveRigging.lean) | 48 | current |  |  |
+| [LQCExponentialShallowNarrowNegativeSpectralTower](../../LQG/Phenomenology/LQCExponentialShallowNarrowNegativeSpectralTower.lean) | 40 | current |  |  |
+| [LQCExponentialShallowOpticalEnergy](../../LQG/Phenomenology/LQCExponentialShallowOpticalEnergy.lean) | 54 | current |  |  |
+| [LQCExponentialShallowSignedTangentSpectrum](../../LQG/Phenomenology/LQCExponentialShallowSignedTangentSpectrum.lean) | 50 | current |  |  |
+| [LQCExponentialShallowSmoothWindowWaveTangent](../../LQG/Phenomenology/LQCExponentialShallowSmoothWindowWaveTangent.lean) | 43 | current |  |  |
+| [LQCExponentialShallowVolumeReadout](../../LQG/Phenomenology/LQCExponentialShallowVolumeReadout.lean) | 50 | current |  |  |
+| [LQCExponentialShallowWallReflection](../../LQG/Phenomenology/LQCExponentialShallowWallReflection.lean) | 50 | current |  |  |
+| [LQCExponentialSharpZeroRigging](../../LQG/Phenomenology/LQCExponentialSharpZeroRigging.lean) | 52 | current |  |  |
+| [LQCExponentialSignedCalibrationRigging](../../LQG/Phenomenology/LQCExponentialSignedCalibrationRigging.lean) | 59 | current |  |  |
+| [LQCExponentialSignedDiracObservableAlgebra](../../LQG/Phenomenology/LQCExponentialSignedDiracObservableAlgebra.lean) | 40 | current |  |  |
+| [LQCExponentialSignedOnShellSynthesis](../../LQG/Phenomenology/LQCExponentialSignedOnShellSynthesis.lean) | 52 | current |  |  |
+| [LQCExponentialSmallestDetectorPhysicalNorm](../../LQG/Phenomenology/LQCExponentialSmallestDetectorPhysicalNorm.lean) | 47 | current |  |  |
+| [LQCExponentialSmallestVolumeTomography](../../LQG/Phenomenology/LQCExponentialSmallestVolumeTomography.lean) | 97 | current |  |  |
+| [LQCExponentialSteepFixedDomainRawRigging](../../LQG/Phenomenology/LQCExponentialSteepFixedDomainRawRigging.lean) | 46 | current |  |  |
+| [LQCExponentialSteepFixedDomainWaveSynthesis](../../LQG/Phenomenology/LQCExponentialSteepFixedDomainWaveSynthesis.lean) | 48 | current |  |  |
+| [LQCExponentialSteepNullPhysicalWavefunctional](../../LQG/Phenomenology/LQCExponentialSteepNullPhysicalWavefunctional.lean) | 47 | current |  |  |
+| [LQCExponentialTrueScalarClockGenerator](../../LQG/Phenomenology/LQCExponentialTrueScalarClockGenerator.lean) | 70 | current |  |  |
+| [LQCExponentialTrueVolumeNeighborSidebands](../../LQG/Phenomenology/LQCExponentialTrueVolumeNeighborSidebands.lean) | 61 | current |  |  |
+| [LQCExponentialTwoSidedThresholdRigging](../../LQG/Phenomenology/LQCExponentialTwoSidedThresholdRigging.lean) | 41 | current |  |  |
+| [LQCExponentialUltraVolumeArcsine](../../LQG/Phenomenology/LQCExponentialUltraVolumeArcsine.lean) | 49 | current |  |  |
+| [LQCExponentialUnifiedCriticalRigging](../../LQG/Phenomenology/LQCExponentialUnifiedCriticalRigging.lean) | 85 | current |  |  |
+| [LQCExponentialUniformVolumeMomentTransport](../../LQG/Phenomenology/LQCExponentialUniformVolumeMomentTransport.lean) | 65 | current |  |  |
+| [LQCExponentialVolumeClockTomography](../../LQG/Phenomenology/LQCExponentialVolumeClockTomography.lean) | 64 | current |  |  |
+| [LQCExponentialVolumeLinkHardy](../../LQG/Phenomenology/LQCExponentialVolumeLinkHardy.lean) | 186 | current |  |  |
+| [LQCExponentialWeakClockObservability](../../LQG/Phenomenology/LQCExponentialWeakClockObservability.lean) | 60 | current |  |  |
+| [LQCExponentialWeakRightTrace](../../LQG/Phenomenology/LQCExponentialWeakRightTrace.lean) | 67 | current |  |  |
+| [LQCExponentialWeakZeroNoAtom](../../LQG/Phenomenology/LQCExponentialWeakZeroNoAtom.lean) | 68 | current |  |  |
+| [LQCFullNegativeExponentialConstraintDeficiency](../../LQG/Phenomenology/LQCFullNegativeExponentialConstraintDeficiency.lean) | 29 | prior |  |  |
+| [LQCHalfDensityPoleUVMitigation](../../LQG/Phenomenology/LQCHalfDensityPoleUVMitigation.lean) | 25 | prior |  |  |
+| [LQCMasslessOriginalDualHahnScattering](../../LQG/Phenomenology/LQCMasslessOriginalDualHahnScattering.lean) | 128 | current |  |  |
+| [LQCMasslessOriginalLogVolumeMoments](../../LQG/Phenomenology/LQCMasslessOriginalLogVolumeMoments.lean) | 61 | current |  |  |
+| [LQCMasslessOriginalPhysicalClockVolumeScattering](../../LQG/Phenomenology/LQCMasslessOriginalPhysicalClockVolumeScattering.lean) | 62 | current |  |  |
+| [LQCMasslessOriginalPositiveVolumeDomainClock](../../LQG/Phenomenology/LQCMasslessOriginalPositiveVolumeDomainClock.lean) | 49 | current |  |  |
+| [LQCMasslessOriginalUndensitizedMomentumZeroRigging](../../LQG/Phenomenology/LQCMasslessOriginalUndensitizedMomentumZeroRigging.lean) | 72 | current |  |  |
+| [LQCMasslessOriginalZeroMomentumThreshold](../../LQG/Phenomenology/LQCMasslessOriginalZeroMomentumThreshold.lean) | 63 | current |  |  |
+| [LQCMasslessProducedRadiation](../../LQG/Phenomenology/LQCMasslessProducedRadiation.lean) | 29 | prior |  |  |
+| [LQCNegativeExponentialConstraintExtensions](../../LQG/Phenomenology/LQCNegativeExponentialConstraintExtensions.lean) | 24 | prior |  |  |
+| [LQCNegativeExponentialMatterReality](../../LQG/Phenomenology/LQCNegativeExponentialMatterReality.lean) | 24 | prior |  |  |
+| [LQCNegativeExponentialRiggingCone](../../LQG/Phenomenology/LQCNegativeExponentialRiggingCone.lean) | 109 | current |  |  |
+| [LQCNegativeExponentialSoftRigging](../../LQG/Phenomenology/LQCNegativeExponentialSoftRigging.lean) | 81 | current |  |  |
+| [LQCPressurePoleSpectatorUV](../../LQG/Phenomenology/LQCPressurePoleSpectatorUV.lean) | 29 | prior |  |  |
+| [LQCRadiationScalarClockExtensionSpectrum](../../LQG/Phenomenology/LQCRadiationScalarClockExtensionSpectrum.lean) | 46 | prior |  |  |
+| [LQCRadiationScalarClockHorizon](../../LQG/Phenomenology/LQCRadiationScalarClockHorizon.lean) | 53 | prior |  |  |
+| [LQCRadiationScalarClockLimitCircle](../../LQG/Phenomenology/LQCRadiationScalarClockLimitCircle.lean) | 48 | prior |  |  |
+| [LQCSteepZeroFiniteVolumeReadout](../../LQG/Phenomenology/LQCSteepZeroFiniteVolumeReadout.lean) | 52 | current |  |  |
+| [LQGCriticalPressurePoleRecollapse](../../LQG/Phenomenology/LQGCriticalPressurePoleRecollapse.lean) | 28 | prior |  |  |
+| [MLQCBianchiCriticalMatterStability](../../LQG/Phenomenology/MLQCBianchiCriticalMatterStability.lean) | 39 | prior |  |  |
+| [MLQCBianchiCriticalTides](../../LQG/Phenomenology/MLQCBianchiCriticalTides.lean) | 49 | prior |  |  |
+| [MassiveBounceReducedSymplecticChart](../../LQG/Phenomenology/MassiveBounceReducedSymplecticChart.lean) | 60 | current |  |  |
+| [MassiveHybridJointHomogeneousDeficiency](../../LQG/Phenomenology/MassiveHybridJointHomogeneousDeficiency.lean) | 46 | current |  |  |
+| [MasslessTensorUltravioletStokes](../../LQG/Phenomenology/MasslessTensorUltravioletStokes.lean) | 33 | prior |  |  |
+| [MaxwellDualityTransfer](../../LQG/Phenomenology/MaxwellDualityTransfer.lean) | 119 | prior |  |  |
+| [ModestoCompactPriceTail](../../LQG/Phenomenology/ModestoCompactPriceTail.lean) | 65 | prior |  |  |
+| [ModestoDualHawkingBalance](../../LQG/Phenomenology/ModestoDualHawkingBalance.lean) | 56 | prior |  |  |
+| [ModestoInnerHorizonScalarTransfer](../../LQG/Phenomenology/ModestoInnerHorizonScalarTransfer.lean) | 51 | prior |  |  |
+| [ModestoScalarRunningLove](../../LQG/Phenomenology/ModestoScalarRunningLove.lean) | 75 | prior |  |  |
+| [ModestoSmallMassGreybody](../../LQG/Phenomenology/ModestoSmallMassGreybody.lean) | 64 | prior |  |  |
+| [ModifiedLQCExponentialChirpInterference](../../LQG/Phenomenology/ModifiedLQCExponentialChirpInterference.lean) | 24 | prior |  |  |
+| [ModifiedLQCPressurePoleCancellation](../../LQG/Phenomenology/ModifiedLQCPressurePoleCancellation.lean) | 33 | prior |  |  |
+| [OpenLQCPhysicalClockBoundary](../../LQG/Phenomenology/OpenLQCPhysicalClockBoundary.lean) | 44 | prior |  |  |
+| [OpenLQCPhysicalGaussianVolume](../../LQG/Phenomenology/OpenLQCPhysicalGaussianVolume.lean) | 36 | prior |  |  |
+| [OpenLQCPhysicalInfinityPhase](../../LQG/Phenomenology/OpenLQCPhysicalInfinityPhase.lean) | 42 | prior |  |  |
+| [PositiveFrequencyObstruction](../../LQG/Phenomenology/PositiveFrequencyObstruction.lean) | 91 | prior |  |  |
+| [ProperTimeDissipation](../../LQG/Phenomenology/ProperTimeDissipation.lean) | 72 | prior |  |  |
+| [QSDOriginalTExtremeAmplitude](../../LQG/Phenomenology/QSDOriginalTExtremeAmplitude.lean) | 144 | current |  |  |
+| [QuantumCriticalSpectrum](../../LQG/Phenomenology/QuantumCriticalSpectrum.lean) | 50 | prior |  |  |
+| [QuantumDensityAbel](../../LQG/Phenomenology/QuantumDensityAbel.lean) | 82 | prior |  |  |
+| [QuantumDensityAction](../../LQG/Phenomenology/QuantumDensityAction.lean) | 96 | prior |  |  |
+| [QuantumDensityBand](../../LQG/Phenomenology/QuantumDensityBand.lean) | 89 | prior |  |  |
+| [QuantumDensityBloch](../../LQG/Phenomenology/QuantumDensityBloch.lean) | 73 | prior |  |  |
+| [QuantumDensityBorelLaw](../../LQG/Phenomenology/QuantumDensityBorelLaw.lean) | 102 | prior |  |  |
+| [QuantumDensityBound](../../LQG/Phenomenology/QuantumDensityBound.lean) | 74 | prior |  |  |
+| [QuantumDensityBulkCDF](../../LQG/Phenomenology/QuantumDensityBulkCDF.lean) | 77 | prior |  |  |
+| [QuantumDensityBulkLaw](../../LQG/Phenomenology/QuantumDensityBulkLaw.lean) | 85 | prior |  |  |
+| [QuantumDensityBulkMoments](../../LQG/Phenomenology/QuantumDensityBulkMoments.lean) | 74 | prior |  |  |
+| [QuantumDensityComplexEdge](../../LQG/Phenomenology/QuantumDensityComplexEdge.lean) | 88 | prior |  |  |
+| [QuantumDensityContinuous](../../LQG/Phenomenology/QuantumDensityContinuous.lean) | 84 | prior |  |  |
+| [QuantumDensityCriticalRatio](../../LQG/Phenomenology/QuantumDensityCriticalRatio.lean) | 81 | prior |  |  |
+| [QuantumDensityCyclic](../../LQG/Phenomenology/QuantumDensityCyclic.lean) | 45 | prior |  |  |
+| [QuantumDensityEdgeResponse](../../LQG/Phenomenology/QuantumDensityEdgeResponse.lean) | 80 | prior |  |  |
+| [QuantumDensityEdges](../../LQG/Phenomenology/QuantumDensityEdges.lean) | 93 | prior |  |  |
+| [QuantumDensityEndpointPolys](../../LQG/Phenomenology/QuantumDensityEndpointPolys.lean) | 74 | prior |  |  |
+| [QuantumDensityEndpoints](../../LQG/Phenomenology/QuantumDensityEndpoints.lean) | 81 | prior |  |  |
+| [QuantumDensityExterior](../../LQG/Phenomenology/QuantumDensityExterior.lean) | 78 | prior |  |  |
+| [QuantumDensityFluxConservation](../../LQG/Phenomenology/QuantumDensityFluxConservation.lean) | 78 | prior |  |  |
+| [QuantumDensityFluxLaw](../../LQG/Phenomenology/QuantumDensityFluxLaw.lean) | 72 | prior |  |  |
+| [QuantumDensityHilbert](../../LQG/Phenomenology/QuantumDensityHilbert.lean) | 92 | prior |  |  |
+| [QuantumDensityHopping](../../LQG/Phenomenology/QuantumDensityHopping.lean) | 60 | prior |  |  |
+| [QuantumDensityInverseDomain](../../LQG/Phenomenology/QuantumDensityInverseDomain.lean) | 94 | prior |  |  |
+| [QuantumDensityInverseMoments](../../LQG/Phenomenology/QuantumDensityInverseMoments.lean) | 95 | prior |  |  |
+| [QuantumDensityJacobi](../../LQG/Phenomenology/QuantumDensityJacobi.lean) | 85 | prior |  |  |
+| [QuantumDensityJointLocalization](../../LQG/Phenomenology/QuantumDensityJointLocalization.lean) | 72 | prior |  |  |
+| [QuantumDensityJostAmplitude](../../LQG/Phenomenology/QuantumDensityJostAmplitude.lean) | 90 | prior |  |  |
+| [QuantumDensityJostNormalization](../../LQG/Phenomenology/QuantumDensityJostNormalization.lean) | 104 | prior |  |  |
+| [QuantumDensityLineShape](../../LQG/Phenomenology/QuantumDensityLineShape.lean) | 100 | prior |  |  |
+| [QuantumDensityMomentumCore](../../LQG/Phenomenology/QuantumDensityMomentumCore.lean) | 62 | prior |  |  |
+| [QuantumDensityMomentumLimit](../../LQG/Phenomenology/QuantumDensityMomentumLimit.lean) | 58 | prior |  |  |
+| [QuantumDensityNorm](../../LQG/Phenomenology/QuantumDensityNorm.lean) | 88 | prior |  |  |
+| [QuantumDensityNotch](../../LQG/Phenomenology/QuantumDensityNotch.lean) | 81 | prior |  |  |
+| [QuantumDensityOperator](../../LQG/Phenomenology/QuantumDensityOperator.lean) | 92 | prior |  |  |
+| [QuantumDensityPackets](../../LQG/Phenomenology/QuantumDensityPackets.lean) | 62 | prior |  |  |
+| [QuantumDensityPhaseAngle](../../LQG/Phenomenology/QuantumDensityPhaseAngle.lean) | 49 | prior |  |  |
+| [QuantumDensityPhysicalSheet](../../LQG/Phenomenology/QuantumDensityPhysicalSheet.lean) | 106 | prior |  |  |
+| [QuantumDensityPoisson](../../LQG/Phenomenology/QuantumDensityPoisson.lean) | 91 | prior |  |  |
+| [QuantumDensityPreparedMeasures](../../LQG/Phenomenology/QuantumDensityPreparedMeasures.lean) | 90 | prior |  |  |
+| [QuantumDensityResolvent](../../LQG/Phenomenology/QuantumDensityResolvent.lean) | 97 | prior |  |  |
+| [QuantumDensitySharpPacket](../../LQG/Phenomenology/QuantumDensitySharpPacket.lean) | 69 | prior |  |  |
+| [QuantumDensitySoftEdges](../../LQG/Phenomenology/QuantumDensitySoftEdges.lean) | 91 | prior |  |  |
+| [QuantumDensitySpectralMeasure](../../LQG/Phenomenology/QuantumDensitySpectralMeasure.lean) | 62 | prior |  |  |
+| [QuantumDensitySpectrumType](../../LQG/Phenomenology/QuantumDensitySpectrumType.lean) | 72 | prior |  |  |
+| [QuantumDensityStieltjesWindows](../../LQG/Phenomenology/QuantumDensityStieltjesWindows.lean) | 108 | prior |  |  |
+| [QuantumDensityThresholdMeasure](../../LQG/Phenomenology/QuantumDensityThresholdMeasure.lean) | 104 | prior |  |  |
+| [QuantumDensityThresholdSeries](../../LQG/Phenomenology/QuantumDensityThresholdSeries.lean) | 101 | prior |  |  |
+| [QuantumDensityToeplitz](../../LQG/Phenomenology/QuantumDensityToeplitz.lean) | 60 | prior |  |  |
+| [QuantumDensityToroidal](../../LQG/Phenomenology/QuantumDensityToroidal.lean) | 93 | prior |  |  |
+| [QuantumDensityTransfer](../../LQG/Phenomenology/QuantumDensityTransfer.lean) | 104 | prior |  |  |
+| [QuantumDensityVolumeInterference](../../LQG/Phenomenology/QuantumDensityVolumeInterference.lean) | 80 | prior |  |  |
+| [QuantumDensityVolumeLaw](../../LQG/Phenomenology/QuantumDensityVolumeLaw.lean) | 56 | prior |  |  |
+| [QuantumDensityVolumePolys](../../LQG/Phenomenology/QuantumDensityVolumePolys.lean) | 83 | prior |  |  |
+| [QuantumDensityVolumeWeighted](../../LQG/Phenomenology/QuantumDensityVolumeWeighted.lean) | 49 | prior |  |  |
+| [QuantumDensityWindows](../../LQG/Phenomenology/QuantumDensityWindows.lean) | 80 | prior |  |  |
+| [RadiationClockSectorCrossover](../../LQG/Phenomenology/RadiationClockSectorCrossover.lean) | 24 | prior |  |  |
+| [RadiationLQCBounceFluctuation](../../LQG/Phenomenology/RadiationLQCBounceFluctuation.lean) | 27 | prior |  |  |
+| [RadiationLQCClockVolumeScaling](../../LQG/Phenomenology/RadiationLQCClockVolumeScaling.lean) | 34 | prior |  |  |
+| [RadiationLQCFluxTransfer](../../LQG/Phenomenology/RadiationLQCFluxTransfer.lean) | 26 | prior |  |  |
+| [RadiationLQCHighFrequencyPhase](../../LQG/Phenomenology/RadiationLQCHighFrequencyPhase.lean) | 34 | prior |  |  |
+| [RadiationLQCSoftSiteDensity](../../LQG/Phenomenology/RadiationLQCSoftSiteDensity.lean) | 22 | prior |  |  |
+| [RadiationLQCThresholdMomentRepair](../../LQG/Phenomenology/RadiationLQCThresholdMomentRepair.lean) | 26 | prior |  |  |
+| [RadiationLQCVolumeMomentDomain](../../LQG/Phenomenology/RadiationLQCVolumeMomentDomain.lean) | 25 | prior |  |  |
+| [RadiationLQCWeylDensity](../../LQG/Phenomenology/RadiationLQCWeylDensity.lean) | 23 | prior |  |  |
+| [RadiationLQGSemiclassicalBounce](../../LQG/Phenomenology/RadiationLQGSemiclassicalBounce.lean) | 29 | prior |  |  |
+| [RotatingHorizonAbsolutePhase](../../LQG/Phenomenology/RotatingHorizonAbsolutePhase.lean) | 138 | prior |  |  |
+| [RotatingHorizonAllColorChernoff](../../LQG/Phenomenology/RotatingHorizonAllColorChernoff.lean) | 41 | prior |  |  |
+| [RotatingHorizonAllColorImages](../../LQG/Phenomenology/RotatingHorizonAllColorImages.lean) | 177 | prior |  |  |
+| [RotatingHorizonAllColorTail](../../LQG/Phenomenology/RotatingHorizonAllColorTail.lean) | 45 | prior |  |  |
+| [RotatingHorizonAllColorTilt](../../LQG/Phenomenology/RotatingHorizonAllColorTilt.lean) | 47 | prior |  |  |
+| [RotatingHorizonAngularTail](../../LQG/Phenomenology/RotatingHorizonAngularTail.lean) | 58 | prior |  |  |
+| [RotatingHorizonBathNegativityLaw](../../LQG/Phenomenology/RotatingHorizonBathNegativityLaw.lean) | 91 | prior |  |  |
+| [RotatingHorizonBulkCut](../../LQG/Phenomenology/RotatingHorizonBulkCut.lean) | 88 | prior |  |  |
+| [RotatingHorizonCapacityComposition](../../LQG/Phenomenology/RotatingHorizonCapacityComposition.lean) | 110 | prior |  |  |
+| [RotatingHorizonCapacityLimit](../../LQG/Phenomenology/RotatingHorizonCapacityLimit.lean) | 46 | prior |  |  |
+| [RotatingHorizonCentralWindow](../../LQG/Phenomenology/RotatingHorizonCentralWindow.lean) | 66 | prior |  |  |
+| [RotatingHorizonClippedEntropy](../../LQG/Phenomenology/RotatingHorizonClippedEntropy.lean) | 65 | prior |  |  |
+| [RotatingHorizonCoherentRecovery](../../LQG/Phenomenology/RotatingHorizonCoherentRecovery.lean) | 76 | prior |  |  |
+| [RotatingHorizonColdTilt](../../LQG/Phenomenology/RotatingHorizonColdTilt.lean) | 45 | prior |  |  |
+| [RotatingHorizonColouredBathCounterexample](../../LQG/Phenomenology/RotatingHorizonColouredBathCounterexample.lean) | 103 | prior |  |  |
+| [RotatingHorizonDiffusionLimit](../../LQG/Phenomenology/RotatingHorizonDiffusionLimit.lean) | 54 | prior |  |  |
+| [RotatingHorizonDiffusionPacket](../../LQG/Phenomenology/RotatingHorizonDiffusionPacket.lean) | 78 | prior |  |  |
+| [RotatingHorizonEntropy](../../LQG/Phenomenology/RotatingHorizonEntropy.lean) | 57 | prior |  |  |
+| [RotatingHorizonExtensivePenalty](../../LQG/Phenomenology/RotatingHorizonExtensivePenalty.lean) | 58 | prior |  |  |
+| [RotatingHorizonExtensivePhase](../../LQG/Phenomenology/RotatingHorizonExtensivePhase.lean) | 95 | prior |  |  |
+| [RotatingHorizonFiniteBathThreshold](../../LQG/Phenomenology/RotatingHorizonFiniteBathThreshold.lean) | 144 | prior |  |  |
+| [RotatingHorizonFixedSpin](../../LQG/Phenomenology/RotatingHorizonFixedSpin.lean) | 58 | prior |  |  |
+| [RotatingHorizonFrameReadout](../../LQG/Phenomenology/RotatingHorizonFrameReadout.lean) | 47 | prior |  |  |
+| [RotatingHorizonGaugeMixture](../../LQG/Phenomenology/RotatingHorizonGaugeMixture.lean) | 90 | prior |  |  |
+| [RotatingHorizonHaarRareEvent](../../LQG/Phenomenology/RotatingHorizonHaarRareEvent.lean) | 76 | prior |  |  |
+| [RotatingHorizonHeatPositivity](../../LQG/Phenomenology/RotatingHorizonHeatPositivity.lean) | 91 | prior |  |  |
+| [RotatingHorizonHeraldedEntanglement](../../LQG/Phenomenology/RotatingHorizonHeraldedEntanglement.lean) | 41 | prior |  |  |
+| [RotatingHorizonImageLimit](../../LQG/Phenomenology/RotatingHorizonImageLimit.lean) | 57 | prior |  |  |
+| [RotatingHorizonImages](../../LQG/Phenomenology/RotatingHorizonImages.lean) | 56 | prior |  |  |
+| [RotatingHorizonKinematicEdge](../../LQG/Phenomenology/RotatingHorizonKinematicEdge.lean) | 49 | prior |  |  |
+| [RotatingHorizonLevelWall](../../LQG/Phenomenology/RotatingHorizonLevelWall.lean) | 66 | prior |  |  |
+| [RotatingHorizonMacroscopicBracket](../../LQG/Phenomenology/RotatingHorizonMacroscopicBracket.lean) | 57 | prior |  |  |
+| [RotatingHorizonManyColourArea](../../LQG/Phenomenology/RotatingHorizonManyColourArea.lean) | 95 | prior |  |  |
+| [RotatingHorizonMesoscopic](../../LQG/Phenomenology/RotatingHorizonMesoscopic.lean) | 68 | prior |  |  |
+| [RotatingHorizonMinimumMultiplicity](../../LQG/Phenomenology/RotatingHorizonMinimumMultiplicity.lean) | 49 | prior |  |  |
+| [RotatingHorizonMultiplicity](../../LQG/Phenomenology/RotatingHorizonMultiplicity.lean) | 67 | prior |  |  |
+| [RotatingHorizonPolarizedBlocks](../../LQG/Phenomenology/RotatingHorizonPolarizedBlocks.lean) | 171 | prior |  |  |
+| [RotatingHorizonProjectedMeasurement](../../LQG/Phenomenology/RotatingHorizonProjectedMeasurement.lean) | 57 | prior |  |  |
+| [RotatingHorizonPunctureKernel](../../LQG/Phenomenology/RotatingHorizonPunctureKernel.lean) | 68 | prior |  |  |
+| [RotatingHorizonPureCapacityFront](../../LQG/Phenomenology/RotatingHorizonPureCapacityFront.lean) | 50 | prior |  |  |
+| [RotatingHorizonQuarterSpinRay](../../LQG/Phenomenology/RotatingHorizonQuarterSpinRay.lean) | 60 | prior |  |  |
+| [RotatingHorizonRelativeWeight](../../LQG/Phenomenology/RotatingHorizonRelativeWeight.lean) | 41 | prior |  |  |
+| [RotatingHorizonResolvedEntropy](../../LQG/Phenomenology/RotatingHorizonResolvedEntropy.lean) | 55 | prior |  |  |
+| [RotatingHorizonResolvedLower](../../LQG/Phenomenology/RotatingHorizonResolvedLower.lean) | 50 | prior |  |  |
+| [RotatingHorizonSelfDualResidue](../../LQG/Phenomenology/RotatingHorizonSelfDualResidue.lean) | 87 | prior |  |  |
+| [RotatingHorizonSeparatedReadout](../../LQG/Phenomenology/RotatingHorizonSeparatedReadout.lean) | 73 | prior |  |  |
+| [RotatingHorizonSharpArea](../../LQG/Phenomenology/RotatingHorizonSharpArea.lean) | 58 | prior |  |  |
+| [RotatingHorizonSignedRecoupling](../../LQG/Phenomenology/RotatingHorizonSignedRecoupling.lean) | 178 | prior |  |  |
+| [RotatingHorizonSingleReturn](../../LQG/Phenomenology/RotatingHorizonSingleReturn.lean) | 51 | prior |  |  |
+| [RotatingHorizonStirling](../../LQG/Phenomenology/RotatingHorizonStirling.lean) | 64 | prior |  |  |
+| [RotatingHorizonSubextensiveSlope](../../LQG/Phenomenology/RotatingHorizonSubextensiveSlope.lean) | 51 | prior |  |  |
+| [RotatingHorizonThermalArea](../../LQG/Phenomenology/RotatingHorizonThermalArea.lean) | 61 | prior |  |  |
+| [RotatingHorizonTiltSusceptibility](../../LQG/Phenomenology/RotatingHorizonTiltSusceptibility.lean) | 45 | prior |  |  |
+| [RotatingHorizonTrueMagneticVariance](../../LQG/Phenomenology/RotatingHorizonTrueMagneticVariance.lean) | 86 | prior |  |  |
+| [RotatingHorizonTwoBath](../../LQG/Phenomenology/RotatingHorizonTwoBath.lean) | 67 | prior |  |  |
+| [RotatingLQGCloudModeBifurcation](../../LQG/Phenomenology/RotatingLQGCloudModeBifurcation.lean) | 61 | prior |  |  |
+| [RotatingLQGFixedPolymerFirstLaw](../../LQG/Phenomenology/RotatingLQGFixedPolymerFirstLaw.lean) | 55 | prior |  |  |
+| [RotatingLQGSynchronizedScalarClouds](../../LQG/Phenomenology/RotatingLQGSynchronizedScalarClouds.lean) | 52 | prior |  |  |
+| [RotatingLQGWormholeErgoregion](../../LQG/Phenomenology/RotatingLQGWormholeErgoregion.lean) | 77 | prior |  |  |
+| [SLQCDressedAdaptiveCurvature](../../LQG/Phenomenology/SLQCDressedAdaptiveCurvature.lean) | 44 | prior |  |  |
+| [SLQCDressedAdaptiveGlobalBounce](../../LQG/Phenomenology/SLQCDressedAdaptiveGlobalBounce.lean) | 48 | prior |  |  |
+| [SLQCDressedAdaptiveInfrared](../../LQG/Phenomenology/SLQCDressedAdaptiveInfrared.lean) | 42 | prior |  |  |
+| [SLQCDressedAdaptiveRadiation](../../LQG/Phenomenology/SLQCDressedAdaptiveRadiation.lean) | 41 | prior |  |  |
+| [SLQCDressedAdaptiveRepair](../../LQG/Phenomenology/SLQCDressedAdaptiveRepair.lean) | 47 | prior |  |  |
+| [SLQCDressedCutoffTails](../../LQG/Phenomenology/SLQCDressedCutoffTails.lean) | 46 | prior |  |  |
+| [SLQCDressedCutoffTensorTransfer](../../LQG/Phenomenology/SLQCDressedCutoffTensorTransfer.lean) | 56 | prior |  |  |
+| [SLQCDressedFiniteCutoffFuture](../../LQG/Phenomenology/SLQCDressedFiniteCutoffFuture.lean) | 55 | prior |  |  |
+| [SLQCDressedProjectionFactorization](../../LQG/Phenomenology/SLQCDressedProjectionFactorization.lean) | 50 | prior |  |  |
+| [SchemeAGowdyBandVirialDynamics](../../LQG/Phenomenology/SchemeAGowdyBandVirialDynamics.lean) | 60 | current |  |  |
+| [SchemeAGowdyEigenstateVolumeMoments](../../LQG/Phenomenology/SchemeAGowdyEigenstateVolumeMoments.lean) | 49 | current |  |  |
+| [SchemeAGowdyFluxThresholdRigging](../../LQG/Phenomenology/SchemeAGowdyFluxThresholdRigging.lean) | 62 | current |  |  |
+| [SchemeAGowdyPhysicalAsymptoticDecoupling](../../LQG/Phenomenology/SchemeAGowdyPhysicalAsymptoticDecoupling.lean) | 51 | current |  |  |
+| [SchemeAGowdyPhysicalEnergyLocalization](../../LQG/Phenomenology/SchemeAGowdyPhysicalEnergyLocalization.lean) | 79 | current |  |  |
+| [SchemeAGowdyRelationalVolumeVelocity](../../LQG/Phenomenology/SchemeAGowdyRelationalVolumeVelocity.lean) | 73 | current |  |  |
+| [SchemeAGowdySmallTransverseZeroThreshold](../../LQG/Phenomenology/SchemeAGowdySmallTransverseZeroThreshold.lean) | 57 | current |  |  |
+| [SchemeAGowdyTransverseThresholdCompactness](../../LQG/Phenomenology/SchemeAGowdyTransverseThresholdCompactness.lean) | 36 | current |  |  |
+| [SchemeBGowdyCoupledLogTriadLimit](../../LQG/Phenomenology/SchemeBGowdyCoupledLogTriadLimit.lean) | 59 | current |  |  |
+| [SchemeBGowdyCoupledModeBessel](../../LQG/Phenomenology/SchemeBGowdyCoupledModeBessel.lean) | 63 | current |  |  |
+| [SchemeBGowdyCriticalClockEnergyLaw](../../LQG/Phenomenology/SchemeBGowdyCriticalClockEnergyLaw.lean) | 56 | current |  |  |
+| [SchemeBGowdyCriticalEndpointCanonicalAlgebra](../../LQG/Phenomenology/SchemeBGowdyCriticalEndpointCanonicalAlgebra.lean) | 49 | current |  |  |
+| [SchemeBGowdyExactDiscreteTriadMatter](../../LQG/Phenomenology/SchemeBGowdyExactDiscreteTriadMatter.lean) | 62 | current |  |  |
+| [SchemeBGowdyForwardInstability](../../LQG/Phenomenology/SchemeBGowdyForwardInstability.lean) | 42 | prior |  |  |
+| [SchemeBGowdyFullLorentzianSpectralChannel](../../LQG/Phenomenology/SchemeBGowdyFullLorentzianSpectralChannel.lean) | 65 | current |  |  |
+| [SchemeBGowdyFullVacuumSpectralChannel](../../LQG/Phenomenology/SchemeBGowdyFullVacuumSpectralChannel.lean) | 66 | current |  |  |
+| [SchemeBGowdyLogCharacterInternalGravity](../../LQG/Phenomenology/SchemeBGowdyLogCharacterInternalGravity.lean) | 48 | current |  |  |
+| [SchemeBGowdyMatrixFockClosure](../../LQG/Phenomenology/SchemeBGowdyMatrixFockClosure.lean) | 45 | prior |  |  |
+| [SchemeBGowdyPhysicalGeometryResponse](../../LQG/Phenomenology/SchemeBGowdyPhysicalGeometryResponse.lean) | 62 | current |  |  |
+| [SchemeBGowdySignCharacterFragmentation](../../LQG/Phenomenology/SchemeBGowdySignCharacterFragmentation.lean) | 44 | current |  |  |
+| [SchemeBPositiveSliceTransport](../../LQG/Phenomenology/SchemeBPositiveSliceTransport.lean) | 34 | prior |  |  |
+| [SchemeBVolumeClockKernel](../../LQG/Phenomenology/SchemeBVolumeClockKernel.lean) | 76 | prior |  |  |
+| [SelfDualClosedClockSemigroup](../../LQG/Phenomenology/SelfDualClosedClockSemigroup.lean) | 74 | prior |  |  |
+| [SelfDualClosedRealityClock](../../LQG/Phenomenology/SelfDualClosedRealityClock.lean) | 111 | prior |  |  |
+| [ShellDustAsymptotics](../../LQG/Phenomenology/ShellDustAsymptotics.lean) | 82 | prior |  |  |
+| [ShellDustClock](../../LQG/Phenomenology/ShellDustClock.lean) | 96 | prior |  |  |
+| [ShellDustConservation](../../LQG/Phenomenology/ShellDustConservation.lean) | 73 | prior |  |  |
+| [ShellDustDictionary](../../LQG/Phenomenology/ShellDustDictionary.lean) | 66 | prior |  |  |
+| [ShellDustExpansionHistory](../../LQG/Phenomenology/ShellDustExpansionHistory.lean) | 99 | prior |  |  |
+| [ShellDustFriedmann](../../LQG/Phenomenology/ShellDustFriedmann.lean) | 65 | prior |  |  |
+| [ShellDustSpeed](../../LQG/Phenomenology/ShellDustSpeed.lean) | 68 | prior |  |  |
+| [ShellJunction](../../LQG/Phenomenology/ShellJunction.lean) | 78 | prior |  |  |
+| [ShellOrientedBranches](../../LQG/Phenomenology/ShellOrientedBranches.lean) | 84 | prior |  |  |
+| [ShellThroatTrajectory](../../LQG/Phenomenology/ShellThroatTrajectory.lean) | 86 | prior |  |  |
+| [ShellTwoSidedRegularity](../../LQG/Phenomenology/ShellTwoSidedRegularity.lean) | 70 | prior |  |  |
+| [ShellVacuumOrientation](../../LQG/Phenomenology/ShellVacuumOrientation.lean) | 68 | prior |  |  |
+| [SolvableBounceHistories](../../LQG/Phenomenology/SolvableBounceHistories.lean) | 77 | prior |  |  |
+| [SolvableClockAllImpulse](../../LQG/Phenomenology/SolvableClockAllImpulse.lean) | 55 | prior |  |  |
+| [SolvableClockAllMomentum](../../LQG/Phenomenology/SolvableClockAllMomentum.lean) | 61 | prior |  |  |
+| [SolvableClockAllStateDilution](../../LQG/Phenomenology/SolvableClockAllStateDilution.lean) | 74 | prior |  |  |
+| [SolvableClockAllVolumes](../../LQG/Phenomenology/SolvableClockAllVolumes.lean) | 71 | prior |  |  |
+| [SolvableClockChiralTransfer](../../LQG/Phenomenology/SolvableClockChiralTransfer.lean) | 79 | prior |  |  |
+| [SolvableClockCoherentImpulse](../../LQG/Phenomenology/SolvableClockCoherentImpulse.lean) | 71 | prior |  |  |
+| [SolvableClockConstraintGraph](../../LQG/Phenomenology/SolvableClockConstraintGraph.lean) | 62 | prior |  |  |
+| [SolvableClockConstraintSelfAdjoint](../../LQG/Phenomenology/SolvableClockConstraintSelfAdjoint.lean) | 60 | prior |  |  |
+| [SolvableClockConstructed](../../LQG/Phenomenology/SolvableClockConstructed.lean) | 44 | prior |  |  |
+| [SolvableClockCosineModes](../../LQG/Phenomenology/SolvableClockCosineModes.lean) | 64 | prior |  |  |
+| [SolvableClockCosineProbe](../../LQG/Phenomenology/SolvableClockCosineProbe.lean) | 44 | prior |  |  |
+| [SolvableClockDensityCommutator](../../LQG/Phenomenology/SolvableClockDensityCommutator.lean) | 68 | prior |  |  |
+| [SolvableClockDensityPeak](../../LQG/Phenomenology/SolvableClockDensityPeak.lean) | 55 | prior |  |  |
+| [SolvableClockDensityScattering](../../LQG/Phenomenology/SolvableClockDensityScattering.lean) | 63 | prior |  |  |
+| [SolvableClockDirichletBound](../../LQG/Phenomenology/SolvableClockDirichletBound.lean) | 90 | prior |  |  |
+| [SolvableClockDirichletFlux](../../LQG/Phenomenology/SolvableClockDirichletFlux.lean) | 58 | prior |  |  |
+| [SolvableClockDoublePeak](../../LQG/Phenomenology/SolvableClockDoublePeak.lean) | 67 | prior |  |  |
+| [SolvableClockEnergyTransport](../../LQG/Phenomenology/SolvableClockEnergyTransport.lean) | 73 | prior |  |  |
+| [SolvableClockEqualTime](../../LQG/Phenomenology/SolvableClockEqualTime.lean) | 58 | prior |  |  |
+| [SolvableClockEvanescentVolume](../../LQG/Phenomenology/SolvableClockEvanescentVolume.lean) | 41 | prior |  |  |
+| [SolvableClockExactQuadrature](../../LQG/Phenomenology/SolvableClockExactQuadrature.lean) | 59 | prior |  |  |
+| [SolvableClockFifthScale](../../LQG/Phenomenology/SolvableClockFifthScale.lean) | 56 | prior |  |  |
+| [SolvableClockFilteredSpectral](../../LQG/Phenomenology/SolvableClockFilteredSpectral.lean) | 67 | prior |  |  |
+| [SolvableClockFilteredWave](../../LQG/Phenomenology/SolvableClockFilteredWave.lean) | 58 | prior |  |  |
+| [SolvableClockFiniteDetectors](../../LQG/Phenomenology/SolvableClockFiniteDetectors.lean) | 56 | prior |  |  |
+| [SolvableClockFirstHarmonic](../../LQG/Phenomenology/SolvableClockFirstHarmonic.lean) | 68 | prior |  |  |
+| [SolvableClockFirstSite](../../LQG/Phenomenology/SolvableClockFirstSite.lean) | 49 | prior |  |  |
+| [SolvableClockFoldedTransform](../../LQG/Phenomenology/SolvableClockFoldedTransform.lean) | 60 | prior |  |  |
+| [SolvableClockFourierSeparation](../../LQG/Phenomenology/SolvableClockFourierSeparation.lean) | 30 | prior |  |  |
+| [SolvableClockFrequencyGrid](../../LQG/Phenomenology/SolvableClockFrequencyGrid.lean) | 81 | prior |  |  |
+| [SolvableClockFrontChange](../../LQG/Phenomenology/SolvableClockFrontChange.lean) | 78 | prior |  |  |
+| [SolvableClockFrontMatching](../../LQG/Phenomenology/SolvableClockFrontMatching.lean) | 80 | prior |  |  |
+| [SolvableClockFrontQuantile](../../LQG/Phenomenology/SolvableClockFrontQuantile.lean) | 66 | prior |  |  |
+| [SolvableClockFullVolumeDomain](../../LQG/Phenomenology/SolvableClockFullVolumeDomain.lean) | 65 | prior |  |  |
+| [SolvableClockGeneratorFar](../../LQG/Phenomenology/SolvableClockGeneratorFar.lean) | 76 | prior |  |  |
+| [SolvableClockGeneratorWindow](../../LQG/Phenomenology/SolvableClockGeneratorWindow.lean) | 61 | prior |  |  |
+| [SolvableClockHadamardTail](../../LQG/Phenomenology/SolvableClockHadamardTail.lean) | 47 | prior |  |  |
+| [SolvableClockImpulseParseval](../../LQG/Phenomenology/SolvableClockImpulseParseval.lean) | 73 | prior |  |  |
+| [SolvableClockImpulseReadouts](../../LQG/Phenomenology/SolvableClockImpulseReadouts.lean) | 65 | prior |  |  |
+| [SolvableClockImpulseVector](../../LQG/Phenomenology/SolvableClockImpulseVector.lean) | 51 | prior |  |  |
+| [SolvableClockInnerWindow](../../LQG/Phenomenology/SolvableClockInnerWindow.lean) | 73 | prior |  |  |
+| [SolvableClockInverseMoment](../../LQG/Phenomenology/SolvableClockInverseMoment.lean) | 71 | prior |  |  |
+| [SolvableClockJacobiRange](../../LQG/Phenomenology/SolvableClockJacobiRange.lean) | 61 | prior |  |  |
+| [SolvableClockJacobiResolvent](../../LQG/Phenomenology/SolvableClockJacobiResolvent.lean) | 55 | prior |  |  |
+| [SolvableClockKGWeight](../../LQG/Phenomenology/SolvableClockKGWeight.lean) | 78 | prior |  |  |
+| [SolvableClockLaplace](../../LQG/Phenomenology/SolvableClockLaplace.lean) | 52 | prior |  |  |
+| [SolvableClockLargeTime](../../LQG/Phenomenology/SolvableClockLargeTime.lean) | 63 | prior |  |  |
+| [SolvableClockLogDomain](../../LQG/Phenomenology/SolvableClockLogDomain.lean) | 48 | — |  |  |
+| [SolvableClockLogMesh](../../LQG/Phenomenology/SolvableClockLogMesh.lean) | 73 | prior |  |  |
+| [SolvableClockLogMomentTest](../../LQG/Phenomenology/SolvableClockLogMomentTest.lean) | 65 | prior |  |  |
+| [SolvableClockMeshEstimate](../../LQG/Phenomenology/SolvableClockMeshEstimate.lean) | 76 | prior |  |  |
+| [SolvableClockMomentAnalytic](../../LQG/Phenomenology/SolvableClockMomentAnalytic.lean) | 68 | prior |  |  |
+| [SolvableClockMomentDomain](../../LQG/Phenomenology/SolvableClockMomentDomain.lean) | 73 | prior |  |  |
+| [SolvableClockMoments](../../LQG/Phenomenology/SolvableClockMoments.lean) | 89 | prior |  |  |
+| [SolvableClockNegativeRow](../../LQG/Phenomenology/SolvableClockNegativeRow.lean) | 75 | prior |  |  |
+| [SolvableClockNormalization](../../LQG/Phenomenology/SolvableClockNormalization.lean) | 47 | prior |  |  |
+| [SolvableClockOneSidedGenerator](../../LQG/Phenomenology/SolvableClockOneSidedGenerator.lean) | 67 | prior |  |  |
+| [SolvableClockPeakExtrema](../../LQG/Phenomenology/SolvableClockPeakExtrema.lean) | 52 | prior |  |  |
+| [SolvableClockPeakRange](../../LQG/Phenomenology/SolvableClockPeakRange.lean) | 61 | prior |  |  |
+| [SolvableClockPhaseDiscrimination](../../LQG/Phenomenology/SolvableClockPhaseDiscrimination.lean) | 60 | prior |  |  |
+| [SolvableClockPhysicalResolution](../../LQG/Phenomenology/SolvableClockPhysicalResolution.lean) | 51 | prior |  |  |
+| [SolvableClockPoissonMultiplier](../../LQG/Phenomenology/SolvableClockPoissonMultiplier.lean) | 68 | prior |  |  |
+| [SolvableClockPolynomialFilter](../../LQG/Phenomenology/SolvableClockPolynomialFilter.lean) | 72 | prior |  |  |
+| [SolvableClockProbeClosure](../../LQG/Phenomenology/SolvableClockProbeClosure.lean) | 45 | prior |  |  |
+| [SolvableClockPropagationFront](../../LQG/Phenomenology/SolvableClockPropagationFront.lean) | 48 | prior |  |  |
+| [SolvableClockPulseBounds](../../LQG/Phenomenology/SolvableClockPulseBounds.lean) | 62 | prior |  |  |
+| [SolvableClockPulseLogDomain](../../LQG/Phenomenology/SolvableClockPulseLogDomain.lean) | 45 | prior |  |  |
+| [SolvableClockPulseProbability](../../LQG/Phenomenology/SolvableClockPulseProbability.lean) | 55 | prior |  |  |
+| [SolvableClockRadialTransfer](../../LQG/Phenomenology/SolvableClockRadialTransfer.lean) | 41 | prior |  |  |
+| [SolvableClockRapidJet](../../LQG/Phenomenology/SolvableClockRapidJet.lean) | 52 | prior |  |  |
+| [SolvableClockReturnSeries](../../LQG/Phenomenology/SolvableClockReturnSeries.lean) | 77 | prior |  |  |
+| [SolvableClockSeparatedStates](../../LQG/Phenomenology/SolvableClockSeparatedStates.lean) | 58 | prior |  |  |
+| [SolvableClockSineInversion](../../LQG/Phenomenology/SolvableClockSineInversion.lean) | 63 | prior |  |  |
+| [SolvableClockSinePropagation](../../LQG/Phenomenology/SolvableClockSinePropagation.lean) | 60 | prior |  |  |
+| [SolvableClockSpatialBornTail](../../LQG/Phenomenology/SolvableClockSpatialBornTail.lean) | 82 | prior |  |  |
+| [SolvableClockSpatialError](../../LQG/Phenomenology/SolvableClockSpatialError.lean) | 87 | prior |  |  |
+| [SolvableClockSpatialSurvival](../../LQG/Phenomenology/SolvableClockSpatialSurvival.lean) | 60 | prior |  |  |
+| [SolvableClockSpectralMultiplier](../../LQG/Phenomenology/SolvableClockSpectralMultiplier.lean) | 44 | prior |  |  |
+| [SolvableClockStripEstimate](../../LQG/Phenomenology/SolvableClockStripEstimate.lean) | 90 | prior |  |  |
+| [SolvableClockStrongTime](../../LQG/Phenomenology/SolvableClockStrongTime.lean) | 62 | prior |  |  |
+| [SolvableClockSubleadingKernel](../../LQG/Phenomenology/SolvableClockSubleadingKernel.lean) | 68 | prior |  |  |
+| [SolvableClockSymmetricPoles](../../LQG/Phenomenology/SolvableClockSymmetricPoles.lean) | 63 | prior |  |  |
+| [SolvableClockTailSum](../../LQG/Phenomenology/SolvableClockTailSum.lean) | 60 | prior |  |  |
+| [SolvableClockThresholdOrders](../../LQG/Phenomenology/SolvableClockThresholdOrders.lean) | 50 | prior |  |  |
+| [SolvableClockTransition](../../LQG/Phenomenology/SolvableClockTransition.lean) | 69 | prior |  |  |
+| [SolvableClockTwinSymmetry](../../LQG/Phenomenology/SolvableClockTwinSymmetry.lean) | 38 | prior |  |  |
+| [SolvableClockTwoTimeDomain](../../LQG/Phenomenology/SolvableClockTwoTimeDomain.lean) | 83 | prior |  |  |
+| [SolvableClockTwoVolume](../../LQG/Phenomenology/SolvableClockTwoVolume.lean) | 66 | prior |  |  |
+| [SolvableClockVolumeCompleteness](../../LQG/Phenomenology/SolvableClockVolumeCompleteness.lean) | 39 | prior |  |  |
+| [SolvableClockVolumeCore](../../LQG/Phenomenology/SolvableClockVolumeCore.lean) | 78 | prior |  |  |
+| [SolvableClockVolumeFront](../../LQG/Phenomenology/SolvableClockVolumeFront.lean) | 55 | prior |  |  |
+| [SolvableClockWDWBallisticReadout](../../LQG/Phenomenology/SolvableClockWDWBallisticReadout.lean) | 75 | prior |  |  |
+| [SolvableClockWDWCellIsometry](../../LQG/Phenomenology/SolvableClockWDWCellIsometry.lean) | 73 | prior |  |  |
+| [SolvableClockWDWCharacteristic](../../LQG/Phenomenology/SolvableClockWDWCharacteristic.lean) | 69 | prior |  |  |
+| [SolvableClockWDWClockIntertwiner](../../LQG/Phenomenology/SolvableClockWDWClockIntertwiner.lean) | 44 | — |  |  |
+| [SolvableClockWDWCoherentLimit](../../LQG/Phenomenology/SolvableClockWDWCoherentLimit.lean) | 65 | — |  |  |
+| [SolvableClockWDWCoherentRays](../../LQG/Phenomenology/SolvableClockWDWCoherentRays.lean) | 71 | prior |  |  |
+| [SolvableClockWDWConservedFlux](../../LQG/Phenomenology/SolvableClockWDWConservedFlux.lean) | 67 | prior |  |  |
+| [SolvableClockWDWCosmicRecall](../../LQG/Phenomenology/SolvableClockWDWCosmicRecall.lean) | 67 | prior |  |  |
+| [SolvableClockWDWDenseDetectors](../../LQG/Phenomenology/SolvableClockWDWDenseDetectors.lean) | 64 | prior |  |  |
+| [SolvableClockWDWDetectorCells](../../LQG/Phenomenology/SolvableClockWDWDetectorCells.lean) | 64 | prior |  |  |
+| [SolvableClockWDWDispersiveKernel](../../LQG/Phenomenology/SolvableClockWDWDispersiveKernel.lean) | 54 | prior |  |  |
+| [SolvableClockWDWEulerPhase](../../LQG/Phenomenology/SolvableClockWDWEulerPhase.lean) | 80 | prior |  |  |
+| [SolvableClockWDWEulerProduct](../../LQG/Phenomenology/SolvableClockWDWEulerProduct.lean) | 86 | prior |  |  |
+| [SolvableClockWDWFiniteBands](../../LQG/Phenomenology/SolvableClockWDWFiniteBands.lean) | 72 | prior |  |  |
+| [SolvableClockWDWFiniteRate](../../LQG/Phenomenology/SolvableClockWDWFiniteRate.lean) | 71 | prior |  |  |
+| [SolvableClockWDWFlux](../../LQG/Phenomenology/SolvableClockWDWFlux.lean) | 59 | prior |  |  |
+| [SolvableClockWDWFluxPlancherel](../../LQG/Phenomenology/SolvableClockWDWFluxPlancherel.lean) | 46 | prior |  |  |
+| [SolvableClockWDWLatticeRows](../../LQG/Phenomenology/SolvableClockWDWLatticeRows.lean) | 60 | prior |  |  |
+| [SolvableClockWDWMeasuredSpread](../../LQG/Phenomenology/SolvableClockWDWMeasuredSpread.lean) | 53 | prior |  |  |
+| [SolvableClockWDWPacketDomain](../../LQG/Phenomenology/SolvableClockWDWPacketDomain.lean) | 89 | prior |  |  |
+| [SolvableClockWDWPacketSampling](../../LQG/Phenomenology/SolvableClockWDWPacketSampling.lean) | 74 | prior |  |  |
+| [SolvableClockWDWPhaseCurvature](../../LQG/Phenomenology/SolvableClockWDWPhaseCurvature.lean) | 79 | prior |  |  |
+| [SolvableClockWDWPreparedPacket](../../LQG/Phenomenology/SolvableClockWDWPreparedPacket.lean) | 81 | prior |  |  |
+| [SolvableClockWDWPreparedReadout](../../LQG/Phenomenology/SolvableClockWDWPreparedReadout.lean) | 71 | prior |  |  |
+| [SolvableClockWDWQuantileError](../../LQG/Phenomenology/SolvableClockWDWQuantileError.lean) | 70 | prior |  |  |
+| [SolvableClockWDWRadialCorrection](../../LQG/Phenomenology/SolvableClockWDWRadialCorrection.lean) | 67 | prior |  |  |
+| [SolvableClockWDWRadiationTightness](../../LQG/Phenomenology/SolvableClockWDWRadiationTightness.lean) | 63 | prior |  |  |
+| [SolvableClockWDWReadout](../../LQG/Phenomenology/SolvableClockWDWReadout.lean) | 47 | prior |  |  |
+| [SolvableClockWDWRelativeReadout](../../LQG/Phenomenology/SolvableClockWDWRelativeReadout.lean) | 44 | prior |  |  |
+| [SolvableClockWDWScatteringOperator](../../LQG/Phenomenology/SolvableClockWDWScatteringOperator.lean) | 48 | prior |  |  |
+| [SolvableClockWDWSharpBenchmark](../../LQG/Phenomenology/SolvableClockWDWSharpBenchmark.lean) | 61 | prior |  |  |
+| [SolvableClockWDWSharpDetector](../../LQG/Phenomenology/SolvableClockWDWSharpDetector.lean) | 95 | prior |  |  |
+| [SolvableClockWDWSiteProjection](../../LQG/Phenomenology/SolvableClockWDWSiteProjection.lean) | 50 | prior |  |  |
+| [SolvableClockWDWStandingWave](../../LQG/Phenomenology/SolvableClockWDWStandingWave.lean) | 62 | prior |  |  |
+| [SolvableClockWDWStrongSampling](../../LQG/Phenomenology/SolvableClockWDWStrongSampling.lean) | 53 | prior |  |  |
+| [SolvableClockWDWSubleadingPhase](../../LQG/Phenomenology/SolvableClockWDWSubleadingPhase.lean) | 69 | prior |  |  |
+| [SolvableClockWDWTravelingPackets](../../LQG/Phenomenology/SolvableClockWDWTravelingPackets.lean) | 70 | prior |  |  |
+| [SolvableClockWDWVelocity](../../LQG/Phenomenology/SolvableClockWDWVelocity.lean) | 40 | prior |  |  |
+| [SolvableClockWDWWaveOperators](../../LQG/Phenomenology/SolvableClockWDWWaveOperators.lean) | 61 | — |  |  |
+| [SolvableClockWeightedFront](../../LQG/Phenomenology/SolvableClockWeightedFront.lean) | 59 | prior |  |  |
+| [SolvableClockWeightedModes](../../LQG/Phenomenology/SolvableClockWeightedModes.lean) | 51 | prior |  |  |
+| [SolvableClockWeightedTail](../../LQG/Phenomenology/SolvableClockWeightedTail.lean) | 72 | prior |  |  |
+| [SolvableLQCVolume](../../LQG/Phenomenology/SolvableLQCVolume.lean) | 143 | prior |  |  |
+| [SolvableLatticeFourier](../../LQG/Phenomenology/SolvableLatticeFourier.lean) | 98 | prior |  |  |
+| [SolvableQuantumConstraint](../../LQG/Phenomenology/SolvableQuantumConstraint.lean) | 104 | prior |  |  |
+| [SolvableSmallVolumeProbability](../../LQG/Phenomenology/SolvableSmallVolumeProbability.lean) | 116 | prior |  |  |
+| [SolvableSpectralClock](../../LQG/Phenomenology/SolvableSpectralClock.lean) | 124 | prior |  |  |
+| [SpectralWindowDominance](../../LQG/Phenomenology/SpectralWindowDominance.lean) | 47 | prior |  |  |
+| [StandardBianchiAveragedNullConvergence](../../LQG/Phenomenology/StandardBianchiAveragedNullConvergence.lean) | 44 | prior |  |  |
+| [StandardBianchiMaxwellScattering](../../LQG/Phenomenology/StandardBianchiMaxwellScattering.lean) | 77 | prior |  |  |
+| [StandardBianchiPolarizationHolonomy](../../LQG/Phenomenology/StandardBianchiPolarizationHolonomy.lean) | 73 | prior |  |  |
+| [StandardLQCCyclicPerturbationFloquet](../../LQG/Phenomenology/StandardLQCCyclicPerturbationFloquet.lean) | 61 | prior |  |  |
+| [StandardLQCCyclicSingularFloquet](../../LQG/Phenomenology/StandardLQCCyclicSingularFloquet.lean) | 45 | prior |  |  |
+| [TetraVolumePairEntanglement](../../LQG/Phenomenology/TetraVolumePairEntanglement.lean) | 40 | prior |  |  |
+| [ThiemannActualDensity](../../LQG/Phenomenology/ThiemannActualDensity.lean) | 110 | prior |  |  |
+| [ThiemannAllAngleEllipticTransmute](../../LQG/Phenomenology/ThiemannAllAngleEllipticTransmute.lean) | 45 | prior |  |  |
+| [ThiemannAllExtensionBinding](../../LQG/Phenomenology/ThiemannAllExtensionBinding.lean) | 42 | prior |  |  |
+| [ThiemannAllExtensionDensity](../../LQG/Phenomenology/ThiemannAllExtensionDensity.lean) | 64 | prior |  |  |
+| [ThiemannAllExtensionSpectralCut](../../LQG/Phenomenology/ThiemannAllExtensionSpectralCut.lean) | 72 | prior |  |  |
+| [ThiemannAllSiteSignKernels](../../LQG/Phenomenology/ThiemannAllSiteSignKernels.lean) | 89 | prior |  |  |
+| [ThiemannArbitraryMomentPreparation](../../LQG/Phenomenology/ThiemannArbitraryMomentPreparation.lean) | 64 | prior |  |  |
+| [ThiemannBandLimitedDensity](../../LQG/Phenomenology/ThiemannBandLimitedDensity.lean) | 31 | prior |  |  |
+| [ThiemannBandTransferTail](../../LQG/Phenomenology/ThiemannBandTransferTail.lean) | 90 | prior |  |  |
+| [ThiemannBandVisibility](../../LQG/Phenomenology/ThiemannBandVisibility.lean) | 101 | prior |  |  |
+| [ThiemannBenchmarkNoAtoms](../../LQG/Phenomenology/ThiemannBenchmarkNoAtoms.lean) | 65 | prior |  |  |
+| [ThiemannBounceFluctuation](../../LQG/Phenomenology/ThiemannBounceFluctuation.lean) | 66 | prior |  |  |
+| [ThiemannBoundClockDensity](../../LQG/Phenomenology/ThiemannBoundClockDensity.lean) | 42 | prior |  |  |
+| [ThiemannBoundDensityClock](../../LQG/Phenomenology/ThiemannBoundDensityClock.lean) | 25 | prior |  |  |
+| [ThiemannBoundDensityVolume](../../LQG/Phenomenology/ThiemannBoundDensityVolume.lean) | 27 | prior |  |  |
+| [ThiemannBoundTower](../../LQG/Phenomenology/ThiemannBoundTower.lean) | 118 | prior |  |  |
+| [ThiemannBroadWallReadout](../../LQG/Phenomenology/ThiemannBroadWallReadout.lean) | 57 | prior |  |  |
+| [ThiemannCauchyVolumeFront](../../LQG/Phenomenology/ThiemannCauchyVolumeFront.lean) | 58 | prior |  |  |
+| [ThiemannClockDensityBackaction](../../LQG/Phenomenology/ThiemannClockDensityBackaction.lean) | 30 | prior |  |  |
+| [ThiemannClockDensityScattering](../../LQG/Phenomenology/ThiemannClockDensityScattering.lean) | 28 | prior |  |  |
+| [ThiemannClockDetectorIslands](../../LQG/Phenomenology/ThiemannClockDetectorIslands.lean) | 27 | prior |  |  |
+| [ThiemannClockFarVolumeTail](../../LQG/Phenomenology/ThiemannClockFarVolumeTail.lean) | 68 | prior |  |  |
+| [ThiemannClockPhaseReadout](../../LQG/Phenomenology/ThiemannClockPhaseReadout.lean) | 18 | prior |  |  |
+| [ThiemannCompactJacobiGram](../../LQG/Phenomenology/ThiemannCompactJacobiGram.lean) | 225 | prior |  |  |
+| [ThiemannContinuumTransfer](../../LQG/Phenomenology/ThiemannContinuumTransfer.lean) | 41 | prior |  |  |
+| [ThiemannDelayAlgebra](../../LQG/Phenomenology/ThiemannDelayAlgebra.lean) | 79 | prior |  |  |
+| [ThiemannDensityForbiddenTrace](../../LQG/Phenomenology/ThiemannDensityForbiddenTrace.lean) | 109 | prior |  |  |
+| [ThiemannDensityOrderingTransfer](../../LQG/Phenomenology/ThiemannDensityOrderingTransfer.lean) | 68 | prior |  |  |
+| [ThiemannDensityTailSum](../../LQG/Phenomenology/ThiemannDensityTailSum.lean) | 68 | prior |  |  |
+| [ThiemannDetectorAllStates](../../LQG/Phenomenology/ThiemannDetectorAllStates.lean) | 69 | — |  |  |
+| [ThiemannDetectorAngularChart](../../LQG/Phenomenology/ThiemannDetectorAngularChart.lean) | 70 | — |  |  |
+| [ThiemannDetectorInnerRows](../../LQG/Phenomenology/ThiemannDetectorInnerRows.lean) | 77 | — |  |  |
+| [ThiemannDetectorJacobian](../../LQG/Phenomenology/ThiemannDetectorJacobian.lean) | 85 | — |  |  |
+| [ThiemannDetectorLowPass](../../LQG/Phenomenology/ThiemannDetectorLowPass.lean) | 79 | — |  |  |
+| [ThiemannDetectorOuterRows](../../LQG/Phenomenology/ThiemannDetectorOuterRows.lean) | 71 | — |  |  |
+| [ThiemannDetectorResidence](../../LQG/Phenomenology/ThiemannDetectorResidence.lean) | 105 | — |  |  |
+| [ThiemannDetectorSpectralRow](../../LQG/Phenomenology/ThiemannDetectorSpectralRow.lean) | 77 | — |  |  |
+| [ThiemannDirectionalRates](../../LQG/Phenomenology/ThiemannDirectionalRates.lean) | 143 | prior |  |  |
+| [ThiemannDoubleCorner](../../LQG/Phenomenology/ThiemannDoubleCorner.lean) | 19 | prior |  |  |
+| [ThiemannDurationDetector](../../LQG/Phenomenology/ThiemannDurationDetector.lean) | 42 | prior |  |  |
+| [ThiemannEllipticDensity](../../LQG/Phenomenology/ThiemannEllipticDensity.lean) | 74 | prior |  |  |
+| [ThiemannEmbeddedPhysicalClock](../../LQG/Phenomenology/ThiemannEmbeddedPhysicalClock.lean) | 52 | prior |  |  |
+| [ThiemannExactDensityColumn](../../LQG/Phenomenology/ThiemannExactDensityColumn.lean) | 225 | prior |  |  |
+| [ThiemannExtensionClockSojourn](../../LQG/Phenomenology/ThiemannExtensionClockSojourn.lean) | 73 | prior |  |  |
+| [ThiemannExtensionCriticalBinding](../../LQG/Phenomenology/ThiemannExtensionCriticalBinding.lean) | 28 | prior |  |  |
+| [ThiemannExtensionJacobiProjectors](../../LQG/Phenomenology/ThiemannExtensionJacobiProjectors.lean) | 79 | prior |  |  |
+| [ThiemannExtensionPrincipalAngles](../../LQG/Phenomenology/ThiemannExtensionPrincipalAngles.lean) | 77 | prior |  |  |
+| [ThiemannExtensionTransfer](../../LQG/Phenomenology/ThiemannExtensionTransfer.lean) | 47 | prior |  |  |
+| [ThiemannFiniteGammaTilt](../../LQG/Phenomenology/ThiemannFiniteGammaTilt.lean) | 42 | prior |  |  |
+| [ThiemannFiniteLocalization](../../LQG/Phenomenology/ThiemannFiniteLocalization.lean) | 76 | prior |  |  |
+| [ThiemannFiniteProbeTransform](../../LQG/Phenomenology/ThiemannFiniteProbeTransform.lean) | 97 | prior |  |  |
+| [ThiemannFirstSiteClock](../../LQG/Phenomenology/ThiemannFirstSiteClock.lean) | 66 | prior |  |  |
+| [ThiemannFirstSiteResidue](../../LQG/Phenomenology/ThiemannFirstSiteResidue.lean) | 129 | prior |  |  |
+| [ThiemannFixedExtension](../../LQG/Phenomenology/ThiemannFixedExtension.lean) | 58 | prior |  |  |
+| [ThiemannGenericDensityBand](../../LQG/Phenomenology/ThiemannGenericDensityBand.lean) | 25 | prior |  |  |
+| [ThiemannGenericDensityChannels](../../LQG/Phenomenology/ThiemannGenericDensityChannels.lean) | 31 | prior |  |  |
+| [ThiemannGenericOffsetChannels](../../LQG/Phenomenology/ThiemannGenericOffsetChannels.lean) | 55 | prior |  |  |
+| [ThiemannHalfOffsetAffineCap](../../LQG/Phenomenology/ThiemannHalfOffsetAffineCap.lean) | 42 | prior |  |  |
+| [ThiemannHalfOffsetCap](../../LQG/Phenomenology/ThiemannHalfOffsetCap.lean) | 39 | prior |  |  |
+| [ThiemannHalfOffsetScalar](../../LQG/Phenomenology/ThiemannHalfOffsetScalar.lean) | 34 | prior |  |  |
+| [ThiemannHankelBesselMoments](../../LQG/Phenomenology/ThiemannHankelBesselMoments.lean) | 168 | prior |  |  |
+| [ThiemannHorizontalDensitySpectrum](../../LQG/Phenomenology/ThiemannHorizontalDensitySpectrum.lean) | 77 | prior |  |  |
+| [ThiemannIntrinsicVolumeNoise](../../LQG/Phenomenology/ThiemannIntrinsicVolumeNoise.lean) | 44 | prior |  |  |
+| [ThiemannIsotropic](../../LQG/Phenomenology/ThiemannIsotropic.lean) | 145 | prior |  |  |
+| [ThiemannJointEffectSupport](../../LQG/Phenomenology/ThiemannJointEffectSupport.lean) | 74 | prior |  |  |
+| [ThiemannLocalFriedmann](../../LQG/Phenomenology/ThiemannLocalFriedmann.lean) | 95 | prior |  |  |
+| [ThiemannMirrorClock](../../LQG/Phenomenology/ThiemannMirrorClock.lean) | 36 | prior |  |  |
+| [ThiemannMismatchClock](../../LQG/Phenomenology/ThiemannMismatchClock.lean) | 58 | prior |  |  |
+| [ThiemannMixedProbeClosure](../../LQG/Phenomenology/ThiemannMixedProbeClosure.lean) | 80 | prior |  |  |
+| [ThiemannMulticlockVolumeCapacity](../../LQG/Phenomenology/ThiemannMulticlockVolumeCapacity.lean) | 74 | prior |  |  |
+| [ThiemannOpenSoftLine](../../LQG/Phenomenology/ThiemannOpenSoftLine.lean) | 40 | prior |  |  |
+| [ThiemannOriginalCauchyKernel](../../LQG/Phenomenology/ThiemannOriginalCauchyKernel.lean) | 65 | prior |  |  |
+| [ThiemannOriginalLaguerrePairing](../../LQG/Phenomenology/ThiemannOriginalLaguerrePairing.lean) | 183 | prior |  |  |
+| [ThiemannOriginalSmallVolume](../../LQG/Phenomenology/ThiemannOriginalSmallVolume.lean) | 83 | prior |  |  |
+| [ThiemannPhaseCurrentMeasure](../../LQG/Phenomenology/ThiemannPhaseCurrentMeasure.lean) | 102 | — |  |  |
+| [ThiemannPhysicalAtomReadout](../../LQG/Phenomenology/ThiemannPhysicalAtomReadout.lean) | 37 | prior |  |  |
+| [ThiemannPhysicalClockHankel](../../LQG/Phenomenology/ThiemannPhysicalClockHankel.lean) | 81 | prior |  |  |
+| [ThiemannPhysicalDensityMourre](../../LQG/Phenomenology/ThiemannPhysicalDensityMourre.lean) | 60 | prior |  |  |
+| [ThiemannPhysicalDensityPortCalibration](../../LQG/Phenomenology/ThiemannPhysicalDensityPortCalibration.lean) | 41 | prior |  |  |
+| [ThiemannPhysicalGammaCertificate](../../LQG/Phenomenology/ThiemannPhysicalGammaCertificate.lean) | 128 | prior |  |  |
+| [ThiemannPhysicalGammaData](../../LQG/Phenomenology/ThiemannPhysicalGammaData.lean) | 351 | prior |  |  |
+| [ThiemannPhysicalProjectorRadical](../../LQG/Phenomenology/ThiemannPhysicalProjectorRadical.lean) | 66 | prior |  |  |
+| [ThiemannPhysicalTailCurrent](../../LQG/Phenomenology/ThiemannPhysicalTailCurrent.lean) | 58 | prior |  |  |
+| [ThiemannPhysicalVolumeFormBounds](../../LQG/Phenomenology/ThiemannPhysicalVolumeFormBounds.lean) | 62 | prior |  |  |
+| [ThiemannPhysicalVolumeWeyl](../../LQG/Phenomenology/ThiemannPhysicalVolumeWeyl.lean) | 87 | prior |  |  |
+| [ThiemannPointwisePortScatter](../../LQG/Phenomenology/ThiemannPointwisePortScatter.lean) | 57 | prior |  |  |
+| [ThiemannPositiveClockWindows](../../LQG/Phenomenology/ThiemannPositiveClockWindows.lean) | 72 | prior |  |  |
+| [ThiemannPositiveMomentWeyl](../../LQG/Phenomenology/ThiemannPositiveMomentWeyl.lean) | 120 | prior |  |  |
+| [ThiemannProjectedGateInterference](../../LQG/Phenomenology/ThiemannProjectedGateInterference.lean) | 59 | prior |  |  |
+| [ThiemannProjectionDefect](../../LQG/Phenomenology/ThiemannProjectionDefect.lean) | 52 | prior |  |  |
+| [ThiemannProperSojourn](../../LQG/Phenomenology/ThiemannProperSojourn.lean) | 55 | prior |  |  |
+| [ThiemannQuantumCotChart](../../LQG/Phenomenology/ThiemannQuantumCotChart.lean) | 61 | — |  |  |
+| [ThiemannQuantumHolonomy](../../LQG/Phenomenology/ThiemannQuantumHolonomy.lean) | 74 | — |  |  |
+| [ThiemannQuantumInterface](../../LQG/Phenomenology/ThiemannQuantumInterface.lean) | 73 | — |  |  |
+| [ThiemannQuantumInterferometry](../../LQG/Phenomenology/ThiemannQuantumInterferometry.lean) | 57 | — |  |  |
+| [ThiemannQuantumNormalization](../../LQG/Phenomenology/ThiemannQuantumNormalization.lean) | 60 | — |  |  |
+| [ThiemannQuantumPackets](../../LQG/Phenomenology/ThiemannQuantumPackets.lean) | 69 | — |  |  |
+| [ThiemannQuantumScattering](../../LQG/Phenomenology/ThiemannQuantumScattering.lean) | 59 | — |  |  |
+| [ThiemannQuantumSuppression](../../LQG/Phenomenology/ThiemannQuantumSuppression.lean) | 64 | — |  |  |
+| [ThiemannRadialBesselActual](../../LQG/Phenomenology/ThiemannRadialBesselActual.lean) | 50 | — |  |  |
+| [ThiemannRadialCommonCore](../../LQG/Phenomenology/ThiemannRadialCommonCore.lean) | 61 | prior |  |  |
+| [ThiemannRadialTransform](../../LQG/Phenomenology/ThiemannRadialTransform.lean) | 99 | prior |  |  |
+| [ThiemannRawOrientation](../../LQG/Phenomenology/ThiemannRawOrientation.lean) | 46 | prior |  |  |
+| [ThiemannRawRiggingGerm](../../LQG/Phenomenology/ThiemannRawRiggingGerm.lean) | 108 | prior |  |  |
+| [ThiemannRelativeGreen](../../LQG/Phenomenology/ThiemannRelativeGreen.lean) | 46 | prior |  |  |
+| [ThiemannRiggingAllStateLift](../../LQG/Phenomenology/ThiemannRiggingAllStateLift.lean) | 115 | — |  |  |
+| [ThiemannRiggingBand](../../LQG/Phenomenology/ThiemannRiggingBand.lean) | 83 | — |  |  |
+| [ThiemannRiggingDressed](../../LQG/Phenomenology/ThiemannRiggingDressed.lean) | 110 | — |  |  |
+| [ThiemannRiggingFinitePartSign](../../LQG/Phenomenology/ThiemannRiggingFinitePartSign.lean) | 145 | prior |  |  |
+| [ThiemannRiggingLiftWindow](../../LQG/Phenomenology/ThiemannRiggingLiftWindow.lean) | 114 | prior |  |  |
+| [ThiemannRiggingPartitions](../../LQG/Phenomenology/ThiemannRiggingPartitions.lean) | 69 | prior |  |  |
+| [ThiemannRiggingShear](../../LQG/Phenomenology/ThiemannRiggingShear.lean) | 88 | — |  |  |
+| [ThiemannRiggingShell](../../LQG/Phenomenology/ThiemannRiggingShell.lean) | 88 | — |  |  |
+| [ThiemannRiggingTrace](../../LQG/Phenomenology/ThiemannRiggingTrace.lean) | 94 | prior |  |  |
+| [ThiemannRiggingVertex](../../LQG/Phenomenology/ThiemannRiggingVertex.lean) | 87 | — |  |  |
+| [ThiemannScalarBouncePacket](../../LQG/Phenomenology/ThiemannScalarBouncePacket.lean) | 75 | prior |  |  |
+| [ThiemannScatteringThresholdCount](../../LQG/Phenomenology/ThiemannScatteringThresholdCount.lean) | 41 | prior |  |  |
+| [ThiemannSeparatorVolumeCost](../../LQG/Phenomenology/ThiemannSeparatorVolumeCost.lean) | 32 | prior |  |  |
+| [ThiemannSignSeparatorSequence](../../LQG/Phenomenology/ThiemannSignSeparatorSequence.lean) | 54 | prior |  |  |
+| [ThiemannSingleSiteDomainTuning](../../LQG/Phenomenology/ThiemannSingleSiteDomainTuning.lean) | 65 | prior |  |  |
+| [ThiemannSingleSiteInverse](../../LQG/Phenomenology/ThiemannSingleSiteInverse.lean) | 63 | prior |  |  |
+| [ThiemannSmallGammaMirror](../../LQG/Phenomenology/ThiemannSmallGammaMirror.lean) | 57 | prior |  |  |
+| [ThiemannSoftClockOnset](../../LQG/Phenomenology/ThiemannSoftClockOnset.lean) | 46 | prior |  |  |
+| [ThiemannSoftVolumeRobin](../../LQG/Phenomenology/ThiemannSoftVolumeRobin.lean) | 60 | prior |  |  |
+| [ThiemannStrongResolventTransfer](../../LQG/Phenomenology/ThiemannStrongResolventTransfer.lean) | 86 | prior |  |  |
+| [ThiemannThresholdContrast](../../LQG/Phenomenology/ThiemannThresholdContrast.lean) | 80 | prior |  |  |
+| [ThiemannThresholdPreparation](../../LQG/Phenomenology/ThiemannThresholdPreparation.lean) | 60 | prior |  |  |
+| [ThiemannThresholdResolvedRigging](../../LQG/Phenomenology/ThiemannThresholdResolvedRigging.lean) | 61 | prior |  |  |
+| [ThiemannTwoArmBoundaryScatter](../../LQG/Phenomenology/ThiemannTwoArmBoundaryScatter.lean) | 50 | prior |  |  |
+| [ThiemannTwoBounceWallLaw](../../LQG/Phenomenology/ThiemannTwoBounceWallLaw.lean) | 107 | prior |  |  |
+| [ThiemannTwoClockAnalytic](../../LQG/Phenomenology/ThiemannTwoClockAnalytic.lean) | 115 | — |  |  |
+| [ThiemannTwoClockObstruction](../../LQG/Phenomenology/ThiemannTwoClockObstruction.lean) | 79 | prior |  |  |
+| [ThiemannTwoSidedDensityTail](../../LQG/Phenomenology/ThiemannTwoSidedDensityTail.lean) | 40 | prior |  |  |
+| [ThiemannTwoSitePowerTails](../../LQG/Phenomenology/ThiemannTwoSitePowerTails.lean) | 57 | prior |  |  |
+| [ThiemannTwoSiteReadout](../../LQG/Phenomenology/ThiemannTwoSiteReadout.lean) | 94 | prior |  |  |
+| [ThiemannUniformScalarClock](../../LQG/Phenomenology/ThiemannUniformScalarClock.lean) | 99 | prior |  |  |
+| [ThiemannUniversalBounceGate](../../LQG/Phenomenology/ThiemannUniversalBounceGate.lean) | 26 | prior |  |  |
+| [ThiemannUniversalSoftPreparation](../../LQG/Phenomenology/ThiemannUniversalSoftPreparation.lean) | 41 | prior |  |  |
+| [ThiemannVerticalCompleteCertificate](../../LQG/Phenomenology/ThiemannVerticalCompleteCertificate.lean) | 68 | prior |  |  |
+| [ThiemannVerticalCompleteData](../../LQG/Phenomenology/ThiemannVerticalCompleteData.lean) | 37 | prior |  |  |
+| [ThiemannVerticalEllipticPencil](../../LQG/Phenomenology/ThiemannVerticalEllipticPencil.lean) | 43 | prior |  |  |
+| [ThiemannVerticalNegativeIndex](../../LQG/Phenomenology/ThiemannVerticalNegativeIndex.lean) | 76 | prior |  |  |
+| [ThiemannVerticalResolvedLevel](../../LQG/Phenomenology/ThiemannVerticalResolvedLevel.lean) | 39 | prior |  |  |
+| [ThiemannVerticalWeakLimit](../../LQG/Phenomenology/ThiemannVerticalWeakLimit.lean) | 39 | prior |  |  |
+| [ThiemannVisibilityDisk](../../LQG/Phenomenology/ThiemannVisibilityDisk.lean) | 46 | prior |  |  |
+| [ThiemannVisibilityOptimum](../../LQG/Phenomenology/ThiemannVisibilityOptimum.lean) | 72 | prior |  |  |
+| [ThiemannVisibilityPhysical](../../LQG/Phenomenology/ThiemannVisibilityPhysical.lean) | 127 | — |  |  |
+| [ThiemannVolumeActualWall](../../LQG/Phenomenology/ThiemannVolumeActualWall.lean) | 89 | — |  |  |
+| [ThiemannVolumeBandSlope](../../LQG/Phenomenology/ThiemannVolumeBandSlope.lean) | 81 | — |  |  |
+| [ThiemannVolumeCarrierExtraction](../../LQG/Phenomenology/ThiemannVolumeCarrierExtraction.lean) | 45 | prior |  |  |
+| [ThiemannVolumeDomainEscape](../../LQG/Phenomenology/ThiemannVolumeDomainEscape.lean) | 77 | prior |  |  |
+| [ThiemannVolumeEdgeSignal](../../LQG/Phenomenology/ThiemannVolumeEdgeSignal.lean) | 72 | — |  |  |
+| [ThiemannVolumeEveryClock](../../LQG/Phenomenology/ThiemannVolumeEveryClock.lean) | 78 | — |  |  |
+| [ThiemannVolumeFiniteDetector](../../LQG/Phenomenology/ThiemannVolumeFiniteDetector.lean) | 49 | — |  |  |
+| [ThiemannVolumeFourierBound](../../LQG/Phenomenology/ThiemannVolumeFourierBound.lean) | 77 | — |  |  |
+| [ThiemannVolumeFourierReconstruction](../../LQG/Phenomenology/ThiemannVolumeFourierReconstruction.lean) | 65 | — |  |  |
+| [ThiemannVolumeGREnd](../../LQG/Phenomenology/ThiemannVolumeGREnd.lean) | 68 | — |  |  |
+| [ThiemannVolumeGammaPhase](../../LQG/Phenomenology/ThiemannVolumeGammaPhase.lean) | 79 | prior |  |  |
+| [ThiemannVolumeGlobalField](../../LQG/Phenomenology/ThiemannVolumeGlobalField.lean) | 94 | — |  |  |
+| [ThiemannVolumeJointReadout](../../LQG/Phenomenology/ThiemannVolumeJointReadout.lean) | 67 | prior |  |  |
+| [ThiemannVolumeObservable](../../LQG/Phenomenology/ThiemannVolumeObservable.lean) | 66 | — |  |  |
+| [ThiemannVolumeOscillatoryBand](../../LQG/Phenomenology/ThiemannVolumeOscillatoryBand.lean) | 59 | — |  |  |
+| [ThiemannVolumePositiveFourier](../../LQG/Phenomenology/ThiemannVolumePositiveFourier.lean) | 55 | — |  |  |
+| [ThiemannVolumePreparedBand](../../LQG/Phenomenology/ThiemannVolumePreparedBand.lean) | 81 | — |  |  |
+| [ThiemannVolumeSpectrumMoments](../../LQG/Phenomenology/ThiemannVolumeSpectrumMoments.lean) | 72 | prior |  |  |
+| [ThiemannVolumeWallChart](../../LQG/Phenomenology/ThiemannVolumeWallChart.lean) | 68 | — |  |  |
+| [ThiemannVolumeWeakTrace](../../LQG/Phenomenology/ThiemannVolumeWeakTrace.lean) | 89 | — |  |  |
+| [ThiemannWallHardyDensity](../../LQG/Phenomenology/ThiemannWallHardyDensity.lean) | 62 | prior |  |  |
+| [ThiemannWallHubbleReadout](../../LQG/Phenomenology/ThiemannWallHubbleReadout.lean) | 72 | prior |  |  |
+| [ThiemannWallPhaseDetector](../../LQG/Phenomenology/ThiemannWallPhaseDetector.lean) | 81 | prior |  |  |
+| [VanishingVolumeClock](../../LQG/Phenomenology/VanishingVolumeClock.lean) | 56 | prior |  |  |
+| [YDMClockVolumeTail](../../LQG/Phenomenology/YDMClockVolumeTail.lean) | 30 | prior |  |  |
+| [YDMCriticalLambdaVolume](../../LQG/Phenomenology/YDMCriticalLambdaVolume.lean) | 31 | prior |  |  |
+| [YDMCriticalRelationalClock](../../LQG/Phenomenology/YDMCriticalRelationalClock.lean) | 34 | prior |  |  |
+| [YDMNegativeLambdaCycles](../../LQG/Phenomenology/YDMNegativeLambdaCycles.lean) | 31 | prior |  |  |
+| [YDMPhysicalDensitySpectrum](../../LQG/Phenomenology/YDMPhysicalDensitySpectrum.lean) | 34 | prior |  |  |
+| [YDMPositiveLambdaClock](../../LQG/Phenomenology/YDMPositiveLambdaClock.lean) | 43 | prior |  |  |
+| [YDMRelationalBounce](../../LQG/Phenomenology/YDMRelationalBounce.lean) | 35 | prior |  |  |
+| [YDMRepulsiveClock](../../LQG/Phenomenology/YDMRepulsiveClock.lean) | 50 | prior |  |  |
