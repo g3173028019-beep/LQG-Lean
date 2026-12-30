@@ -469,6 +469,7 @@ CP18 evidence is for the original sources. “Current” means a timestamp match
 | [EPRLRingChainTransfer](../../LQG/Continuum/EPRLRingChainTransfer.lean) | 46 | current |  |  |
 | [EPRLSchwarzschildPolygon](../../LQG/Continuum/EPRLSchwarzschildPolygon.lean) | 50 | prior |  |  |
 | [EPRLSeparatedUVGauss](../../LQG/Continuum/EPRLSeparatedUVGauss.lean) | 34 | current |  |  |
+| [EPRLSharedPhase](../../LQG/Continuum/EPRLSharedPhase.lean) | 555 | — | pass |  |
 | [EPRLSharpSphericalEnvelope](../../LQG/Continuum/EPRLSharpSphericalEnvelope.lean) | 92 | current |  |  |
 | [EPRLShrinkingUVSeparation](../../LQG/Continuum/EPRLShrinkingUVSeparation.lean) | 29 | current |  |  |
 | [EPRLSignedVacuumReadout](../../LQG/Continuum/EPRLSignedVacuumReadout.lean) | 36 | current |  |  |

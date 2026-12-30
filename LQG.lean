@@ -593,6 +593,7 @@ import LQG.Continuum.EPRLReflectedFourthMoment
 import LQG.Continuum.EPRLReflectedHalfMoments
 import LQG.Continuum.EPRLReflectionDensityConvergence
 import LQG.Continuum.EPRLSeparatedUVGauss
+import LQG.Continuum.EPRLSharedPhase
 import LQG.Continuum.EPRLShrinkingUVSeparation
 import LQG.Continuum.EPRLSmallGammaContinuation
 import LQG.Continuum.EPRLSmallGammaDispersion

@@ -1,3 +1,16 @@
+# Common phases in the Lorentzian EPRL cell
+
+[Source](../LQG/Continuum/EPRLSharedPhase.lean) · [Local Lean 4.37.1 output and source hashes](EPRLSharedPhase.log) · [Continuum index](modules/Continuum.md)
+
+The local build ran CoherentWedge, LorentzTransport, ProjectivePropagator and EPRLSharedPhase in dependency order. All four completed. The eight named checks in the log report only the standard Lean axioms. The aggregate library was not rebuilt.
+
+* The kernel calculation uses the original coherentKernel. The dual endpoint takes the inverse phase of the ket. The finite product is invariant for arbitrary integer doubled spin. For the continuous-spin action, reference-normalized phases vary continuously near the base point and the reference kernels are nonzero. Working on this neighborhood avoids any global assumption about branches of the complex logarithm.
+* The finite incidence definitions in the Cell namespace replay the data and indexing conventions of the [native sewing file](../LQG/Continuum/EPRLNativeSpinPhaseSewing.lean) with the ordering column of the simplex certificates. Lean checks that every one of the 240 occurrences appears exactly once across the 50 faces, and that the two phase-key lists are permutations on each face.
+* For arbitrary coherent data, a common change of phase leaves the local action germ unchanged. It therefore leaves its real Hessian and the Schur expression in the same coordinates unchanged. This invariance statement does not require an invertible internal block and does not prove invertibility.
+* For aligned lifts, the mixed spin derivative on each of the 40 unpinned faces is expressed through rates of squared norms. The result does not equate the stationary lift of an independently specified local Schur chart with that aligned family. The earlier chart comparison below remains separate.
+
+To reproduce this target from the repository root, use `lake build +LQG.Continuum.EPRLSharedPhase`.
+
 # 31 December · 05:40 update
 
 [Manifest](repair-0540/manifest.json) · [Targeted logs by path](repair-0540/logs.json) · [Index](modules.csv)

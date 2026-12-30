@@ -1,0 +1,14 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Targeted Lean invocations from project root, in order:
+86e52b644a47c26d64f5e02f254096795ddca5a7798dff63b2ae9d15ab9de108  LQG/SpinFoam/CoherentWedge.lean
+97ac217ad52a10c806be99005be5a2ff386ed5a4134fbdb1ff017870b43ce72b  LQG/SpinFoam/LorentzTransport.lean
+eb7f819e4d013f9ff9c52d7bcf0b87a0ec650746f719160baf34832f3af4426e  LQG/SpinFoam/ProjectivePropagator.lean
+a9d2d171407516b32de7b363eeff2bd3e87720dd208159b80e8e67260b66e592  LQG/Continuum/EPRLSharedPhase.lean
+'LQG.SpinFoam.SharedPhase.Cell.cell_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.cell_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.whole_cell_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.glued_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.actual_shared_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.native_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.native_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.native_spin_row' depends on axioms: [propext, Classical.choice, Quot.sound]
