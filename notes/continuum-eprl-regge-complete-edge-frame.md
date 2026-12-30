@@ -1,0 +1,35 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# A complete, uniformly conditioned physical edge frame at the geometric inner hinge
+
+On each actual shared tetrahedron ABCV_i of the original four-vertex Lorentzian EPRL foam, use the true labels (J,J,s,h), with 2J=n³, s/n→s_i=√(1+y_i²)/2, h/n in a compact interval near 1/2 strictly below min s_i. No change to the physical external data or to any face weight is proposed. The two artificial opposite poles below are only a means to resolve an UNMEASURED internal identity; unlike the three real-face auxiliary source, this frame remains well conditioned on all 2h+1 shape states. An orthogonal projector on an explicitly measured edge is not replaced without a separate amplitude estimate.
+
+Let E0 be total magnetic zero in V_s⊗V_h, with orthonormal uncoupled basis e_m=|s,-m>|h,m>. Write P for normalized SU(2) Gauss averaging. The exact map T:E0→Inv(J,J,s,h) sends chi to P(|J,J>|J,-J> chi). In the light coupled basis |l,0>, |s−h|≤l≤s+h, the heavy-pair decomposition and normalized singlet show T†T is diagonal, with eigenvalue
+  g_l=|CG(J,J;J,-J|l,0)|²/(2l+1) = ( (2J)! )² / [(2J−l)!(2J+l+1)!].
+The first equality is precisely the inward singlet contraction (the phase (-1)^l is irrelevant for the eigenvalue). The second is the one surviving term of the usual Clebsch–Gordan factorial sum with both heavy inputs extreme. In particular g_0=1/(2J+1) is the reference normalization even if channel zero isn't admissible. The exact ratio g_(l+1)/g_l=(2J−l)/(2J+l+2), and
+  0≤1−g_l/g_0≤sum_(t=0..l−1) [1−(2J−t)/(2J+t+2)] ≤ l(l+1)/(2J+1).
+Here s+h<2J and all light channels couple once; T has full rank ONTO the physical invariants. For s+h=O(n) the condition number of (2J+1)T†T is 1+O(1/n) UNIFORMLY over all O(n) internal shapes. U=T(T†T)^(-1/2) is an exact unitary. The physical identity is now exactly UU†, and its computation does not amplify uncontrollable exp(c n) errors in high m as the previous three-face chart could. This is representation theory of the genuine shared labels; no bound on an unmeasured EPRL vertex follows from completeness alone.
+
+## Identify the physical shape observable, including ALL magnetic channels
+
+Heavy leg 1 is the pole |J,J>; let X=J_1·J_h/J. On the physical space let Delta=l_(1h)−J be its conventional shifted pair spin, determined spectrally by (J_1+J_h)². On E0 write M e_m=m e_m. These are signed integer coordinates; reversing the reference pole reverses this labeling. For all m at once,
+  ||U† Delta U − M|| ≤ C[(h+1)/√J + (h+1)(s+h+1)/J] = O(n^(−1/2)).
+No division of the measured shape operator by n is made in this error.
+
+In detail, for any FIXED heavy product of magnetic vectors with magnetic sum M0, the Gauss projection restricted to the light space of sum -M0 has norm at most 1/√(2J+1). In coupled channel l the singular value is |CG(J,m1;J,m2|l,M0)|/√(2l+1); the permutation symmetry of the 3j symbol expresses this as |CG(J,m1;l,-M0|J,-m2)|/√(2J+1)≤1/√(2J+1). On the original heavy poles X differs from the light M only by J1_- J_h+/(2J), whose pre-projection norm is at most (h+1)/√(2J). Both total magnetic sums on those corrected factors still cancel. Since X commutes with Gauss averaging, this proves ||(XT−TM)(T†T)^(-1/2)||=O((h+1)/√J).
+
+Meanwhile M is the zero component of a vector operator acting on the h factor; the elementary triangle rule makes it tridiagonal in the light-l basis, with absolute matrix elements ≤h. Adjacent g ratios then imply
+  ||T[M,(T†T)^(-1/2)]|| ≤ C h(s+h+1)/J
+by the three-diagonal Schur bound. In the l_(1h)=J+delta eigenspace X has exact eigenvalue delta+[delta(delta+1)−h(h+1)]/(2J). Its difference from delta is bounded by C(h+1)²/J. Combining proves the assertion. The ordinary integer-spacing spectral projection perturbation estimate (difference two half-line projectors separated by mid-integer gaps, or integrate resolvents on the two vertical gap lines) gives ||1_I(Delta)−U1_I(M)U†||=O(n^(-1/2)) for every integer interval I, including any single shape state. In the present s≥h, J≫s+h range all these true pair-spin eigenvalues are simple.
+
+## Meaning of the positive growing window at h~n/2
+
+S is the exact Gauss map from the previous geometric hinge calculation, using both actual heavy coherent poles and the actual exterior small coherent leg, leaving the hinge leg open. Rotate to make heavy 1 exactly north. The second is within O(d) of south, d=n^-2; the true small axis has z-component O(d). Let E identify the magnetic basis of V_h with e_m in E0 (s≥h). Put c_m=<s,-m|s,n_ext>. Then, after fixing the coherent sections up to their overall phase,
+  || U†S − (2J+1)^(-1/2) diag(c_m) E || ≤ C (2J+1)^(-1/2) n^(-1/2),
+where diag(c_m) E sends the hinge basis vector |h,m> to c_m e_m.
+
+For this estimate take the single exact Haar integral for T†S. With the opposite poles in bra and ket, the heavy factor in Euler coordinates is cos^(4J)(beta/2), whose Haar integral is 1/(2J+1). With the second ket tilted by O(d), its change has integrated absolute value O((2J+1)^(-1)(√J d+Jd²)). For instance, on beta near zero the relative single-spin base changes by O(d beta+d²); the remaining tails obey exp[-cJ beta²+C Jd²], giving the same integrated bound. Replacing the light transverse Euler rotation by identity costs O((s+h+1)/√J) in operator norm inside this normalized integral. On the axial torus the left zero-total-magnetic restriction leaves precisely the above diagonal map; phases about z cancel. Multiplying by (T†T)^(-1/2) adds O((s+h+1)²/J). All are O(n^-1/2). This estimate remains uniform in the domain dimension.
+
+For |m|≤K√n the coherent binomial coefficients obey |c_m|≥c_K n^(-1/4); this follows directly from Stirling on bounded central deviations, since s~n and the mean shift s O(d)=o(1). The perturbation bound for the range of an injective map (divide by its smallest singular value on the restricted subspace) therefore yields
+  || P_ran(S 1_|m|≤K√n) − 1_|Delta|≤K√n || ≤ C_K n^(-1/4).
+An O(d) rotation due to the heavy reference convention costs only O(hd) on the open hinge input and does not worsen this estimate. Thus the growing positive detector sector previously followed through the actual four-cell Lorentzian amplitudes has a conventional PHYSICAL pair-spin meaning, with a Hilbert-space angle tending to zero. This is NOT a justified substitution of the true pair projector in that tiny transition amplitude itself: the unprojected vertex norm away from the window must also be controlled at the pertinent asymptotic scale. Nor is there a positivity or cancellation result yet for macroscopic |m|. The full-frame identity and spectral stability above are analytic theorems; the finite Lean part checks the recurrence algebra and physical Casimir normalization. The exact Python replay independently calculates the one-term factor and true full-edge condition numbers, without numerical recoupling of enormous spins.

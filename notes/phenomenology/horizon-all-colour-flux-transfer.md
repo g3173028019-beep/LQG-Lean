@@ -1,0 +1,32 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Finite four-colour boundary-to-bulk volume transfer on an ENPP horizon
+
+This removes the free phase ambiguity in the comparison of the Type-I cup and identifies the full ordinary four-valent flux/volume operator inside the finite horizon Wilson readout algebra. It works on the WHOLE stated fusion block with arbitrary unequal colours, not only as a WKB prediction on the selected cup. It uses two calibrated charge readouts in a specified order, not just the equality of dimensions of two intertwiner spaces. The bulk Hamiltonian remains outside this construction.
+
+Let the four labels be ordinary spins J_1,...,J_4, with theta=pi/(k+2), a_i=J_i+1/2. In the admissible block let r label the ordinary spin of (12), and let P_r be its 1D projection in the neutral four-puncture CS intertwiner. Physical Wilson X has simple eigenvalue 2cos[(2r+1)theta]. The compatible ordinary (J1+J2)^2 has r(r+1). Under the ENPP area-level bound the two ladders have the SAME endpoints and unit step, including the half-integer option. Fix orientation by calibrating the transfer polarity of the boundary neighbour Y=BC (negative real neighbouring entries) against MINUS that of the ordinary C23=(J2+J3)^2. This sign is forced by 2cos[(2s+1)theta]=2−theta²[4s(s+1)+1]+O(theta⁴) at fixed spins. Both neighbouring entries are nonzero throughout the connected ladder; hence a unitary carrying each P_r across and matching these adjacent polar parts exists and is unique up to one irrelevant common initial phase. Construct it recursively from the first 1D channel upwards. This is not the claim that macro area alone singles out the map. For a 1D block all triples below vanish.
+
+Exact bridge. The true selfadjoint horizon echo is R=i[X,Y]/(2sin theta). Fix an edge r−1 -> r and form the eight positive triangle variables
+ D(pair)={a+b−r, a−b+r, −a+b+r, a+b+r},
+ for (a,b)=(a1,a2) and (a3,a4). The actual tridiagonal formulas in Marché–Paul https://arxiv.org/pdf/1108.0629 §3.2 Prop.3.4 (positive trace, cyclic relabel/sign gauge) have, after multiplying by the exact X difference
+   |R_(r−1,r)|=8 sqrt[prod_d sin(theta*d)]/
+                    sqrt[sin((2r−1)theta)sin((2r+1)theta)].
+This is neither a flat limit nor a q-number substitution guessed from an ordinary volume. Each neighbour comes from two positive triangle quartets. For the ordinary Hermitian flux Q=J1.(J2 cross J3)=i[C12,C23]/4, its corresponding magnitude from https://arxiv.org/pdf/1208.2228, Appendix A (97),(103), is
+   B_r=sqrt[prod_d d]/[4 sqrt((2r−1)(2r+1))].
+In our transfer polarity both upper entries are NEGATIVE imaginary, lower their conjugates, and both diagonals zero. There are no other entries. In the physical units of the companion note the positive tetrahedral volume is (sqrt2/3)(8pi beta l_P²)^(3/2) sqrt(|Q|) after fixing the embedding-orientation convention. Angular frequencies and SU(2) spins have not been conflated. Actual deformations of Y itself are not taken to preserve the undeformed spectrum away from its proper calibration.
+
+For sinc x=sin(x)/x, put
+  D_r=sqrt[sinc((2r−1)theta)sinc((2r+1)theta) / prod_d sinc(theta*d)].
+Then 32 theta³ B_r = D_r |R_(r−1,r)| exactly, including unequal external areas and both channel parities. All powers/factors are fixed: eight triangle sines give theta^4 after rooting, the denominator supplies theta, the factor ratio is 32. Thus the following genuine finite operator in the boundary algebra IS the calibrated image of the entire canonical flux:
+  Q_hor=[sum_r D_r(P_(r−1) R P_r + P_r R P_(r−1))]/(32theta³).
+In particular every spectral projection and every positive function, including the physical flat volume just specified, transfers exactly. This is different both from the signed bare triple T_q and from the geometric volume of HHR-curved holonomies. These distinctions can be measured on identical area bands.
+
+Only a single coherent charge phase and a real bounded filter are needed at algebra level. Write m=r−r_min, U=sum_r i^m P_r and R_+=(R+i U R U*)/2. Its only entries are strictly upper-neighbour ones: forward ratios −i, backward +i; the zero diagonal is essential. Define D_diag =sum_r D_(r+1)P_r (value at the last channel arbitrary). Then
+ Q_hor=(D_diag R_+ + R_+* D_diag)/(32theta³).
+This is a genuine charge-functional operator with a declared construction, or equivalently reconstruct its expectations by distinct channel-resolved coherences on repeated preparations. It does not assert that an arbitrary spectral function of X is a single cheap native braid or that an external phase instrument is provided without resources. Phase ambiguities in each intertwiner basis cancel in this expression.
+
+Uniform stability on the ACTUAL Type-I area band. For fixed 0<beta<1 and fixed tolerance in ENPP Eq.(110) on four punctures, sum J_i <= k(1−beta²)/2 + O(1) since each sqrt(J(J+1))>=J. In any retained ordinary internal edge r<=min(J1+J2,J3+J4). It follows all eight theta d and (2r±1)theta are <=[pi(1−beta²)/2]+o(1)<pi/2 for all sufficiently large k, UNIFORMLY over the area-allowed tuples, even if some spins/tails are small. They are positive on actual edges. Hence 2/pi <=D_r<= (pi/2)^4, with no singular endpoint division. More sharply if b0 bounds these angles and b0<=pi/2 then sinc(b0)<=D_r<=sinc(b0)^(-4). For microscopic b0→0 one has D_r=1+O(b0²) and
+ ||32theta³ Q_hor−R||<=2 sup|D_r−1| ||R||
+by the row bound ||R||>=max |R_e| and the tridiagonal upper/lower split. Macroscopic spins permit nontrivial O(1) compensation, not an identity of unweighted operators. This argument does not extend blindly to other level normalisations or deformed kinematic spaces with nonmatching ladders.
+
+horizon_all_colour_flux_transfer.py independently computes both *complete* genuine q- and ordinary 6j matrices from factorial sums at six finite levels, forms i[X,Y]/(2sin theta) and i[C12,C23]/4 and checks the exact D calibration and charge phase extraction on every entry (60 digits working precision, worst row discrepancy <7e−59). The analytic factor proof supplies the general theorem; the independent small matrices do not. Stock HorizonAllColorFluxTransfer.lean checks the finite weighted band identity incl. lower endpoint, polarity propagation and triangle normalization; full q-6j identities are analytic/literature inputs, not a Lean kernel claim.

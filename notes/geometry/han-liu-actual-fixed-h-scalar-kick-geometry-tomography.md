@@ -1,0 +1,65 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Exact fixed-Planck original scalar kick tomography of the local quantum geometry coefficients
+
+The original Han–Liu signed massless scalar plus Gaussian-dust gravity Hamiltonian, not the older pure-gravity positive-root version, has an exact operational geometry readout at every fixed finite odd periodic graph and every nonzero Planck parameter. Finite scalar Weyl displacements and even differences of the actual conserved signed physical energy isolate its true inverse-volume and spatial-gradient coefficient operators in expectation. The spatial operator is not merely measured as a summed stiffness: its measured Hessian off-diagonal entries determine ALL six original local symmetric gradient coefficients at every vertex by an explicit odd-cycle inversion. This works for genuine nonuniform gravity data and gravity–scalar entangled states in an explicit common domain, without commuting gravity words or replacing the original Hamiltonian by its quadratic tangent. It connects the original quantum geometry coefficients to the physically resolved causal metric, with careful finite-time and limit qualifications.
+
+## 1. Original source and exact Hilbert-space quadratic coefficient decomposition
+
+Use [Han–Liu 2101.07659v1](https://arxiv.org/pdf/2101.07659v1), §2.2 Eq.(2.34), §2.4 Eqs.(2.55),(2.64)–(2.68), and the stipulated actual signed self-adjoint realization extending the symmetric polynomial/holonomy core. The source is the original real scalar Schrödinger factor on each true graph vertex, together with the Gauss-invariant gravitational graph space. Set U1=U2=0 for the same massless model used in the preceding genuine finite-background causal response. Fix an odd N≥5 periodic cubic graph (N per direction, μ=1/N) and the physical clock orientation corresponding to the signed C generator used throughout. Keep ℏ>0 fixed with the conventional equivalent sign of the scalar momentum chosen consistently; the even kicks below are invariant under reversing their sign.
+
+In the paper's scalar Eq.(2.66) the gravity-only factor (2.65) multiplies the vertex momentum square and the actual sign-summed gradient products in the stated order. All scalar factors commute with all gravity factors on the algebraic tensor product. Consequently, after the same original symmetrization (2.55), the exact massless scalar operator on the core has the algebraic decomposition
+    H_S = (1/2) sum_v D_v π_v²
+          + (1/2) sum_v (1/8) sum_s sum_ij
+                 G_v^{ij} s_i s_j (Δ_{i,s_i}φ)_v (Δ_{j,s_j}φ)_v.
+Here D_v is the original (2.65) inverse-volume word's symmetric part; the actual symmetrized gradient word G_v^{ij} is obtained by multiplying that unsymmetrized inverse-volume word on the left of the coefficient (a_f^4 β²) X_i·X_j of (2.66), averaging ij and ji (permitted since the scalar products are symmetric), then taking the original adjoint/symmetric part. In other words if I_v is the source's exact (2.65) word, M_v^{ij}=(X_i·X_j+X_j·X_i)/2, then
+    D_v=Sym(I_v),  G_v^{ij}=a_f^4 β² Sym(I_v M_v^{ij}).
+Here a_f is the fixed fiducial scale, X_i the actual based flux differences of Eq.(2.68), and Sym of a word means its formal core adjoint average. No assertion is made that the I and X gravity operators commute, that their orientation factors are positive on arbitrary quantum states, that G is a positive operator matrix, or that these individual possibly unbounded symmetric words have a uniquely specified self-adjoint realization. The given total H is the actual signed source H_GR+H_S. Its scalar-free gravity word remains untouched.
+
+For real scalar TEST DATA f on the graph let
+    c_{v,i}(f)=(f_{v+i}−f_{v−i})/2,
+    b_{v,i}(f)=(f_{v+i}+f_{v−i}−2f_v)/2.
+The exact source orientation average, with independent s_i for i≠j and the SAME sign for repeated i, gives its scalar gradient Hessian as the symmetric gravity-operator-valued bilinear form
+    B(f,g) = sum_v [sum_ij G_v^{ij} c_{v,i}(f)c_{v,j}(g)
+                         +sum_i G_v^{ii} b_{v,i}(f)b_{v,i}(g)].
+This is exact on the quantum core because the test coefficients are c-numbers. It is precisely the actual sign formula, including the even-increment term, not a guessed central-difference gradient or replacement with classical Gram coefficients.
+
+## 2. Exact nonperturbative scalar displacements and finite-time energy readout
+
+Let D_core be the Gauss-invariant finite Peter–Weyl gravitational span tensor finite linear combinations of ordinary smooth Schwartz scalar envelopes. The actual finite holonomy/volume-power/flux words preserve this span: finite spin support is preserved by a finite product of fixed holonomy multiplications and the finite-spin volume matrices and their powers, while the scalar quadratic differential/multiplication words preserve Schwartz. Gauge averaging commutes with the original gauge-invariant source, so this defines an invariant algebraic domain for the source words. The stated original SA extension agrees with H on that domain. Arbitrary finite entanglement sums between gravity and scalar are allowed; no factorization of expectations in the evolving scalar/gravity state is used.
+
+For any real finite graph vectors p and f, the actual scalar Weyl unitaries implementing translations π→π+λp and φ→φ+λf respectively act only on the true scalar factor. They are ordinary phase multiplication and coordinate translation, preserve Schwartz, and commute with the entire gravity sector and Gauss rotations. Call them W_p(λ), V_f(λ), choosing signs consistent with [φ,π]=iℏ in the equivalent conventional momentum. The identities below do not depend on either sign convention. For normalized ψ∈D_core define E(state)=<state,H state>. Then the actual finite energy central differences are exactly
+    E(W_p(+λ)ψ)+E(W_p(−λ)ψ)−2E(ψ)
+        = λ² <ψ, sum_v D_v p_v² ψ>,
+    E(V_f(+λ)ψ)+E(V_f(−λ)ψ)−2E(ψ)
+        = λ² <ψ,B(f,f)ψ>.
+This follows by conjugating the actual polynomial terms: the pure gravity part is unchanged, translation of one scalar coordinate type leaves the other type unaffected, and the odd linear terms cancel. These are exact finite-amplitude identities for any λ≠0 and ℏ>0, not infinitesimal commutators, leading semiclassical estimates or factorized scalar stress averages. Polarizing the second identity with f+g and f−g gives <B(f,g)>; choosing p=δ_v yields <D_v>. Reference dust is the original proper clock, not the extra scalar being kicked.
+
+The energy in these formulas is the expectation of the original signed self-adjoint H, not a supposed positive matter Hamiltonian or a total energy reconstructed from principal symbols. It has an exact bounded spectral experimental limit: H_M=H 1_{|H|≤M}. For each of the three prepared states in Dom(H), <H_M>→<H> by integrability of the absolute E spectral moment; the sign of H is immaterial. Every H_M commutes with the exact source unitary U(T). Hence record the three resultant states at any prescribed finite real proper duration T after their scalar pulse, with the FULL original evolving gravity–matter Hamiltonian, and form the same energy differences. For every M the bounded spectral readings are unchanged by the full propagation, and M→∞ gives precisely the coefficient readouts above. There is no approximation in T, no frozen gravity evolution, and no assumption that the time-evolved vector remains in D_core. The reading identifies the gravity coefficients at the instant of the kick, as it should. More generally the same readout at an intermediate evolving physical slice is valid whenever the state on that slice and its finite translation family belong to the common coefficient/form domains on which the stated conjugation identities extend (e.g. in the core or its controlled joint graph-norm closure). It is not inferred merely because the state is in Dom(H) of an indefinite signed total. An unconditional genuine finite-time realization at a chosen kick slice is obtained by preparing any such ψ at that slice by backward true U from the earlier launch, with no change of the physical Hilbert or Hamiltonian. For freely evolved regular semiclassical histories, the previously established ray/packet transfer identifies the symbols under its ordered limits, but does not by itself prove arbitrary evolved vectors stay in the exact source-word domains. This domain restriction is explicit.
+
+## 3. Reconstruct ALL local source coefficients, not only their spatial sum
+
+Write B_xy=B(δ_x,δ_y). The measured scalars are their expectations in the same ψ, so operator linear identities below can be applied directly to them; no incompatible simultaneous sharp observables are presumed. For the actual N≥5 torus nearest-neighbor arrangement the exact c,b expressions imply:
+
+* For a positively oriented axis link from v to v+i, the only contributing diagonal stencil words belong to centers v and v+i. Cross-i off-axis words have no dependence on the central φ_v and do not join such an axis pair. The repeated-i expression c_i(f)c_i(g)+b_i(f)b_i(g) gives coefficient −1/2 for the center-to-neighbor pair, at each endpoint. Thus
+      B_{v,v+i}=−(G_v^{ii}+G_{v+i}^{ii})/2.
+* For different axes i,j the corner pair (v+i,v+j) has exactly two common centers v and v+i+j in the two-axis stencil. It does not occur in a repeated-axis term, and each of the two different-axis contributions has equal signs on its two shifted endpoints (both + for v, both − for opposite center), giving +1/4. Thus
+      B_{v+i,v+j}=(G_v^{ij}+G_{v+i+j}^{ij})/4.
+* In particular the apparently possible same-axis distance-two coefficient between v−i and v+i cancels exactly between c_i² and b_i² in the true sign average. There is no such off-diagonal scalar Hessian entry. N≥5 avoids identification of distinct nearby shift endpoints and wrapped pairs.
+
+These equalities keep the original operator orders inside G at each center. They do not assume a homogeneous or diagonal geometric state. For every i, the shift i has orbit length N, and for every distinct i,j the shift i+j also has orbit length N on this periodic cube. For any N odd and a periodic sequence X of length N, the consecutive-sum data Y_r=X_r+X_{r+1} obey
+    sum_(r=0)^(N−1)(−1)^r Y_r = X_0+X_N=2X_0 .
+All middle terms cancel exactly, and X_N=X_0. Consequently the directly measured spatial Hessian coefficients invert to ALL original local gradient words in expectation:
+    <G_v^{ii}> = −sum_r (−1)^r <B_{v+r i,v+(r+1)i}> ,
+    <G_v^{ij}> = 2 sum_r (−1)^r
+                    <B_{w_r+i,w_r+j}>, w_r=v+r(i+j), i≠j.
+Together with the independent <D_v> kick, these yield the complete seven local coefficient readings, and in particular nonuniform/off-diagonal geometry. They are finite sums of energy expectation differences of actual scalar translations. On even graphs the alternating homogeneous kernel would obstruct this particular inversion; it is not assumed invertible there. This is a true selected odd-graph result. Nor is this a claim that seven means determine a full gravitational quantum state or all operator joint distributions.
+
+## 4. Connection to the actual local causal geometry
+
+On the actual positive-orientation nondegenerate regular principal chart of the original source, the previously verified inverse-volume word symbol is 1/V_v with V_v=μ³ sqrt(det q)+o(μ³). The true flux difference X_i gives μ² E^i_a/(a_f² β) at leading order, E the continuum densitized triad satisfying E^i·E^j=det(q) q^{ij}. Therefore
+    μ³ D_v → 1/sqrt(det q),
+    G_v^{ij}/μ → sqrt(det q) q^{ij}
+in the ordered true regular semiclassical/continuum principal operation. The product of these coefficient symbols yields q^{ij} and agrees with the actual scalar wave speed/metric previously reconstructed from the genuine material null front. For the original fixed-ℏ quantum expectation readings themselves, that product is not in general the expectation of a product of noncommuting geometry coefficients. The conclusion is a direct fixed-ℏ source coefficient tomography, plus its physically matched principal metric interface, not a new claim that arbitrary finite graph quantum states have a classical local light cone. The exact nonuniform coefficient results apply at fixed graph without assuming small scalar center, packet narrowness, or independence of geometry and scalar. The earlier true continuum causal response still requires its regular zero-background-current and ordered transfer conditions.
+
+**Verification.** HanLiuActualFixedHScalarKickGeometry.lean checks exact even quadratic translation and polarization, sign-average identity, link/corner coefficients, the finite odd-cycle alternating telescoping/inversion, and matched regular metric symbol scaling. Original operator-domain statements, actual finite-time conserved spectral energy protocol and the exact graph locality/inversion are analytic above, using the displayed source equations and no substituted generator.

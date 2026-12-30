@@ -1,0 +1,62 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Regulator-scale positive dust reserve for the actual nonuniform original Gaussian vacuum comparison
+
+The controlled vacuum-to-GR limit previously used positive material density ε≫μ² (or ε≫μ under conservative first-order consistency) to ensure every local actual Gaussian scalar stays in its ordinary positive physical branch. With the now-proved exact symmetric Gauss launch and all-fixed-order original Gaussian signed expansion, one can make this requirement substantially sharper. The leading local signed lattice dust residue along a specified vacuum reference determines a constructive threshold for an order-μ² physical dust reserve, and in the generic no-adjoint-kernel class its spatial profile can be optimized. This is a theorem about the ACTUAL local sign along the resolved real signed graph trajectory and when it equals the true positive physical Hamiltonian. It is not an unconditional assertion that every direct vacuum sample has the right local sign or that an arbitrary signed trajectory crossing it still approximates vacuum under the different absolute root.
+
+## Determine the actual local regulator residue from a genuine signed reference history
+
+Choose a regular analytic compact vacuum Einstein solution in synchronous coordinates over a fixed finite interval [0,T] as in the earlier true vacuum-wave or generic no-KID vacuum bridge. Require the irreducible initial connection for the symmetric minimum-norm Gauss projection, and use the regular signed tube comparison with sufficient width. The signed Gaussian SU(2) graph Hamiltonian H_sgn=−Σ C_v is an analytic Hamiltonian in the nondegenerate volume chart even at a local scalar zero; we may use it as a *diagnostic mathematical reference*, not claim it is the original physical positive clock when sign is wrong. Its actual tested local stencils and normalized midpoint Euler fields have the proven even expansion. Launch this signed reference from the direct exact Gauss projected vacuum initial data, with initial physical volume calibrated to the chosen fixed target by the regular scale solve. No positive continuum dust is inserted and no demand of a particular finite-mesh total energy is made for this diagnostic. Denote the leading actual signed local energy density in fixed material density units by
+
+    h_sgn,μ^vac(t,v)/μ³ = μ² c_2(t,x_v) + O(μ⁴)
+
+uniformly on the fixed interval and on a spare analytic strip. This is a consequence of the explicit even-order expansion of the ORIGINAL true signed graph dynamics on the vacuum reference: the physical vacuum leading scalar density vanishes, and the second-order corrector solves exactly the previously specified actual X₂ forced linearized continuum equation, with the symmetric exact Gauss initial coefficient and the physical-volume calibration correction. Evaluate the actual local signed scalar's tested second-order symbol on that corrected trajectory. It defines the smooth analytic c_2(t,x) uniquely for this prescribed preparation/stencil. It is NOT enough to evaluate just a static initial scalar formula; c_2 throughout the real finite interval includes the actual order-μ² dynamical correction to the reference orbit. All its ingredients were explicitly linked to original stencils in the higher-order consistency proof. In these conventions h_sgn is the energy per cell, so c_2 is a material-density coefficient and does not require an inverse evolving coordinate volume factor.
+
+Because the true finite signed total H_sgn is Hamiltonian and independent of ordinary time, its TOTAL signed value is conserved exactly on this diagnostic nonlinear regular orbit even if some local signs are wrong. Complete analytic periodic quadrature and the above uniform expansion then give the exact leading continuum identity
+
+    ∫ c_2(t,x) d³x = ∫ c_2(0,x) d³x = C_2
+
+on the entire interval. The local coefficient can vary spatially and temporally; only this integrated identity follows without an independent exact local charge conservation theorem. The nonlinear absolute physical root is not substituted here. In the actual homogeneous smooth Kasner direct sample the computed positive regulator dust bias is the spatially constant special case, but general radiative/inhomogeneous reference data need not share its sign.
+
+## Add a small real orthogonal material density at the SAME order
+
+First take a genuine continuum positive dust family with fixed exact initial physical volume and J=0, parametrized by ε and having material density
+
+    m_ε(0,x)=ε m_1(x)+O(ε²),     inf m_1>0.
+
+The earlier isotropic expansion shift at a uniformly expanding slice supplies such a family (then m_1=2√q θ/g), and in the generic no-adjoint-kernel case the exact constraint right inverse supplies ANY chosen positive analytic m_1 by prescribing its divided normal density m_1/√q at the reference, preserving the initial volume. Because J=0 in both the actual reference perturbation and its exact Gaussian evolution, its continuum material mass is time-independent: m_ε(t,x)=m_ε(0,x). The continuum signed equation is regular analytic through ε=0, so the actual signed trajectories and the local even-order stencil correctors depend smoothly analytically on small ε with uniform fixed-order bounds. Prepare each actual graph by the same symmetric exact Gauss and initial-volume prescription applied to that ε-family; the connection is not changed by the Gauss projection and all actual flux corrections have the proven even expansion.
+
+Now set ε=a μ² with constant a>0 INDEPENDENT of mesh. Along the true **signed** graph trajectory of this perturbed launch we have
+
+    h_sgn,μ^(a)(t,v)/μ³ =
+           μ² [c_2(t,x_v)+a m_1(x_v)] + O(μ⁴).               (1)
+
+This follows by expanding first the continuum reference solution in ε: its exact continuum physical scalar density is the conserved m_ε=ε m_1+O(ε²). The actual mesh correction of order μ² depends analytically on ε and hence still has coefficient c_2(t,x) to this order. The O(ε μ²+ε²+μ⁴) corrections are all O(μ⁴). This combines a genuine nonzero matter-density perturbation with the genuine dynamical regulator residue, rather than declaring the initial static lattice effect a physical matter source. The exact same finite real-time stability estimate gives (1) uniformly along the selected regular interval, with no false arbitrary multiple-mesh evolution interchange.
+
+Define the finite threshold
+
+    a_* = max_(t∈[0,T],x∈T³) [−c_2(t,x)/m_1(x)].
+
+For any fixed positive a strictly greater than a_* (choose a margin), the coefficient in (1) has a uniform strictly positive lower bound, since m_1 has a positive minimum on the compact domain. For sufficiently fine real μ every actual local signed root then remains genuinely positive on the ENTIRE regular interval; the signed trajectory is exactly that of the ORIGINAL unmodified positive Gaussian clock. This is an explicit constructive sign criterion with a reserve of order μ², sharper than the earlier sufficient ε≫μ² condition, which was deliberately sufficient without knowing the computed leading residue. The actual conserved total positive mass has the calibrated expansion
+
+    M_μ= μ² [ C_2 + a ∫ m_1 ] + O(μ⁴)>0,
+
+and the initial physical volume is exact by the above physical scale calibration. One may impose this order-consistent total target more precisely by adjusting the density parameter by O(μ⁴) using its nonzero continuum derivative; this leaves the strict sign margin unchanged. All actual continuum geometry approaches the same vacuum solution through real finite positive-mass histories, with an O(μ²) perturbation scale rather than ε≫μ².
+
+Conversely, for a<a_* there exists some fixed reference point/time where c_2+a m_1<0 with strict margin. By continuity some nearby actual vertices and time intervals have negative SIGNED energy for sufficiently fine mesh under this prescribed signed trajectory. Therefore that trajectory cannot equal the true everywhere positive ordinary Gaussian branch throughout the full observation interval. If it already fails at initial time, it is not an ordinary physical launch; if initially strict it necessarily approaches/crosses a sign wall somewhere. This is a precise limitation of the selected order-μ² preparation and sign proof, not a proof that the different absolute-root trajectory must necessarily diverge strongly from vacuum geometry afterward. At the equality threshold, higher-order terms decide; no uniform sign conclusion is asserted there. In homogeneous examples exact conservation of local site energy makes a separate much smaller target-mass calibration possible, as previously proved for regular all-plus Kasner, irrespective of this fixed continuum-positive-density family.
+
+## Optimize the positive material reserve for a generic compatible initial vacuum
+
+For a no-adjoint-kernel vacuum reference in the proved analytic right-inverse class, any chosen positive analytic leading material density profile σ(x) can be prescribed with J=0 and the same initial V via that exact continuum constraint solve (use normal density σ/√q at the reference). Put its amplitude parameter equal to μ² rather than an additional separate a. Then (1) reads μ²[c₂(t,x)+σ(x)]+O(μ⁴). Define the nonnegative continuous required profile
+
+    r(x)=max(0, −min_(0≤t≤T) c_2(t,x)).
+
+The continuity follows from compactness of the time interval and the smooth c₂ field. Every positive σ yielding a strict leading sign at all times must majorize r (strict where needed). Conversely for any η>0 there exists a positive analytic periodic σ with r+η≤σ≤r+3η, by uniformly approximating this continuous r with a real trigonometric polynomial within η and adding 2η. That profile is a valid actual continuum constraint target even if r itself is not smooth. Its uniform sign reserve is at least η in (1). The infimum of the integrated nonnegative ordinary material reserve over such analytic strict profiles is thus
+
+    inf ∫ σ(x) dx = ∫ r(x) dx.
+
+For each fixed near-optimal σ the actual total leading dust coefficient is C₂+∫σ. This is an explicit regulator-aware physical mass budget for the ORIGINAL fixed vacuum reference and symmetric initial prep: nonnegative ordinary matter is inserted only where the actual leading signed regulator residue threatens the branch, accounting for its entire true finite-time trajectory. A global constant residue shift is not assumed and a pointwise initial correction alone need not suffice. This is an infimum at leading coefficient over positive dust perturbations independent of mesh scale; higher coefficients or altering the vacuum-compatible initial geometric correction could change the optimization class. We do not claim a universal strictly positive lower bound on the fundamental positive-Hamiltonian spectrum or the minimum quantum mass at fixed physical volume. The constructive profile is determined by the actual c₂ from the original modified signed evolution. It is not a modification/renormalization of H, removal of UV modes, or iterative projection onto the continuum solution.
+
+For this strict positive reserve family the true physical graph branch is regular with actual local per-cell scalar scale μ^5, volume scale μ³. The usual regular quantum comparison, with the conservative sufficient hierarchy enlarged for these polynomial root margins, gives actual positive-root freely propagated states recovering the fixed vacuum geometry throughout T. Select a sufficiently sharp but positive total energy spectral band around the actual calibrated M_μ to preserve the physical dust mass vanishing as μ² at every time, with negligible norm cost (as in the earlier vacuum construction). The physical Gaussian scalar magnitude control and zero-current diagnostics converge to their desired vacuum behavior. Fixed physical ħ, generic Brown propagation and an EXACT zero-energy vacuum-clock quantum state remain distinct unresolved issues.
+
+**Proof scope:** stock Lean verifies the leading sign threshold, above/below margin, local reserve addition and conserved coefficient arithmetic. Actual local original signed-stencil even expansion on the vacuum reference, positive-density constraint-family dependence, threshold optimization and genuinely positive original graph/quantum propagation are the analytic proof above.

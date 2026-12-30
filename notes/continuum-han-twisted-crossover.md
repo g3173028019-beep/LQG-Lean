@@ -1,0 +1,35 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# A genuine background two-form disorder measurement switches its dominant original Han saddle
+
+Multiplying the nth true face spin row by (-1)^(n Bp) for a *prescribed closed central two-cochain* B is an external magnetic/'t Hooft twist, not postselection on the measured flux of a configuration. Normalize all faces by their original untwisted identity value. Exact multiplying links by central bits shows that the signed finite integral Z_m[B] and central-blind Wilson commutators depend only on beta=[B], not on sheet placement. For the untwisted integral the measured rank-two saddles were subleading. Inserting a rank-two background at the **fixed balanced fugacity of the original all-spin face**, these formerly subleading, genuine noncommuting winding saddles become the leading contribution. This yields a measured finite-box magnetic free energy and a resolved crossover rather than just a saddle count.
+
+Use one fixed even microscopic torus C, cut A=3m+1, real gamma. Let beta be the elementary 12 winding flux. Put A_sheet=n3*n4, g_sheet=n1*n2. The least support in this cohomology class is A_sheet: every parallel 12 torus must contain an odd number of selected plaquettes. Equality forces exactly one per such plane, no other orientations. The discrete cube Bianchi identities force its position in (x1,x2) to be identical in all transverse planes, so exactly g_sheet minimizers contribute. A_sheet>=4. General rank-two backgrounds also work by replacing these quantities by the actual finite class minimum and its multiplicity. Let
+    Krel=2 sqrt(512 pi) (det' Delta_C)^3 /
+          [V^(3/2) product_(alpha in im beta, alpha!=0) det Delta_alpha] >0
+as measured from the preceding Klein sector calculation (without center sheet weights).
+
+At a *fixed* nonbalanced fugacity with q=|eta(t)|>0 in the certified band,
+    lim_m Z_m[B]/Z_m[0] = Z_beta(q)/Z_exact(q).
+The denominator and numerator leading configurations are in fact both measured projectively trivial flat sectors; the background merely shifts their center cochain classes. This is not the order-m^-3/2 mass of the conditioned Klein sector.
+
+At a *fixed balanced* t0 in the same certified band, guaranteed by PhysicalCenterBalance.balanced_physical_exists and its uniform exponential estimate, the measurable answer instead is
+    lim_m m^(3/2) log(m) Z_m[B]/Z_m[0] = Krel.
+Thus the imposed magnetic free energy is (3/2)log m + log log m - log Krel + o(1), with positive leading signed integrals. In this twisted ensemble the actual normalized trace of the based 12 winding commutator tends to -1 (the genuine lifts anticommute); it tends to +1 in the untwisted dominant sector. Both observations are extracted from the original integrals.
+
+## Competing saddles and tuning
+
+For true fugacities t_m in the certified band tending to a balanced root, write q_m=|eta(t_m)|. On the crossover scale
+    m^(3/2) log(m) q_m^A_sheet -> lambda in (0,infty)
+the asymptotic and an actual winding readout are
+    m^(3/2) log(m) Z_m[B]/Z_m[0] -> g_sheet lambda + Krel ,
+    < (1/2)tr [H1,H2] >_B -> (g_sheet lambda - Krel)/(g_sheet lambda + Krel).
+The two terms come from different regions of true compact link space: supplying the prescribed twist by a central sheet in the ordinary near-center winding geometry, or placing the winds in the anticommuting Klein sector so that the effective observed face signs need no sheet at all. Conditional on these components the commutator limits are +I and -I, respectively. By continuity of the true limiting face residue and its change of sign on the band, small positive q_m targets can be chosen without postulating a new action or introducing a freely reweighted center gas. At 2^4 the elementary crossover is |eta| of order m^(-3/8)(log m)^(-1/4), with four minimal sheets. When q_m tends to zero more slowly and the scaled product diverges, the sheet contribution dominates; on the smaller side, including the exact balanced point, the Klein contribution dominates.
+
+## Error control for the true signed face, including the zero of eta
+
+One cannot substitute q=0 in a proof dividing every face by q. The local all-spin depletion estimate of continuum-han-center-heat-bath.md gives directly, uniformly on the compact fugacity band, the normalized signed face quotient after extraction of the common |z1|^m factor. It is 1+O(Qp) for a positive effective center and chi_m+O(Qp) for a negative one, with chi_m=(-1)^m eta(t_m)+O(theta^m), theta<1. Here Qp is the local squared angular/boost loss, including original corner-matrix compression, not just the trace at an exactly flat center. The same bound works for any background B since its effect is exactly the physical spin-row parity. On a fixed box restrict Qp to O_C((log m)^2/m) on every face with a negligible superpolynomial error: the genuine simultaneous absolute radial and angular caps at a reduced positive coefficient and the fixed number of normal modes give this cutoff, uniformly in the certified band. Large commuting winding angles may remain; their plaquette losses, not individual winding angles, are being cut. The fixed-box compact toron and acyclic Klein analyses of the previous notes can now be used on the absolute common |z1|^m envelope, without requiring a nonzero q.
+
+In the crossover q_m is much larger than (log m)^2/m since A_sheet>=4. All minus-face remainders are relatively o(1), even after multiplying a fixed number of faces. On even periods each effective flux has even parity, so demodulation signs cancel. The ordinary chart supplies the fixed-volume signed toron coefficient times (g_sheet q_m^A_sheet)(1+o(1)); beta's Klein chart supplies its determinant coefficient with no sheet; all other rank-two charts retain at least one effective minus face, while rank-four true projective periods cost exponentially on this fixed box. At very small q_m, where relative control of a negative face would fail, bound mismatched configurations by (q_m+O_C((log m)^2/m))^A_sheet on the ordinary tube, and similarly by a positive power of this bound in each unmatched Klein tube. In particular at the exact balanced point m^(3/2)log(m) times the ordinary-tube suppression tends to zero. The matched Klein tube has an all-positive effective center choice and nonzero coefficient even then; its mismatched configurations are suppressed by the same absolute estimate. In Z_m[0] the positive-center ordinary toron leading coefficient persists with Z_exact(0)=1. This proves the stated balanced and small-side limits without claiming positivity everywhere of the signed integrand.
+
+This is UV first at fixed periods. Growing physical-volume entropy, rank-four background free energies, a continuum center-symmetry phase transition and an infrared confinement claim are not consequences. The kernel fixtures test finite sheet counting and the measured two-component algebra; true face error, saddle integration and cutoff limits are analytical.

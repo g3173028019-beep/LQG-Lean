@@ -1,0 +1,46 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Exact finite-ℏ geometric birth rate and a refinement obstruction for the true clock source
+
+Consider the original signed, non-graph-changing gravity-plus-massless-scalar Hamiltonian on a periodic N³ cubic material graph, N≥5, Λ=0, finite positive ℏ and κ and nonzero β. All conclusions here depend on the actual operator on its source core, not a choice of defect boundary condition. The ingredients are the published source [Han–Liu (2.55)–(2.68)](https://arxiv.org/pdf/2101.07659v1) and [the explicit five-half-spin shifted-volume contraction](../phenomenology/han-liu-plaquette-pure-geometry.md). The Hamiltonian is not truncated. Let s_N be the normalized single straight fundamental Wilson ring in the z direction, with an arbitrary normalized scalar Schwartz vector η. Write s=s_N⊗η.
+
+## The entire one-plaquette component, not just a witness matrix element
+
+Let P₁ be the joint edge-Casimir spectral event that the complete set of half-odd-integer links differs from its initial value by the boundary of one elementary square anywhere in the graph. Distinct squares have distinct boundaries. Fluxes and vertex volume preserve all edge-center parities. A double-plaquette word in the Lorentzian source cannot reach P₁: two different elementary squares share at most one edge, hence their boundary difference has at least six edges; two equal squares cancel completely. The scalar words are neutral even for a nontrivial scalar excitation. The original symmetric Euclidean term is the only one entering P₁H s.
+
+Group that term, separately at each starting corner of each square, into its two real orderings using L=U−U⁻¹ for the actual oriented plaquette, and D=h₋ V h₋⁻¹−h₊ V h₊⁻¹ for the two normal edges. On s, before plaquette insertion both tangential differences cannot be nonzero; the ordering with D acting first gives zero. In the other ordering, if both normal arms at that corner originally have zero spin, they remain so under the tangential L. The conjugated signed-volume operators then differ only by +S versus −S in the normal slot of the oriented triple. This changes Q to −Q, not its absolute spectral volume, so D L vanishes exactly. In particular a plaquette containing a direction along the ring has empty normal arms at all corners and gives zero, even if tangent to or overlapping the ring. An xy plaquette away from the ring also gives zero. Exactly **four xy squares at each of the N ring vertices** have one surviving corner.
+
+At each such corner the tangential plaquette gives four previously empty edges exactly j=1/2. The conjugated volume h V h⁻¹ is a function of the same angular momenta with only the local open index shifted, J→J+S, so it still preserves each physical edge Casimir. The incoming vertical pair (u,d) sits in its singlet. Exchange of these two local spinor factors interchanges the two shifted absolute volumes, hence D is odd and the surviving output has the vertical pair in its triplet. Gauss closure at the corner then requires the two horizontal half-spins to be the triplet and their coupled total to be zero; the invariant is unique. All other occupied corners are bivalent with unique invariant. Thus the computed target t_(v,q) **exhausts** the one-plaquette channel at this corner, with scalar η unchanged. Its nonzero corner physical volume is v_q=48^(1/4)(|β|κℏ/8)^(3/2); all other vertex volumes vanish. The two-axis proper sign flips and material translations relate all quadrants and ring vertices without changing the magnitude m.
+
+In terms of the independent verified source normalization [given here](hll-actual-finite-spin-computable-time-window.md),
+```
+r=(105·76^(1/4)/19−3·12^(1/4))/12,
+m²=(3/32) r² |β|ℏ/κ.
+P₁ Hs = ∑_(v on ring; four q) h_(v,q) t_(v,q)⊗η,   |h_(v,q)|=m.
+||P₁ Hs||² = 4N m².
+```
+Different supports of these states are orthogonal. For the genuine proper-time unitary U(t), differentiability at t=0 on Dom(H) gives the exact short-time coefficient
+```
+Prob_s(P₁;t) = (3/8) r² [N|β|/(κℏ)] t² + o(t²).
+```
+There is no contribution of unknown interacting moments to this coefficient. Conditioned on the ONE-PLAQUETTE event, the vector tends up to phase in norm to P₁Hs/(2√N m), a coherent sum, not a mixture obtained by inserting corner measurements. The limiting conditional Born law has exactly one new positive-volume vertex, of fixed v_q, and the longitudinal position is uniform on N sites (and each corner quadrant has weight 1/(4N)). This statement uses bounded joint spectral **events**; no limit of unbounded volume moments is inferred just from norm convergence. For two distinct ring vertices the limiting joint positive-volume probability is zero while each marginal is 1/N. The associated quadratic time scale ℏ/(2√N m) is a curvature-at-zero diagnostic, *not* a predicted finite-time probability or decoherence time.
+
+For the normalized zero-total-translation ring superposition with invariant scalar preparation from [the exact energy-fiber result](hll-actual-sharp-energy-topological-area.md), take P₁ to be the union of the parity changes from the translated ring patterns. Different possible initial rings cannot reach the same such event, since a pair would differ on at least 2N>8 vertical edges. The same total coefficient 4N m² results; the conditional location is uniform on all N³ vertices. The inversion P that anticommutes with the selected signed Hamiltonian fixes this state (axis reversal leaves the real fundamental character unchanged). Consequently its entire energy law is symmetric, ⟨H⟩=0 exactly, and its variance is ≥4N m². This state is precisely in the dynamically active winding-one tripled sector. It is not an H=0 eigenstate.
+
+## What literal graph refinement does to the original physical source
+
+Fix one geometrical straight Wilson loop on a material torus. Under standard SU(2) cylindrical subdivision of every link into p≥2 segments the coarse Wilson trace becomes the same physical loop on the pN graph; its new transverse links are exactly trivial. Write J for this actual AL embedding tensor a normalized scalar embedding mapping the chosen coarse test vector into the fine scalar source domain. For instance take the old scalar factors at the original sites and smooth normalized Gaussian vacua at the newly added sites. No statement relies on those particular vacua: P₁Hs has scalar output precisely equal to its input for every test scalar.
+
+Every fine elementary xy plaquette contains an edge outside the old cubical 1-skeleton. Its two x-oriented sides lie in adjacent y rows, which cannot both be multiples of p. This remains true at the periodic seam. If its z layer is not an old one, all its edges are already off the old skeleton. Every surviving fine source output above therefore has spin 1/2 on a genuine new edge, and is orthogonal to the **entire** image of J, on which every such edge has spin zero. Let Π be the sum of just those 4pN resolved target spin-network projections tensor the scalar identity, on the fine graph. Since ΠJ=0,
+```
+||Π H_(pN) J s|| = 2√(pN) m,
+||(1−JJ†)H_(pN)Js|| ≥ 2√(pN) m,
+||H_(pN)Js−J G_N s|| ≥ 2√(pN) m
+```
+for *any* coarse candidate G_N defined on s. This is genuine produced positive quantum volume, not a mismatch of scalar oscillator normalizations. The same result applies to a compatible nested sequence of such scalar embeddings and the single fixed cylindrical matter/gravity vector; no fine zero-translation projection is assumed in this comparison.
+
+Consequently at fixed ℏ, β, κ the raw physical generators cannot be strongly Cauchy on this common cylindrical test vector along dyadic refinement. Adding an energy origin, or any correction whose action on that vector lies entirely in the preceding coarser image, cannot cancel this measured component. Even multiplying by Z_n∝N_n^(−1/2) merely makes each new-shell amplitude bounded, not vanishing: strong Cauchy convergence of Z_n H_n on this vector *requires* |Z_n|√N_n→0 unless a counterterm itself generates new off-skeleton geometry. With varying constants the lower rate in energy units is proportional to |Z_n|√(N_n|β_n|ℏ_n/κ_n), and for the proper-time generator H_n/ℏ_n to |Z_n|√(N_n|β_n|/(κ_nℏ_n)). Fixed h and no compensating running is the direct finite-graph result.
+
+This identifies exactly what *this* naive AL refinement cannot do. It does not preclude strong resolvent convergence, convergence at fixed nonzero times despite divergent derivatives, noncylindrical physical refinement/renormalization, or continuum Einstein behavior on graph-dependent high-spin semiclassical states. The time expansion was taken at fixed N, not exchanged with refinement. No conclusion about all other LQG Hamiltonians follows.
+
+**Formal scope.** The finite core certificate proves the arbitrary subdivision off-skeleton implication at the periodic seam, channel counting, positive-quadratic normalization and the algebra turning fixed shell gaps into failure of a Cauchy sequence. The exact spin contraction is in the separately checked phenomenology module; the source, functional and limiting Hilbert-space arguments above are analytic.

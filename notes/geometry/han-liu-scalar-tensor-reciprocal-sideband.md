@@ -1,0 +1,84 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Reciprocal gravity–matter propagation on actual physical states: tensor-induced scalar sideband and the reverse phase-sensitive tensor source
+
+In the original Han–Liu signed scalar + gravity Gaussian-dust quantization, the genuine metric tensor degree can change propagation of the independent real scalar, not just be driven by its stress. A small physical initial tensor geometry (evolved by the genuine gravity Hamiltonian) induces a new scalar Fourier sideband, whose finite-clock quantum cross covariance is determined by true scalar propagation and is strictly nonzero. Conversely, a genuine pair of one-particle scalar superposition states with identical diagonal occupations but opposite relative phase drives the original tensor geometry through precisely the same symmetric off-diagonal scalar gradient coefficient. These reciprocal, genuinely dynamical signals arise on actual Gauss physical states. They are distinct from the earlier scalar-number diagonal stress and its local momentum compensation, and do not infer reciprocity merely from a formal unmeasured cubic coefficient.
+
+## 1. Actual tensor/matter source and controlled preparation families
+
+Use original Han–Liu [arXiv:2101.07659v1](https://arxiv.org/abs/2101.07659v1), Eqs (2.34),(2.55),(2.63),(2.65)–(2.68) and Appendix A, massless real additional scalar + gravity + Gaussian reference dust. This is the actual SIGNED symmetrized total physical source Hamiltonian with a chosen SA extension, on the real Gauss-invariant gravitational Hilbert tensor the scalar Schrödinger vertex Hilbert. It is not the prior pure-gravity HLL positive fourth-root generator with an invented matter term. Use forward proper material time corresponding to signed continuum C[1], Lambda=0, positive orientation and a compact regular positive-volume/dust-density chart. All quantum state comparisons use the actual fixed material graph and the actual H unitary. Source Gauss invariance and the actual coupled analytic principal convergence exact Gauss lift/finite parameter jets remain as previously established; fixed graph h→0 then smooth mesh μ→0, not at fixed Planck parameter.
+
+On the unit material torus choose real normalized mutually orthogonal modes
+    b(x)=sqrt(2) cos(2 k x),     Q=2k,
+    f(x,y)=2 cos(k x) cos(p y),       K_f=sqrt(k²+p²),
+    g(x,y)=2 cos(3 k x) cos(p y),     K_g=sqrt(9k²+p²),
+where k,p>0 are allowed 2pi Z wave numbers. Here b describes a true plus-polarized tensor traveling along the x direction and f,g are two genuine real scalar standing wave oscillators of distinct nonzero frequencies. Their scalar-mode initial canonical coordinates are the actual normalized discrete real Fourier coordinates (μ³ Σ f²=μ³ Σ g²=1 for all sufficiently resolved periodic graphs). The continuum scalar reference widths and phases are the positive canonical modes
+    w_j(t)= e^(i theta_j) F_(K_j)(eta(t))/a(t),
+    F_K(eta)=e^(−iK eta)(1−i/(K eta))/sqrt(2K),
+on the expanding flat dust trajectory a(eta)=A eta², eta>0, d eta=dt/a, with arbitrary constant theta_j chosen so w_j(0)>0 real. They satisfy the actual massless scalar linear equation and canonical Wronskian a³(w_j conjugate(w_j,t)−w_j,t conjugate(w_j))=i. This is the source scalar mode normalization, not graviton normalization. We keep every spectator mode in the actual fixed-graph Hilbert.
+
+For the gravity→scalar experiment prepare a smooth one-parameter family of actual normalized gravitational Gauss-localized coherent packets at initial material metric
+    q_ij(ε,0)=a0² diag(1, exp(ε b), exp(−ε b)),    K^i_j(ε,0)=H0 δ^i_j,
+with zero classical extra scalar/momentum center. The tensor initial metric is nonuniform for ε≠0 but has the same positive volume and initial extrinsic trace; the actual continuum momentum constraint vanishes initially for pure homogeneous isotropic mixed K, and dust energy margin remains positive for sufficiently small ε. The verified midpoint analytic lift samples this family into exact Gauss data on the real physical graph. Quantum gravity packet and scalar spectator preparations are fixed identically between the f-mode occupied state (N≥1) and its vacuum at each ε. Scalar oscillator covariances are chosen with the *same physical canonical scalar mode widths for every ε*, i.e. initial preparation as above even on the perturbed tensor geometry; this is legitimate as a specified state rather than an assertion about the ground state of each perturbed metric.
+
+At classical scalar center zero, the true metric evolves with the signed physical gravity generator; it is not a tensor profile held static. The ε derivative of its regular continuum evolution is the actual free tensor mode U(t)b(x) with U(0)=1,U_t(0)=0, satisfying U_tt+3H U_t+Q²U/a²=0. To first order ε the physical spatial metric is q=a² diag(1,1+ε U b,1−ε U b); its determinant variation vanishes, and no scalar metric components occur to first order because of the genuine tensor linear evolution of the actual signed dust branch. Nonlinear order ε² background changes are not dropped from the true evolution, but they do not enter the first sideband derivative studied here. The independent massless scalar tangent dynamics on this actual evolved background have a genuine nonzero ε variation.
+
+For each fixed ε, take actual bounded regular equal-time scalar cross diagnostic Phi_f Phi_g, where Phi_f, Phi_g are material vertex scalar smears, with bounded regular spectral field cutoffs. The two configuration smears commute at equal times, including after actual H evolution; use a Hermitian product. Its order-h occupied-minus-vacuum difference in the actual physical states is D_fg(ε,t). At each fixed graph the true signed regular finite-word proxy and localized Heisenberg action expansion give its full principal nonlinear flow Hessian contracted with the selected scalar covariance difference, as in the scalar-energy and local-constraint packets. At zero scalar center the first derivative of this quadratic scalar observable vanishes, and the Hessian is exactly the scalar *linear* tangent response on the actual ε-dependent background. Matter covariance backreaction on geometry is fully allowed in the real physical evolution; it enters this scalar-quadratic Hessian only at higher order. The full signed dynamics' analytic coupled parameter-jet convergence gives a common short positive T_reg, with smooth ε derivative of the fixed-mode response including at ε=0 and its μ→0 propagation. We differentiate the already controlled principal response family in ε, not an arbitrary finite-h expectation with an unjustified exchange of limits. Cutoffs are equal to the actual scalar values in the regular tube, and no unbounded mixed product-domain assertion about all physical states is needed.
+
+## 2. Actual tensor-induced scalar sideband at finite clock
+
+Use the source's genuine massless scalar Hamiltonian density at the regular continuum point,
+    C_S=P_phi²/(2 sqrt(q)) + sqrt(q) q^{ij} ∂_i phi ∂_j phi/2 .
+The physical scalar gradient term comes from the actual Eq (2.66) sign-average flux stencil. On the above logarithmic TT variation determinant unchanged, lapse 1 and zero shift, the genuine scalar equation to first ε order is
+    L φ = ε a^(-2) U(t) b(x) [(∂_z²−∂_y²)φ] + O(ε²),
+    L=∂_t²+3H ∂_t−a^(-2) Δ_flat .
+There is no missing volume-damping variation here: to first ε the metric determinant and its temporal derivative are unchanged, while qxx=a² unchanged and the transverse inverse metric variation depends only on x. In particular for unperturbed selected tangent w_f(t) f(x,y), z derivative vanishes and −∂_y² f=p² f. The normalized product
+    b f= (f+g)/sqrt(2)
+has nonzero g coefficient. Hence the g-mode component r_g(t) of the actual first ε derivative of the scalar f tangent solution satisfies the forced equation
+    r_g,tt+3H r_g,t+K_g² r_g/a² =
+      p² U(t) w_f(t)/(sqrt(2) a²),
+    r_g(0)=r_g,t(0)=0 .
+The initial derivative vanishes because scalar canonical preparation is fixed independent ε and inverse-volume kinetic coefficient has zero TT variation. Other derivative components, including f itself and all genuinely allowed sidebands of spectator modes, need not be discarded; this is the exact first derivative projection of the true coupled equations onto g. In conformal time, the actual dust retarded kernel for any nonzero K is
+    G_K(eta,xi)=sin(K d)/K + [sin(K d)−K d cos(K d)]/(K³ eta xi),   d=eta−xi≥0 .
+Since a r_g solves the same massless scalar conformal second-order equation with source a³ times the proper source, we obtain
+    r_g(eta)=p²/[sqrt(2) a(eta)] ∫_(eta0)^eta G_(K_g)(eta,xi) a(xi) U(xi) w_f(xi) d xi .
+No static tensor scattering approximation is made: U(t) is propagated by the original gravity tangent at each time.
+
+At ε=0 the f oscillator and g mode are independent, hence D_fg(0,t)=0, while for ε small the occupied-mode covariance, exactly relative to common vacuum, yields
+    D_fg(ε,t)=2 N Re[conjugate(w_f,ε(t)) w_g,ε(t)],
+where w_f,ε and w_g,ε denote the f and g components of the selected initial f mode's actual linear complex scalar evolution on the ε trajectory. In particular w_f,0=w_f and w_g,0=0, so the actual physical sideband derivative is
+    ∂_ε D_fg(0,t)=2 N Re[conjugate(w_f(t)) r_g(t)] .
+This is a phase-sensitive matter covariance of two distinct material modes at a true finite physical time. It is determined by the genuine scalar propagation in the actual nonuniform tensor background, not by hand changing oscillator frequencies. The exact normalized scalar quantum state difference, gravity initial coherent displacement and true full physical evolution all enter the measurement.
+
+It is strictly nonzero over a common finite proper interval. Choose T_*>0 within T_reg small enough that U(t)≥1/2 and |w_f(t)/w_f(0)−1|≤1/8 for 0≤t≤T_*, and eta(t)−eta0≤pi/(2 K_g). Such a physical interval exists with explicit Gronwall choice on this regular background (bound the max row-sum of the two first-order wave systems on T_reg; their derivative bounds give the stated closeness), independent of h,μ. Then for 0≤s≤t≤T_*, Re(conjugate(w_f(t))w_f(s))≥|w_f(0)|²/2 by the elementary two-factor error estimate, and G_(K_g)(eta,xi)≥2(eta−xi)/pi for eta−xi≤pi/(2 K_g). Hence
+    ∂_ε D_fg(0,t)
+       ≥ [sqrt(2) N p² |w_f(0)|²/(2 pi a(eta))] ∫_(eta0)^eta (eta−xi) a(xi) d xi
+       > 0,      0<t≤T_* .
+This is a genuine positive finite-clock scalar cross response to the true tensor motion. No fixed-mode h or μ dependence was used in choosing the physical short time. For sufficiently small positive ε the actual smooth response difference has the corresponding positive sign, rather than a formal density of a virtual sideband at T=0. Strict positivity concerns the specified finite resolved observable derivative, not an all-frequency propagator.
+
+## 3. The same coefficient generates the reverse phase-sensitive tensor response
+
+The two-mode f,g scalar matrix element of the true TT-induced variation of C_S is fixed by the source, not selected independently to fit the sideband:
+    V_fg= int b [(∂_z f)(∂_z g)−(∂_y f)(∂_y g)] = −p²/sqrt(2).
+Indeed f and g share transverse p, and their derivative product has cos(2kx) projection p²/sqrt(2), with z zero. The finite Fourier coefficient is checked in Lean. The same symmetric coefficient V_gf=V_fg gives the cross term in the actual cubic canonical generator for tensor amplitude U_b and scalar amplitudes Phi_f,Phi_g,
+    C_int,fg^(3) = a U_b V_fg Phi_f Phi_g .
+In scalar Hamilton equations this gives the reciprocal off-diagonal scalar mixing force −V_fg U_b Phi_f/a² (and the reverse f-from-g), exactly the sideband coefficient above. In tensor Hamilton equations the same term yields tensor force −kappa V_fg Phi_f Phi_g/a². This is the mixed third derivative of the actual massless source C_S, not two unrelated phenomenological couplings. Transverse determinant removes kinetic scalar variations; the only selected mixed coefficient is the genuine scalar gradient metric derivative.
+
+Now prepare initial gravitation homogeneous (ε=0) with the same true normalized physical gravity packet between two scalar physical preparations
+    |+> = (|1_f,0_g>+|0_f,1_g>)/sqrt(2),
+    |−> = (|1_f,0_g>−|0_f,1_g>)/sqrt(2)
+in the actual true scalar Schrödinger squeezed basis at zero scalar center, with all spectators identical. Exact scalar states have norm one and are orthogonal; the two states have identical diagonal scalar occupation of both modes, so all diagonal mode energies and covariances cancel in their difference. Relative phases of the basis are the specified positive real initial w_j. Their equal-time f/g cross covariance difference in units h is exactly 2 Re(w_f(t) conjugate(w_g(t))) in the tangent propagation. This is not a classical mixture of f and g. The actual occupied-state Hessian transfer for these centered finite Hermite envelopes gives the same continuum covariance in the true full source evolution, while the induced tensor geometry is the full nonlinear matter stress response, not an independent tensor excitation.
+
+Let R_b(t) be the actual order-h plus-minus difference of true AL material transverse-face b-smear, initially zero with zero initial proper-time rate. The tensor projection argument of han-liu-scalar-local-tensor-constraint-propagation.md now gives
+    R_b,tt+3H R_b,t+Q² R_b/a² =
+      sqrt(2) kappa p²/a² Re(w_f(t) conjugate(w_g(t))),
+    R_b(0)=R_b,t(0)=0 .
+Its retarded solution uses the same genuine gravity G_Q and the right-hand side. On a shorter mesh/h independent regular finite interval with both |w_j(t)/w_j(0)−1|≤1/8 and eta−eta0≤pi/(2Q), the right-hand side has strictly positive real coefficient and G_Q is positive. Consequently R_b(t)>0 for every strictly positive clock in that interval. Only the f-g relative quantum coherence changes between the two preparations; all scalar diagonal contributions cancel. Thus the reverse tensor response is genuinely phase-sensitive and tied to precisely the same off-diagonal effect that the real tensor caused in the first experiment. This extends the previous scalar-number diagonal TT response, while the first experiment establishes actual feedback in the opposite direction. It also provides a physical discrimination of scalar coherence via material quantum geometry.
+
+## 4. Actual scalar symplectic consistency under mixed propagation
+
+At each initially fixed ε the true scalar tangent generator is quadratic and real on the actual physical graph scalar phase space, with gravitational coefficients evaluated on the true ε-dependent zero-scalar background. Its exact finite-dimensional Hamilton flow preserves the canonical scalar symplectic form. In continuum that form for a pair of solutions z_1,z_2 is the conserved Klein–Gordon form
+    W(z_1,z_2)=∫ sqrt(q) [z_1 conjugate(z_2,t)−z_1,t conjugate(z_2)] .
+Conservation follows directly from the genuine scalar divergence-form equation with real symmetric spatial metric; integrating the spatial terms by parts on the torus cancels them, including the actual time-dependent determinant derivative. At first TT order the determinant has zero variation and the chosen real mode couplings are symmetric as above. Thus the f↔g sideband mixing is consistent with preservation of the actual normalized physical scalar commutators/inner product structure, rather than arbitrarily adding a transition to a free scalar evolution. This canonical conservation requires no finite-mode truncation of the true graph dynamics: the whole fixed graph evolves symplectically in the tangent matter sector. Only the selected derivative projections are reported. Finite-packet quantum inner products remain positive by the actual scalar Schrödinger Hilbert and source physical Gauss reduction; no global fixed-h continuum scalar Fock representation is inferred.
+
+HanLiuScalarTensorReciprocalSideband.lean kernel-checks the actual off-diagonal transverse Fourier coefficient and its common symmetric Hamiltonian algebra, first cross covariance scaling and explicit short-time phase-margin inequality. The original quantum state/domain and regular principal transfer, true coupled equations and retarded finite-clock solutions, scalar symplectic conservation and independent matter/geometry measurements are analytic and explicitly scoped. The result concerns the original signed source on a finite regular proper interval with resolution and semiclassical limits in the stated order; it does not assert long-time conversion, finite-Planck UV renormalization, a nonlinear general-mode scattering S matrix, graph-changing dust dynamics or full vacuum QSD/Master quantization.

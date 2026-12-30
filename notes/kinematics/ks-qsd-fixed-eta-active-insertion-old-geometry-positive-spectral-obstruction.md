@@ -1,0 +1,62 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Fixed-eta actual active graph insertion: exact preserved old volume and geometry but inequivalent positive physical spectral forms
+
+Passive serial subdivisions and planar middle loops have exact genuine physical-cylinder descriptions in earlier packets. A different question is whether an ACTIVE interior geometric insertion can be made invisible to the original positive scalar dynamics merely by preserving every old coarse readout and the total bare volume. Here provide a concrete fixed-eta counterexample to that natural product/cylindrical-style equivalence, using a connected genuine fine graph with added active stretched zero-volume stars. Its old geometric cylinder and total initial volume are EXACTLY unchanged, yet the full ordinary QSD raw outgoing channels yield a strict difference of actual positive-frequency physical spectral preparation forms, uniformly over compatible reflection-symmetric original-space extensions/generalized riggings. This is a scoped obstruction for a specified genuine active insertion, NOT a theorem that no renormalized correlated physical active Regge refinement map could exist.
+
+## Genuine connected coarse/fine path geometry, with no passive-area fiction
+
+Start from any earlier genuine connected coarse old graph and its fixed original active-star regulator balls. Choose a normalized actual coarse geometry state x of positive exact total AL volume eigenvalue v_x>0, for example the product of actual positive-volume central eigenvectors on its old separated stars. All old protected middle spins and true coarse old boundary readouts remain as before. Pick a tiny region interior to a chosen coarse cell, avoiding its old active regulator balls and prescribed coarse boundary surfaces. Add a small connected dipole consisting of two genuine surrounding four-ray vertices with outgoing spins (j,j,j,3j), joined along their matching four link colors. The realization uses genuine analytic radial rays and middle links, with the same independent-address ordinary fresh-arc prescription at each of these two additional active stars. Their collinear-internal flux shape is the true stretched Gauss-invariant intertwiner, not a claim that the four spatial tangents are coplanar. Each new star is a genuine noncoplanar active geometry-address of EXACT zero AL volume and has nonzero spin/area on its actual new links. Let z be their normalized product invariant intertwiner state on this true dipole. It is an exact zero TOTAL new-star volume eigenstate.
+
+Connect the added dipole to the old graph at the actual intersection of a chosen untouched old middle segment and one new dipole middle segment. Realize an inserted planar four-germ hub at this crossing, outside all active balls, and use the product of the two exact serial continuation intertwiners at the hub (each line's matching spin pair contracts by its invariant identity). This is a genuinely gauge-invariant connected fine graph, not a disconnected spectator artificially declared local to the cell. The two completed path holonomies are independent products of actual Haar segment holonomies; gauge invariance at the common planar hub leaves both completed products invariant. Thus the actual cylindrical pullback of each old completed holonomy is exactly preserved, and the old and added link Hilbert factors have their independent Haar measure in this chosen continuation subspace. All actual coarse end flux actions near the unchanged old active vertices are the same. A coarse boundary surface avoiding the inserted interior sees exactly its old transverse punctures and spin spectrum. The actual added internal links, by contrast, have nonzero real areas and their own Wilson/curvature observables.
+
+At the planar hub all genuine tangent-triple signs vanish, so its AL volume and local original ordinary E/T contributions vanish (including the temporary spinor factors, which do not change these tangents). No old active ball has been modified. This gives a true original raw-chart isometry I from the coarse graph into the fine graph, by the old path multiplication and adjoining the two actual new-star z states on the independent factors. The isometry is on the genuine old central and radial history spaces, with the fixed new source and hub intertwiners, not a replacement of the old geometry by a fitted continuous shape. On the unchanged old active factors all ordinary old actions and volume intertwiners are exact. On this actual bare insertion
+
+    V_fine I x = v_x I x,      V_coarse x=v_x x,
+
+because the new stars and planar hub have exact zero AL volume, not asymptotically negligible volume. This is a fixed eta statement for every chosen sufficiently large admissible finite j; no high-spin limit is part of the following coarse/fine obstruction.
+
+## The full original raw scalar acquires an actual orthogonal outgoing channel
+
+Use the same actual original QSD I forward ordinary E/T prescription and its selected post-symmetric gravity H as the existing common scalar model. On the genuine independent old/new star chart, the old local action is H_c⊗I and the new local contribution is I⊗H_d; the hub is inactive. This exact separation applies to the specified original actual graph sectors, including their chosen fresh-arc paths at the separated stars, not to an arbitrary new active graph that changes old regulator actions.
+
+From the exact previously proved genuine stretched zero-volume ordinary E departure (or from the newer full T selected channel), H_d z≠0. One can select, for instance, a true one-arc mixed Euclidean output at the first new star, which no Lorentzian two-arc contribution from its bare state reaches. Choose j sufficiently large to ensure the real history old-stub and independent-arc conditions throughout the finite raw word collar (the earlier exact one-arc coefficient is valid in this family). All nonzero new-star departures have fresh actual graph labels and are orthogonal to the unchanged added dipole bare state z. The old coarse H matrix stays entirely in the unchanged z factor. Total AL volume preserves these graph labels and acts on each independent star factor. Therefore with the selected common scalar squared frequency Θ_c=−2 W_c H_c W_c and Θ_f=−2 W_f H_f W_f, one has the exact true raw identity
+
+    Θ_f I x = I Θ_c x + ξ,
+    ξ = −2 sqrt(v_x) W_f (x tensor H_d z).
+
+The old component uses the exact equality of the actual volume wings on the unchanged z zero-volume factor. The new component is orthogonal to the image of the coarse original chart because it has actual new-star graph excitations, and W_f preserves that orthogonality. Its squared norm is
+
+    ||ξ||² = 4 v_x <H_d z,(v_x I+V_d) H_d z>
+            ≥ 4 v_x² ||H_d z||² > 0.
+
+Here the actual old x is an exact volume eigenstate; V_d is the actual nonnegative added AL volume on the resulting new graph channels. No positive-rate or low-volume division is used anywhere in this calculation. It follows exactly at the fixed physical eta that
+
+    ||Θ_f I x||²−||Θ_c x||² = ||ξ||² = M >0.
+
+This is stronger than merely observing that old and new Hamiltonians count different sites. It is an actual quantitative raw second-moment gap for states with EXACTLY the same old cylinder data and total bare volume.
+
+## Distinct actual positive physical spectral preparation forms
+
+Take genuine compatible reflection doubles of both charts, using the same reflected old geometry and the appropriately reflected new insertion, and denote the normalized even raw sources x_e,c and x_e,f=I x_e,c. For any compatible original-space self-adjoint extension or generalized unit-lapse spectral dilation A_c,A_f with their actual raw isometries J_c,J_f, let μ_c,μ_f be the actual spectral probability measures of these raw sources for the physical squared-frequency variables. The original finite powers used above are in the common raw domain and their moments are exactly those of the respective spectral measures. They are even by reflection. Hence
+
+    integral_(λ>0) λ² (dμ_f−dμ_c)= M/2>0.
+
+The two fourth moments are finite and extension-independent because the original second raw action stays in a finite true graph collar on each source. The actual difference measure on λ>0 has total variation at most one. Choose a>0 small and b finite large. The absolute low-tail λ<a contribution is ≤a²; the high-tail λ>b contribution is ≤b^(-2)(||Θ_c² x_e,c||²+||Θ_f² x_e,f||²). Thus both can be made at most M/8, by fixed choices independent of the compatible extensions/dilations. Let a smooth 0≤g≤1 have compact strictly positive support, be one on [a,b], and put f(λ)=λ g(λ). The exact actual positive-frequency filtered physical norm difference then obeys
+
+    ||f(A_f) J_f x_e,f||² − ||f(A_c) J_c x_e,c||²
+      = integral_(λ>0) λ² g(λ)^2(dμ_f−dμ_c)
+      ≥ M/4>0.
+
+These are actual positive scalar group-average preparation forms: use the established true auxiliary gravity source M_vol^(1/2)x with scalar momentum profile sqrt(|p|) f(p²), spectrally separated from zero, in each actual original unit-lapse rigging. The assertion concerns their physical inner products as originally defined, not an artificial difference caused by independently normalizing the two filtered vectors. In particular at least one genuine compact positive-frequency physical preparation distinguishes the fine and coarse source although their old cylinder and exact bare total volume agree. No assumptions about a unique self-adjoint extension or the unrestricted raw graph spectral type are needed.
+
+Consequently a physical isometry extending this NATURAL product/cylinder insertion cannot both intertwine all positive scalar spectral filters and map the corresponding given original raw tests to their fine physical preparations: it would preserve the just-compared norms. The no-go is not based on comparing a Lorentzian proxy to an unrelated original H.
+
+There is also a direct new-geometry spectral witness if desired. Choose y a normalized selected new-star one-arc actual target of the fine ξ, with old x unchanged and the other new star bare, so its Θ_f cross entry with I x is nonzero. In a genuine odd-reflection target versus even source, the positive spectral first cross moment is half the raw one. The same compact low/high tail argument with one power of λ gives a real positive-band fine physical test of I x with nonzero actual original-range overlap onto this new-arc geometry. A physical identification requiring the newly attached genuine arc degrees to remain in their bare geometry source cannot reproduce that observed original fine outcome merely by declaring the new stars spectator identities. This statement retains actual geometry measurement failure in a generalized dilation, rather than assuming an original-range projection is the identity.
+
+## Scope: fixed eta active insertion is not passive subdivision
+
+At fixed eta, the actual old geometry data and initial total volume do not determine the actual positive physical spectral form under an arbitrary interior ACTIVE insertion. The additional genuine internal spin/area degrees and their original E/T action matter despite their exact zero bare volume. This construction preserves old completed paths and specified coarse boundary data exactly, and uses a genuine connected graph with inert planar hub; it is not the passive bivalent refinement whose complete physical evolution was exactly proved invariant earlier. It is also not a specified smooth classical metric-faithful Regge stellar refinement: the inserted active bubble is an actual quantum degenerate-shape geometry with nonzero internal area, and it is this natural product continuation map that fails. A correlated renormalized active refinement embedding could potentially alter the new source/readout assignment; this argument establishes neither its existence nor impossibility. No metric reconstruction or claim about the generic continuum limit follows from the fixed-eta obstruction.
+
+Lean verifies the exact old/new raw split algebra, strict second-moment gap, reflection and compact-tail budget. The true graph/hub Haar isometry, original local new-star amplitude, exact orthogonality of original graph channels, AL volume factor and actual unit-lapse positive spectral form are analytical.
+

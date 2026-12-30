@@ -1,0 +1,31 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# The surviving diffeo dipole distinguishes time-reflected closed de Sitter slices at full Wilson contrast
+
+This packet connects the previous two-pole gravitational qubit to *actual* connection holonomies and to a full classical four-dimensional vacuum solution with Λ>0. A sum/trace state survives flat BF evaluation; the other dipole direction is a precise oriented nonabelian magnetic observable that is invisible on flat connections, sometimes invisible even on curved ones, and maximally distinguishes two genuine de Sitter Cauchy data with **identical intrinsic metric and identical one- and two-loop Wilson traces**. This is not inferred from an arbitrary tuple of SU(2) matrices unattached to gravity.
+
+## Exact wavefunction on any AL connection of the marked dipole
+Let g₁,…,g₄ be the four transports along the pole-to-pole edges. Gauge-fix edge four; the three physical fundamental loops are Uᵢ=gᵢg₄⁻¹ (using opposite root conjugates all three and does not change any result). Write Uᵢ=sᵢ I−i aᵢ·σ with real vectors aᵢ. In common spin-network normalization suppressing the same four Peter–Weyl factors, a matched dipole intertwiner B has wavefunction
+       Ψ_B=Tr_(singlet)[ B Π (U₁⊗U₂⊗U₃⊗I) Π ],
+where Π projects four actual half-spins to total zero. The diffeomorphism-invariant two-dimensional multiplicity corresponds to B=I and B=Q=J₁·(J₂×J₃), equivalently the two orthogonal chiral projectors. Direct SU(2) contraction gives
+ Ψ_I=2s₁s₂s₃+(2/3)Σ_cyclic sₖ aᵢ·aⱼ,
+ Ψ_Q=(i/2) det(a₁,a₂,a₃)
+    =−(i/8)[Tr(U₁U₂U₃)−Tr(U₁U₃U₂)] .
+Indeed Tr_sing Jᵢ·Jⱼ=−1/2 by the Gauss sum, while Tr_sing(Q J₁ᵃJ₂ᵇJ₃ᶜ)=ε_abc/16 from Tr_sing Q²=3/8. Tr_sing Q=0 and permutation/reflection symmetry eliminates the unwanted lower-rank Q terms. The uncalibrated group trace is the two-dimensional fundamental character. Under a simultaneous even rotation of the four edges the ordered-word difference is invariant; the common orientation fixes its sign. The chiral projectors B_±=(I±4Q/√3)/2 have complex-conjugate wavefunctions and hence identical probabilities for *every* commuting holonomy multiplication measurement on a single prepared state, despite perfectly distinguishable signed-grasp eigenvalues. A coherent input or the actual ordered Wilson difference is not the same passive comparison.
+
+On simply connected S³, BF flatness leaves a single flat holonomy class: Uᵢ=I. Then Ψ_I=2 and Ψ_Q=0. Thus its flat physical vacuum functional kills exactly the latter of the two surviving dipole directions. Imposing 3+1 gravitational Hamiltonian constraints is NOT imposing flatness of the Barbero connection, as the next explicit evaluation demonstrates. More generally a zero triple determinant does not prove flatness or even pairwise commuting loops.
+
+## Nonperturbative full 3+1 evaluation, with real matter-free de Sitter geometry
+Realize the round S³ as SU(2)=unit quaternions, with the previous poles at I and −I. Let ϑ=g⁻¹dg=2τᵢsᵢ, τᵢ=−iσᵢ/2, for left-invariant coframe with unit round metric Σsᵢ². Along the four meridians g_l(λ)=exp(+iλ n_l·σ), 0≤λ≤π, use the regular tetrahedral directions n_l=(+++),(+−−),(−+−),(−−+) divided by √3. They are precisely the four embedded edges with the A₄ stabilizer used before. On ds²=−dt²+a(t)²dΩ₃², the torsion-free spin connection Γ=ϑ/2 (Cartan equation), and with K=+½∂_t q the extrinsic one-form Kᵢ=ȧsᵢ. Thus the genuine Barbero A=Γ+γK is αϑ, α=(1+γȧ)/2. With parallel equation U'=−A(path')U each edge transport is exactly exp(−iπα n_l·σ), requiring no loop expansion or regulator. Alternative overall conventions reverse a calibrated interpretation of signs.
+
+Set C=cos(πα), a_q=sin(πα)/√3, so C²+3a_q²=1. Each Uᵢ scalar is C²−a_q² and each offdiagonal aᵢ·aⱼ=4a_q²(C²−a_q²). The true triple determinant, however, is
+               D=16 a_q³ C=(16/(3√3))cos(πα)sin³(πα) .
+One quick geometric proof: right multiplication by the fourth inverse preserves the oriented quaternion determinant. Subtract its row from the other three and expand on the scalar column. The source also multiplies all three actual relative quaternions directly. The sharp bound follows from
+ (x+3y)^4−256y³x=(x−y)²(x²+14xy+81y²), x=C², y=a_q².
+Thus |D|≤1 and both endpoints are genuinely attainable. At the time-symmetric slice α=1/2 all three aᵢ lie in the plane normal to n₄; D=0 even though F(A)=α(α−1)ϑ∧ϑ is nonzero and the three elementary holonomies are noncommuting. It is specifically orientation sensitivity that vanishes there.
+
+Take the actual closed de Sitter solution a(t)=H⁻¹cosh(Ht), H²=Λ/3, γ>0. Equal proper times on opposite sides have α(−t)=1−α(t). Consequently the entire set of fundamental single- and two-word character data for U₁,U₂,U₃ (including inverses) agrees but D changes sign. At
+                 t=±H⁻¹ asinh[1/(3γ)]
+the two α values are 1/3 and 2/3, so D=+1 on the contracting and D=−1 on the expanding branch in the given convention. The three elementary relative holonomies there are pure imaginary unit quaternions with mutually orthogonal axes; all their nontrivial single and distinct-pair traces vanish, while Tr(U₁U₂U₃)−Tr(U₁U₃U₂)=∓4, the full permitted SU(2) contrast. The aligned two-pole gravitational dipole therefore identifies a time orientation that shorter trace data miss. At t=0 its first derivative is nonzero although the local metric time derivative vanishes. This is a relational/marked slice comparison in a single time-oriented constrained spacetime, not an assertion that the qubit is invariant under arbitrary changes of slicing or that a BF theory fails on its intended domain.
+
+**Grade.** Lean checks the full quaternion ordered-character identity, the three actual meridian relative holonomies' signed determinant and pair contraction, and the sharp extremal factorization. The magnetic singlet trace and de Sitter/Barbero calibration are analytical geometric derivations here.

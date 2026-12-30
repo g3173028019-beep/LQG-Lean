@@ -1,0 +1,39 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Geodesic volume, an exactly area-matched regular block, and the first shape curvature
+
+Inputs and scope: the routed oriented HHR Gram of horizon-curved-gram-readout.md; a sphere of curvature +R^(-2); convex tetrahedral region bounded by the four chosen outward hemispheres, face areas on the branches chosen by the connection. The result is its actual Riemannian geodesic 3-volume. A marked-horizon Wilson shape operator is NOT postulated equal to the standard bulk Ashtekar–Lewandowski volume. Curvature class/volume are different from the already formalized bare oriented parallel-transported triple.
+
+## Direct volume with no dihedral sign ambiguity
+For four oriented outward unit face normals N_i in Euclidean R^4 with positive definite Gram G, the spherical tetrahedron is {v in S³: N_i.v<=0 for all i}. The rows are independent, so the cone is pointed and this gives a single convex chamber. For standard isotropic X~N(0,I_4), X/|X| is uniform on the unit S³ and Z_i=N_i.X is a Gaussian with covariance G. Unit-volume V(G)=2pi² P(Z_1<=0,...,Z_4<=0). Signs matter here: replacing a face normal by its negative can choose a different chamber although det G is unchanged.
+
+This yields a rigorous one-dimensional integral, including proper behavior close to Gram degeneracy. Write g_ij=Gij, G(t)=(1−t)I+tG; it stays positive definite for 0<=t<=1. Differentiating the Gaussian characteristic function gives partial_{g_ij} p_G=partial_i partial_j p_G (one unduplicated off-diagonal), and integration by parts over four half lines gives the joint 2D density at 0 times the conditional 2D orthant probability. For the remaining k,l let S=G(t)_{kl,kl}−G(t)_{kl,ij} G(t)_{ij,ij}^{−1} G(t)_{ij,kl} be their real conditional covariance and r_kl|ij=S_kl/sqrt(S_kk S_ll). The bivariate wedge formula P=1/4+arcsin(r)/(2pi) follows by polar integration on two independent centered normals. Therefore
+ V(G)=2pi² [1/16+sum_{i<j} integral_0^1 {g_ij/[2pi sqrt(1−t²g_ij²)]} {1/4+arcsin(r_kl|ij(t))/(2pi)} dt].
+For curvature radius R multiply by R³. For the spherical u=24/25,v=7/25 example the HHR outward off-diagonals in lexicographic H1,H2,H3,H4 order are exactly
+ (0, 7/50+sqrt6/6, sqrt2(25+24sqrt3)/100, 8sqrt3/25, 7sqrt2/50, sqrt3/3).
+Independent exact determinants establish positivity. Direct integration of the integral on 1400 rational interval cells using outward mp intervals gives 4.1127 < V/R³ < 4.1171 (horizon_spherical_orthant_certificate.py). No fit or Monte Carlo. We do not assign ordinary hyperbolic volume to the opposite double-sheeted case. In this generic example the HHR orientation choices may use complementary face branches, so no blanket numerical identification of its four spin area eigenvalues with all four oriented face areas is warranted.
+
+## A true exactly area-locked tetrahedron where the raw triple vanishes
+Let all four holonomy angles equal pi/4, with A=(I+i sigma_x)/sqrt2, B=(I+i sigma_y)/sqrt2, C=A^-1, D=A B^-1 A^-1=(I+i sigma_z)/sqrt2. Then ABCD=I. The Wilson data are a=b=c=d=sqrt2 and
+  x=y=w=1, z_bare=2, R=z_bare−w=1, T_bare=0, (F_x,F_y,F_w)=(−1,−1,−1).
+Indeed the first and third bare normal axes are antiparallel. HHR raw axes in H1,H2,H3,H4 order are y,x,z,−x; each of the four triple tests (123,134,21(O1·4),32(O3^-1·4)) is −1. Flipping all four supplies the unique outward sign choice. With H=exp(−i beta n_out.sigma) all four genuine areas use the same small branch 2beta R², without a central-lift subtraction. The routed outward Gram is the 4×4 IDENTITY, hence this is one spherical orthant: all face areas are pi R²/2 and V=pi² R³/8. No dividing by or attempting to take absolute value of the vanishing bare triple recovers this volume.
+
+Take the actual finite TQFT levels K=k+2 in 4N, four equal doubled labels j=K/4−1. Let A_j=u sqrt[(K/4)²−1] be their common exact spin area (u=4pi |gamma| l_P² in the standard area convention). At the chosen macroscopic conjugacy angle, one can match ALL FOUR area eigenvalues with a single curvature radius
+ R_K²=2A_j/pi; V_orth/A_j^(3/2)=sqrt(2pi)/4.
+This fixes the curvature scale *for this readout*, not the size of the entire spacetime. If an independently fixed R or other IH macrostate constraint is imposed, this matching must be tested afresh. It does not change the actual fusion block or its individual area eigenvalues.
+
+These data are accessible in true four-puncture fusion states. Even where equal conjugacy angles admit distant reducibles, this noncommuting irreducible point lies at tau=pi/3 strictly inside the allowed (0,pi/2). Take allowed intermediate channels h near K/3−1 on the step-2 lattice and a normalized smooth packet of width L~sqrt(K) in channel index, phase chosen for the target azimuth in the actual tridiagonal gauge. For any fixed Wilson curve used above its coefficient error is O(L/K+1/L), by Taylor expansion of the interior recoupling rows and the finite shifts of the smooth envelope; same bound holds for fixed products by telescoping. Thus on this physical packet each true trace has RMS error O(K^−1/2) about its indicated classical value. To estimate the classical volume/shape operationally, the acceptance projectors for windows of radius eps_K=K^−1/4 around a candidate triple X,Y,W leave the packet close even when performed sequentially: the norm difference of the product from identity on the state is bounded by the sum of individual rejection norms, each O(K^−1/4). In this positive oriented neighbourhood V(G) is analytic. This gives a bona fide convergent restricted readout, not an exact finite-k simultaneous sharp measurement or a uniquely selected quantization of V.
+
+## Fixed-area shape Hessian: regular volume stationary and strictly maximal locally
+The Gaussian formula yields, near G=I with off-diagonal g,
+ V(G)/R³=pi²/8+(pi/4) sum_{i<j} g_ij+(1/2)(g12 g34+g13 g24+g14 g23)+O(|g|³).
+Derivation: the density derivative integrated over the half-lines gives pi/4 per off-diagonal; the second mixed derivative at independence vanishes when the two edges share a vertex, since the univariate normal density has derivative 0 at 0; for disjoint edges it gives 2pi²/(2pi)²=1/2. Diagonal second derivatives vanish for the same reason. Local analyticity follows on the compact positive definite neighbourhood. Let p=x−1,q=y−1,r=w−1. With external angles fixed at pi/4 and the same outward branch, each pair g is minus one of p,q,r, twice. The exact Fricke constraint is
+  p+q+r=p²+q²+r²+pq+pr+qr+pqr,
+  2(p+q+r)=p²+q²+r²+(p+q+r)²+2pqr.
+Thus the linear term of V vanishes ON the two-dimensional shape surface and
+  V/R³=pi²/8−(pi−2)(p²+q²+r²)/4+O((|p|+|q|+|r|)³).
+This is a strict fixed-face-area local maximum of the spherical geodesic volume, including both perturbation directions; no global extremizer or finite-spin maximum is inferred. HorizonSphericalVolumeHessian.lean verifies the exact Fricke expansion/constraint.
+
+The Hessian has a finite noncommuting trace cost. Write P=X−I, Q=Y−I and the natural local positive quadratic form Q_shape=P²+Q²+(P+Q)², the tangent relation being r=−p−q. Regardless of the state, even for a mixed density, 2Q_shape=(2P+Q)²+3Q²; positivity of (2P+Q±i sqrt3 Q)^*(...) gives
+  <Q_shape> >= sqrt3 |<i[P,Q]>|=2sqrt3 sin(theta) |<Z−W>|.
+Since R=1 at the regular orthant, on every genuine packet concentrating there this forces an order-1/K cost for the **quadratic** local volume deficit [(pi−2)/4]Q_shape. It is not an unconditional theorem about the exact eigenvalue of an unspecified quantum bulk volume; see the explicit selfadjoint shape ordering and fixed-classical-radius assumptions above. No new scalars, matter action, or phenomenological observation has been imported.

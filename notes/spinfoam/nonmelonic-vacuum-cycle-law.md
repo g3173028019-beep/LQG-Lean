@@ -1,0 +1,6 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Sharp vacuum cycle law for six small-face diagrams (analytic candidate)
+b=0 complements φ, high cycle unique normalized cups, V_m=fixed phase D^-m/2 times integrated cyclic trace M_fi; expand low edges by pωpω, compact anchor. Compact cells extend triangle kernel law:
+lim d^(m−2)Tr∏M_fi=[4π/(1+γ²)]^(m−1)∫CP¹×ℂ∏Xf_i dμ d²b.
+Keep m−1 spanning path kernels to dominate C_k d(1+n s)^−k. Chart t_i/n,t1=0 with steps bounded by ∏(1+|t_{i+1}−t_i|)^−k integrable k>2; if separated from first by ≥π/4 some path step≥π/(4m) so exceptional integrated row O(n^-k) instead of O(n^-2). Compact scaled limit Fourier Xf, cyclic convolution m−1 inversions, each [4π/(1+γ²)]. Global sharp cycle cell majorant already summable at D^(m−2), hence DCT over low rays/positions. Positive since all Xf≥0 and geodesics through common positive ball. b=0 all large labels n, bounded0. Eq27 intermediate matching: 2FA (1,1,1,1)n, 2FB(1,0,0,1)n,4FA(1,1,0,1)n,4FB(0,0,1,0)n,4FC same forced i1 both, i2,i3,i4=0;4FD same i1 both,i2,i3,i4=n. Absolute tails asymptotic cK^-5 (2F),cK^-1 (4FA/B/C),cK^-3 (4FD), c>0. E upper only. Reported numerical −5 b=1/2 not same proven constant. No global melon upper.

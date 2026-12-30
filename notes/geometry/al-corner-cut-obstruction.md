@@ -1,0 +1,9 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Coarse whole-face AL volume under vertex cutting
+
+For a convex polytope with a local homothetic vertex cut t, old face vectors are F_i(t)=F_i(0)+t²G_i and the new face is t²G. True volume is V(t)=V0-vt³. Each fixed orientation-sign AL cubic grasping is a polynomial in t² of degree ≤3. Its modulus cannot equal a fixed calibrated V(t)² on an interval: the latter has a nonzero cubic term in t. There are only finitely many signs even if the embedding is chosen with t. 
+
+For the five-face tetrahedral frustum put u=t². All sign choices yield Q=4(1−u)^2(p+qu), p,q integer |p|,|q|≤4, |p+q|≤6. The required ratio is g=((1+t+t²)/(1+t))². The t=1/2 and t=1/3 calibration would entail 1521n=784m with 1≤n≤20, 1≤m≤40, excluded by finite exact enumeration. Endpoints normalized require nonzero m vs 4n/9; best maximal relative squared error at least 1/19, hence the volume relative error at least 19−6√10. Vanishing endpoint gives limiting relative error one.
+
+For arbitrary quantum states with sharp pair Gram moments, products of signed volume grasps reduce in leading order to Gram determinants: move differing leg generators through each other and use epsilon contraction. At most three same-leg reorderings bound the error by 486s^5/k in normalized spin variables. Hence V⁴ leading term is fixed by the measured Gram data; changing state alone does not repair this coarse single-face mapping. Finite algebra/enumeration: ALCornerCut verified 72ba7383138d6e4f2084322ab97c72c9f3517c1b52a783ead9246ade972bbbf3. General classical cut and quantum error bound: analytical proof, not a Lean construction of all AL operators. Not a contradiction to AL quantization or full LQG.

@@ -1,0 +1,46 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Quantitative genuine constraint-window transport under uncompressed original vector control, with a finite rectangular certificate for the required commutator residual
+
+The true original vector controls now have unique uncompressed self-adjoint unitaries, their common rapid-spin domain is invariant, and the genuine positive scalar/vector master has a closed signed-word definition. This permits a finite **actual** constraint-propagation criterion along an original whole-space vector pulse, not merely the previously established regular classical vector bracket or a sequence of separately projected data. The criterion is quantitative and can be verified to specified error by finite original signed-word matrices plus the proven vector spin-tail rate. It allows a bounded constraint-linear part of the commutator rather than demanding its norm itself be small. It identifies exactly what would still have to be established for universal finite-action constraint transport; neither the finite graph algebra nor the required uniform small residual is asserted in general.
+
+## Genuine common-domain covariant constraint column
+
+Fix an original finite cubic graph and fixed physical ħ>0. Use T=(C_v,D_{a,v}/2)_{v,a}, the genuine closed simultaneous scalar/vector signed-word column of the original positive master M=T* T. Its target is the finite direct sum of the original Hilbert space with its natural covariant color transformation on vector entries and invariant scalar entries. For an original material shift X use the actual symmetric signed coordinate control B[X] with the explicitly specified bounded covariant co-triad extension, as proved essentially self-adjoint on the finite spin tests. On the full Hilbert space it commutes with the original Gauss action, and on the column target define B^⊕ as its componentwise direct sum (acting trivially on the fixed finite color index). This commutes with the natural covariant gauge representation. Let U(s)=exp(−is B[X]/ħ) and U^⊕ the corresponding actual whole-space target unitary. The finite spin tests and common rapid-spin domain S=∩Dom N^p lie in the actual joint signed-word domain, and both source and target rapid domains are invariant under these vector controls. All products TB,B^⊕T are the genuine original closed-word restrictions on S, as proved in the preceding vector invariant-domain note. The norm ||T u||² on S equals the actual master form, and no expansion of the positive square root of M has been made.
+
+Choose any bounded target operator K that preserves the covariant gauge structure and has finite spin bandwidth. It is an explicitly chosen coefficient for the proposed constraint-linear part, not a term added to the original Hamiltonian or master. In particular K=0 is always admissible if one intends to bound the full commutator. The signed original Ward residual on S is
+
+    R = −(i/ħ)(T B−B^⊕ T)−K T.
+
+The actual finite signed words give R finite bandwidth and a polynomial spin growth ||R N^(-m)||≤C_R for some finite m; this follows by the shell decomposition and the true growth bounds of T (polynomial), B (linear), and bounded finite-band K. This is a bona fide true original-word residual on the common domain. The coefficient K need not commute with the master or each local scalar/vector word, and if skew-adjoint its bounded contribution cannot grow the norm. An arbitrary proposed finite-graph exact continuum structure function could only be inserted after its bounded covariant realization is specified; no such exact general coefficient is presupposed.
+
+## Actual finite-time transport identity and genuine master window
+
+For u∈S the actual full vector trajectory u_s=U(s)u remains in S. Differentiating (T u_s) is legitimate in the true target Hilbert norm by the proven weighted regularity of U and polynomial spin growth of T. It yields exactly
+
+    d/ds T u_s = −(i/ħ) B^⊕ T u_s + K T u_s + R u_s.
+
+Equivalently use the exact target U^⊕ variation of constants on the common rapid domain; bounded K and integrable R u_s introduce no extra self-adjoint target extension assumptions. Unitarity of U^⊕ and the bounded K Gronwall bound give for s between 0 and S₀
+
+    ||T U(s)u|| ≤ exp(||K||s) [ ||T u|| + ∫₀^s ||R U(τ)u|| dτ ].       (1)
+
+For negative times the same bound holds with |s| and the corresponding reversed path. If K is skew-adjoint, the norm derivative of its contribution vanishes and the exponential factor can be replaced by one. The statement concerns actual master-form vectors throughout the finite vector trajectory, without measuring or resetting local constraints. It places no claim on the generic smallness of the original finite-graph residual R. In particular an initial true constraint solution need not remain a solution under B[X] without exact homogeneous closure R=0 on its orbit; the gauge-invariant signed B diagnostic alone cannot be assumed to implement the exact physical constraint symmetry.
+
+Let ψ be ANY normalized exact initial state in the original Hilbert space, even if its own true common signed-word domain after an initial spectral measurement is unknown. Suppose a normalized u∈S is within η of it, with initial true master form ||Tu||²≤δ₀. This is directly available, for example, if u is the previously prepared finite spin regular quasimode whose actual master low spectral projection ψ has high success probability. There is no assertion that every spectral state admits such approximations in the full joint graph norm. For a proposed positive target master window [0,δ] let Q_δ be the exact spectral projector onto [δ,∞). Then the bounded projector triangle and actual unitarity give
+
+    ||Q_δ U(s)ψ|| ≤ η + exp(||K||s) [ sqrt(δ₀)+∫₀^s ||R U(τ)u||dτ ]/sqrt(δ).   (2)
+
+Here the spectral Markov bound is applied ONLY to the actual invariant-domain trajectory u_s, not to the uncontrolled norm difference or to ψ. Thus high probability small master spectral support can be transported along the actual unrestricted vector pulse whenever the finite integrated true commutator-defect budget and initial true constraint residual are small in this precise relative sense. This is complementary to the preceding finite-time transfer under the positive physical roots, which used their small spectral energy rather than a spatial constraint commutator and did not require a common-domain trajectory. Neither result assumes commutation of the original root with the vector unitary.
+
+## Actual finite-matrix verification with a controlled whole-space error
+
+For a specified u∈S and finite S₀, the residual in (1) is quantitatively accessible without applying an uncontrolled full unbounded word to a finite-unitary error. Choose exact input P_J and a larger spin cap P_L, J≤L. The finite matrix R P_J keeps ALL shifted output spins through J+r_R; it is exactly the original finite-word expression including the scalar full global K insertion and every vector adjoint term. The finite unitary U_L(s) is the bounded rectangular-aware signed B compression on cap L, used only as a numerical comparison. The proven true vector moment and norm estimates imply for any p>max(m,1), uniformly on |s|≤S₀,
+
+    ||R U(s)u||
+     ≤ ||R P_J U_L(s)u||
+       + C_R J^m C_p S₀ exp(C_p S₀)(L−r_B)^(1−p)||N^p u||
+       + C_R (J+1)^(m−p) exp(C_p S₀)||N^p u||.                      (3)
+
+Here constants include the fixed inverse ħ in generator normalization; the term J^m can harmlessly be replaced by (1+J)^m depending on the spin-cap convention. The second term uses the finite operator norm of R P_J and the established actual unrestricted whole-space vector-unitary norm discrepancy. The third is the actual high-spin tail of R U(s)u bounded by the previously proved genuine moment propagation, not a conjectured tail bound for original physical Gaussian/Brown free time. The first term is precisely a finite matrix norm along a finite-dimensional true signed-word compression, depending only on P_L u because J≤L. Its time integral can be bounded pointwise or by a certified finite-time matrix estimate. The final exact upper bound comes by integrating (3) and using (1) or (2). At fixed graph/action/S₀ and fixed u∈S one can make both truncation error terms arbitrarily small by choosing J then adequately larger L (one may also use stronger finite moments). No claim of efficiency uniform in graph refinement or ħ is made. Crucially, this finite test evaluates the genuine original commutator on the actual whole-space vector trajectory to a controlled error even without assuming the commutator algebra is already closed. A uniform semiclassical/refinement bound small enough relative to the shrinking master spectral window would still have to be established using actual physical data and the original word coefficients; this criterion is not itself such a bound.
+
+**Proof scope:** Lean verifies the error-budget/gronwall-factor and bounded spectral probability transfer algebra. The genuine closed-word common-domain differentiation, target Duhamel/Gronwall bound, actual original master spectral Markov transfer and fully shifted-output finite commutator verification are the analytical proof above.

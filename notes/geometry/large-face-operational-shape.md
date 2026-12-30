@@ -1,0 +1,39 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# One unmatched recoupling quantum carries a real matter-controlled shape, however large every face spin is
+
+This is a complementary observable consequence of the large-face volume contraction. Use M>=3 equal spins j and one face j_0=Mj-1. The Gauss singlet space is exactly the one-hole highest-weight subspace
+    H={c in C^M : sum c_i=0},
+since one magnetic excitation on leg i has total raising amplitude sqrt(2j), independent of i. Its dimension M-1 does NOT grow or disappear as j tends to infinity. All face color-Casimir readouts are fixed scalars. The positive BDS Minkowski operator is permutation invariant in the M equal faces, including its actual resolution measure, while H is the irreducible standard representation of S_M. Consequently V_BDS=v_j I EXACTLY at every j; v_j/j tends to a strictly positive constant by the actual s=1 limiting volume integral. No diagonal ansatz or semiclassical factorization is used here.
+
+## Ordinary pair grasps and strengths, not a postulated internal qudit
+
+Let P_ik be the rank-one orthogonal projection on the relative direction (e_i-e_k)/sqrt(2). Fusion of legs i,k detects either their maximal spin 2j or 2j-1. The latter is precisely P_ik on the true H: the anti-relative one-hole mode is highest weight of the second irrep, and the pair center excitation belongs to the maximal spin. Hence on this actual physical space
+    G_ik=J_i dot J_k = j^2 I-2j P_ik .
+Disjoint pair rays are orthogonal; two distinct pairs sharing exactly one face have squared overlap 1/4, for every j. LargeFaceMatterReadout.gap_square/shared_face verifies the underlying arbitrary number of coordinates without a recoupling convention.
+
+For a tetra, the honest piecewise affine scalar energy in natural units is
+    H(phi)=(1/18) V^(-1/2) [sum_i phi_i J_i]^2 V^(-1/2).
+Indeed in the classical tetra the barycentric gradients are the outward face vectors times -1/(3V); this is one half the integrated squared gradient. On s=1 the volume is scalar, so the indicated symmetric choice agrees with every placement of its inverse. In particular the real boundary values phi_i=phi_k=1, the others zero, give the actual scalar potential-energy operator
+    H_ik=[2j(j+1)+2j^2]/(18 v_j) I - [4j/(18 v_j)] P_ik.
+Its two strengths are positive and their difference approaches a strictly positive CONSTANT, not a vanishing inverse-spin effect. These are fixed external/test scalar gradients on a kinematical tetra, not a claim that one may arbitrarily reprogram an autonomous constrained matter theory. At higher valence use the same explicitly defined boundary-flux pair-energy probe; the formula is not an assertion that an arbitrary polyhedral scalar interpolation always reduces to a single tetra gradient.
+
+For arbitrary M the pair projectors span ALL real symmetric matrices on the real form of H: given such a matrix, extend it by zero on the constant vector. The off-diagonal entries determine the independent weights of the complete-graph edge Laplacians (each contributes only to that off-diagonal pair), and zero row sums determine the diagonal. The dimension agrees: M choose 2. Thus without a phase all pair spectral probabilities see precisely the real symmetric part of a density matrix. With coherent energy pulses from these same real Hermitian pair Hamiltonians the Lie algebra is u(M-1): their imaginary multiples span i times every real symmetric matrix, and their commutators span all real skews (diagonal/off-diagonal elementary symmetric matrices suffice). Negative times for a single projector phase are obtained modulo its period up to a central phase. With ordinary pair outcomes the resulting protocol is informationally complete, including imaginary coherences. No extra reference edges, changed colors or unbounded pulse duration as j grows are needed in the tetra example. At higher valence the phase strength remains finite for the stated flux-energy probes since v_j~j. The result is controllability under those stated tests, not Hamiltonian-constraint controllability.
+
+## Exact original tetra volume, wedge lengths and a finite chirality experiment
+
+Take M=3. Set D_ik=2P_ik. On triples c=(x,y,z) with x+y+z=0, the commutator K=[D_12,D_23] sends (x,y,z) to (z-y,x-z,y-x), so K^2=-3I. The signed three-grasp q=J_1 dot(J_2 cross J_3) agrees, up to orientation, with i j^2 K. Hence |q|=sqrt(3) j^2 I EXACTLY. The ordinary geometric-tangent AL tetra volume with V_AL^2=|q|/2 equals 3^(1/4) j/sqrt(2) times identity at every spin, not just asymptotically. Using this AL prescription in the tetra scalar energy gives the splitting 2sqrt(2)/(9*3^(1/4)) in the same physical units.
+
+Bianchi's actual squared wedge is Y_ik^2=C_i C_k-G_ik^2-G_ik, including the quantum-linear term. Its two eigenvalues are exactly
+    2j^3,    6j^3-4j^2+2j .
+This uses the true invariant flux operators; it does not treat them as commuting classical vectors. Any scalar nonzero volume inverse gives the normalized squared inverse-volume length
+    R_ik = I + (2-2/j+1/j^2) P_ik
+after dividing by its lower eigenvalue. In particular this holds for the ORIGINAL Bianchi symmetric length convention in 0806.4710 (its RS-type normalization differs from AL but is a nonzero scalar here since all ascending absolute triples equal |q| on the tetra Gauss space). It also holds for an explicitly substituted AL- or BDS-inverse prescription at s=1. No physical absolute normalization is transferred from one prescription to another. For two neighboring positive pairs,
+    ||[R_12,R_23]|| = sqrt(3)/4 (2-2/j+1/j^2)^2 -> sqrt(3).
+Thus even with all four spins unbounded, sharp macroscopic normalization of length does not make these shape operators commute. A diverging face spin is not a substitute for a diverging number of independent shape quanta.
+
+Let |+>,|-> be the two opposite eigenstates of iK. Every individual real symmetric pair operator (also all six tetra edge lengths, using Gauss to express the other three) has identical Born probabilities on these conjugate states; both positive-volume prescriptions here are exactly scalar. Even repeated real Lüders projections alone give real effects and cannot read the sign. But a phase U=exp(-it P_12), implemented by the genuine selected scalar-energy splitting above up to a global phase and the choice of time orientation, followed by a P_23 measurement has probabilities
+    1/2 +/- (sqrt(3)/4) sin(t)
+up to exchanged labels. At t=pi/2 their difference is sqrt(3)/2; products of the two nonparallel phases generate SU(2) and allow a perfect discrimination if desired. The surviving sign is exactly the signed three-grasp, not a sign imposed by observing a classical normal. This is the operational content of the thin polyhedron degeneration and shows where an otherwise invisible piece of geometry can be addressed by an actual scalar stiffness control.
+
+For comparison, at any fixed even positive s the tetra signed AL three-grasp has an exact kernel, hence every Moore–Penrose inverse/actual Bianchi wedge ordering kills that zero-vector; the positive BDS operator has an order-j positive bottom and no such dark vector at sufficiently large spin. More generally for fixed s the same true squared wedge divided by J^3 tends to a_i a_k(a_i+a_k)(2 n_ik+1), with n_ik the number in the oscillator mode (sqrt(a_k)e_i-sqrt(a_i)e_k)/sqrt(a_i+a_k). Derive it by coupling to K_ik=j_i+j_k-m, m=0,...,s, expanding its EXACT Casimir, and using the relative two-oscillator limit of the cap fusion spectral projections (or directly the transverse ladder expansion). Even the relative mode vacuum retains the +1. This distinction, not a shifting regulator prefactor alone, changes the inverse-volume matter and length domains.

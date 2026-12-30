@@ -1,0 +1,17 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# All-word and all-packet certificates for the finite spinor discrepancy
+
+This file moves two central steps of the finite-rotation witness from cited analytic statements into an independent stock Lean leaf: every nonempty reduced word in the *specific* rotations has nonzero modular numerator, and every finitely supported wavefunction on that entire Cayley tree satisfies an exact sum-of-squares identity. It is not an additional physics model or a list of low word lengths.
+
+## Concrete SU(2) generators, mod 5
+
+The genuine SU(2) lifts of the gates are a=(24+7i)/25 and b=(24+7j)/25, with conjugates their inverses. To test a product of numerator quaternions modulo 5 use i↦diag(2,−2), j↦[[0,1],[−1,0]]. These satisfy i²=j²=−I and ij=−ji over F₅, so evaluation respects multiplication of Lipschitz quaternions reduced modulo 5. The matrices of 24±7i and 24±7j have image lines spanned by (1,0),(0,1),(1,2),(1,3), respectively. The kernel of each matrix equals the image line of its inverse port, but none of the other three lines. Thus the product belonging to **any** freely reduced nonempty word is nonzero mod 5. KSGeonSpinFreeTree.reduced_survives implements the rightmost input port and propagates a nonzero coefficient by induction for the exact four matrices and all finite reduced words. If the normalized quaternion product were ±1, its numerator would have been the scalar ±25^wordLength and zero mod 5. Hence no relation even after projection to SO(3); no dependence on an external freeness assertion for these gates is needed.
+
+## Genuine tree counting and the finite experimental gap
+
+A finite support in the reduced-word tree is represented by a root with four possible letters and then a ternary tree at each node (the inverse letter is disallowed). Fill all unused intermediate ancestors with zero amplitudes, and all missing subtrees with nil. For an arbitrary real amplitude on this finite support, let S be its square norm, A its adjacency quadratic form (twice the parent/child products), and x its root amplitude. Add the square (4 parent−7 child)² for *every* outgoing child slot, including missing children as zeros. Denote this total by B. Then exactly
+  28 A + B + 33 x² = 97 S.
+This is proved for all trees and all amplitudes over an arbitrary commutative ring, by induction on a three-child subtree with a −49 x² boundary difference, and a separate four-child root identity. Over the reals the discarded terms are nonnegative, so the four-rotation average A/4 obeys A/4 ≤(97/112) S. Complex amplitudes follow by applying the same identity to real and imaginary parts separately. The bound extends by density to the actual counting representation(s) of the geon orbit; it is nearly as strong as the optimized analytic sqrt(3)/2. The ordinary spin-½ value is 24/25, so the independently certified rational gap is at least **263/2800**. This proof is independent of a diagonalizing basis for the geon Hamiltonian (none was used) and independent of a Kesten spectral-radius theorem.
+
+**Boundary.** The finite-word survival and finite quadratic identity are native Lean statements, not floating-point or bounded-depth enumeration. The covering vacuum geometry, identification with genuine spatial rotations in the KS sector, and ℓ² completion remain analytical, as separately documented.

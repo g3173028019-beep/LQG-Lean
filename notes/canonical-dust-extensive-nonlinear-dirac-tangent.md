@@ -1,0 +1,59 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Extensive actual constraint Poisson rank and surviving native Dirac tangent flows on a full-rank nonflat HLL vacuum stratum
+
+The exact full-differential-rank nonflat vacuum branch of canonical-dust-nonlinear-full-rank-vacuum-constraints.md has genuinely nonzero on-shell first brackets. Here that obstruction is extensive on a sequence of native odd periodic graphs, and we give the remaining local characteristic/Dirac closure with the actual independent signed constraints. It yields true tangent flows preserving the full exact vacuum, without pretending that the complete original finite-regulator constraint algebra is first-class. No claim about the full matrix being invertible, the quantum joint kernel, or the proper-time positive Gaussian/Brown Hamiltonian evolution on the vacuum cusp is made.
+
+## 1. Positive extensive lower bound on the actual skew matrix
+
+Take sufficiently large odd multiples n of 9 so the three genuine standing shear waves of the previous exact nonlinear vacuum have the fixed dimensionless nonzero k=2π/9, represented by integer mode n/9. This is a fixed native-frequency family, not a smooth fixed-proper-wavelength continuum mode as n increases. Its leading homogeneous balancing angle σ_*ε has constant nonzero σ_* (choose either sign), uniformly in n. At each finite graph the previous exact real analytic implicit-function construction supplies its true nonflat full-rank common vacuum for all sufficiently small ε≠0. We are free to choose ε_n small after the graph; no uniform lower amplitude neighborhood is claimed.
+
+Use the genuine gauge-invariant scalar and dressed material-vector constraint functions on the regular Gauss quotient, in the previous normalized source convention, and let Ω be the actual real skew matrix of all their on-shell Poisson brackets. For r=(0,1,3) consider
+
+    a_v(ε)={F_v,D^mat_x(v+r)} at the exact branch point.
+
+The preceding long-offset calculation and translation averaging give a_v(0)=0 and
+
+    (1/N_v) sum_v a_v'(0)=m_* ≠ 0,
+
+where m_* is a fixed nonzero physical multiple of σ_* (1+β²)/(1024β²). The first derivative is evaluated on the homogeneous-plus-three-standing-wave tangent; all IFT corrections are O(ε²). The zero-mean standing waves contribute zero to the average by actual translation covariance. Crucially |a_v'(0)|≤C uniformly in v,n for large n. Indeed the full scalar's actual nested total-K dependence is a finite overlap stencil: each volume contribution only overlaps finitely many nearby clover edges, and the second conjugated K has another fixed-size collar. The original dressed vector's coframe also uses only its local star. Their unreduced true Poisson bracket and its first derivative at homogeneous regular data therefore involve finitely many bounded analytic local coefficients, independently of N_v. The actual gauge-invariant material dressing is local as a coframe contraction, so its Poisson bracket on the reduced phase space is the restriction of that same local original bracket. All three standing-wave tangent components are uniformly bounded, with σ_* fixed. The uniform estimate is for this derivative at the base, not an assumed uniform IFT inverse. Large enough n avoids all stencil aliasing.
+
+A fixed positive fraction of sites must have |a_v'(0)|≥|m_*|/2. Indeed if that fraction is p, then |m_*|≤N_v^-1 sum|a_v'(0)|≤p C+(1−p)|m_*|/2, forcing p≥|m_*|/(2C−|m_*|)>0. At each finite graph choose a sufficiently small nonzero ε_n in the actual exact branch so every one of its finitely many good sites satisfies |a_v(ε_n)|≥|ε_n m_*|/4. The actual analytic error O_n(ε²) may depend on n; this is why we choose ε_n after constructing the graph.
+
+The original scalar and material-vector functions have a uniformly finite interaction radius R around their sites on the unreduced graph, as above (the same original support count was used in the previous finite-range C,D bracket arguments). Their Poisson brackets vanish identically whenever their genuine edge collars are disjoint: the Poisson structure is a direct product of true link Poisson structures. Imposing Gauss does not change this identity for their gauge-invariant material scalars. Greedily take sites from the good set separated by more than 2R+2dist(0,r)+1 in the native periodic graph. Each selected site removes at most a fixed graph-ball size of other candidates, independent of large n. Consequently at least m≥c N_v sites can be retained for one fixed c>0. The pairs of actual original constraint rows (F_v,D^mat_x(v+r)) corresponding to these sites have exactly zero cross-pair Poisson entries, and each two-by-two on-shell skew block is nondegenerate because a_v(ε_n)≠0. Their actual principal submatrix of Ω is therefore a direct sum of m invertible skew blocks. It follows that
+
+    rank Ω at those actual exact regular vacuum points ≥ 2 m ≥ 2 c N_v.
+
+This is an extensive true finite-regulator Poisson rank lower bound, not a sum of independent single-site uncertainties or an assertion that the rest of the matrix vanishes. Neither the coefficient a_v nor ε_n is asserted bounded away from zero at growing n. Rank here is exact at each fixed graph. All original 4N_v constraints remain independent at these points by the full-rank nonlinear construction.
+
+## 2. Local regular constant-rank strata and true field-dependent tangent constraints
+
+Write S_phys for the actual local nonlinear vacuum submanifold in the genuine regular Gauss phase space near any of these points. Its dimension is 8N_v and its defining signed constraint functions W=(F_v,D^mat_(a,v)) have full differential rank 4N_v. In an arbitrarily small neighborhood within this S_phys, choose a point of locally maximal rank 2s of their actual Ω. A maximum integer rank is achieved somewhere in each such neighborhood by definition; a nonzero minor at the point stays nonzero in a smaller open neighborhood, where the maximal value is constant on S_phys. The initial exhibited rank ensures s≥m if neighborhoods include that original point and are chosen in its nonzero-minor neighborhood. The chosen constant-rank stratum may be centered slightly off the explicit standing-wave curve but stays within genuine nearby exact vacua. No constancy of Ω on an unspecified nonlinear branch is assumed.
+
+A real skew matrix of rank 2s has an invertible principal skew block of size 2s: choose any nonzero offdiagonal pivot, take its two-index principal block, eliminate its mixed rows and columns by congruence, and induct on the skew Schur complement's rank. The selected indices together form the nonzero principal minor. Thus choose a set I of 2s of the ACTUAL original signed constraints with invertible Ω_II at this actual point; its invertibility persists locally even off S_phys within the regular phase chart. Let J denote all remaining original signed constraints. On S_phys, their Schur complement is exactly zero by the constant full rank:
+
+    Ω_JJ − Ω_JI Ω_II^-1 Ω_IJ = 0.
+
+Write W_I and W_J as column arrays. For each remaining original row j form the actual local field-dependent signed constraint generator
+
+    T_j = W_j − sum_(i∈I) W_i (Ω_II^-1 Ω_IJ)_(ij).
+
+The coefficients are smooth real analytic near the fixed regular point; these are explicit field-dependent original lapse/vector smearings, not new microscopic constraint terms. On S_phys every W_i=0, so when differentiating T_j the derivative of each coefficient drops out. The above Schur identity implies {W_l,T_j}=0 for EVERY original constraint l on S_phys. In particular their actual original Hamiltonian vector fields are tangent to the full nonlinear vacuum submanifold and their local true flows preserve every original constraint (ordinary smooth finite-dimensional uniqueness of the tangent vector field flow). These are genuine surviving field-dependent constraint-generated tangent flows under the unmodified original symplectic bracket. They are not identified with the positive dust proper-time generator, which is nonsmooth at the vacuum cusp; positivity of the two roots is not being used to invent a signed derivative there.
+
+Conversely any original linear combination at a point whose Hamiltonian vector is tangent to S_phys has coefficient vector in ker Ω. The displayed T_j coefficient vectors span precisely this nullspace on the stratum (solve the I rows by the invertible block). Since the ambient original Poisson form is symplectic and dW has full rank, their Hamiltonian vectors are independent and exhaust the kernel of the pulled-back symplectic form to S_phys. This null distribution is integrable: the pulled-back form is closed and has constant rank, so for two null tangent fields Cartan's formula gives the contraction of their commutator with the closed form zero. Their local characteristic flows and commutators are therefore closed on S_phys in the genuine presymplectic sense. This does not make the omitted second-class pairs themselves tangent.
+
+## 3. Ordinary exact local Dirac reduction, with the native degree count
+
+One may equivalently use the literal Dirac bracket of the selected ACTUAL invertible constraint pairs:
+
+    {f,g}_D={f,g}−{f,W_I} Ω_II^-1 {W_I,g}.
+
+This bracket annihilates W_I; its restriction to their regular common level is the true symplectic Poisson bracket of the induced nondegenerate restricted form there (the block inverse condition is precisely this nondegeneracy). It removes 2s real phase dimensions from the original Gauss-reduced 12N_v. The remaining exact equations W_J=0 are still independent on that submanifold by the full original differential rank. Their Dirac bracket is exactly the Schur complement above at their joint zero, hence vanishes when all the remaining equations hold. Since the remaining W_J give local smooth defining coordinates of their common regular zero set, every vanishing Dirac bracket function can be written locally as a smooth linear combination of W_J by the ordinary Hadamard lemma (integrate its derivative in those defining coordinates along the straight normal coordinate line). This is an exact local first-class closure of the SURVIVING constraints after the selected actual second-class elimination. It is not closure of all original W under their original Poisson bracket. The local characteristic foliation of this coisotropic surface is the same as the T_j flows above, and ordinary presymplectic reduction gives a true local symplectic quotient.
+
+The resulting real symplectic dimension is
+
+    (12N_v−2s)−2(4N_v−2s)=4N_v+2s.
+
+Equivalently subtract the characteristic-nullity 4N_v−2s from the actual full vacuum manifold dimension 8N_v. Thus the local canonical pair count in the native Dirac reduction is 2N_v+s, at least (2+c)N_v on the exhibited constant-rank neighborhoods. This differs from the naive finite-regulator count that simply treats ALL 4N_v constraints as independent first-class. Neither the exact integer s at all points nor an identification of the additional native local directions with propagating physical continuum degrees is asserted. The chosen k is a fixed lattice-scale frequency and ε may shrink with n; this is not evidence of extra continuum polarizations at fixed smooth physical wavelengths. Likewise no quantum representation of this nonlinear Dirac bracket/constraint combination, no original positive dust-clock vacuum proper-time evolution, and no complete global physical Hilbert follows.
+
+Verification: Lean checks the dimension/mean bookkeeping and exact block-Schur cancellation algebra; local stencil independence, on-shell coefficient, greedy separation, maximal-rank strata and symplectic Dirac reduction are the analytic proof on the explicitly established original constraint branch.

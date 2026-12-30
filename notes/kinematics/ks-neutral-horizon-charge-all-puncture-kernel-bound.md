@@ -1,0 +1,9 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Full finite-size kernel certificate for the neutral compact-charge entropy rate
+
+This strengthens the analytic/counting audit in ks-eder-sahlmann-charged-distorted-horizon-exact-state-count.md. The new target actually computes each coefficient of the half-network histogram by polynomial convolution, proves its length and sum at arbitrary P and M, and proves the all-cutoff two-sided multiplicity inequality on the neutral physical sector. This is not just a check at P=3 or 4.
+
+Orient r electric punctures outward and r inward. For outward labels n∈[−M,M] write digit n+M. The independent inward labels run over the same integer alphabet. Shifting both half sums by rM, total physical charge zero exactly means equality of their digit sums, so if l_i is the exact list of half-network multiplicities, A_{2r}(0)=Σ l_i². Reversing every inward label converts the orientation choice to the all-outward charge convention without modifying multiplicities. The source builds l as coefficients of (1+X+⋯+X^(2M))^r, proves Σl=(2M+1)^r, length=2Mr+1, and establishes integer Cauchy–Schwarz directly for arbitrary lists. Thus
+    (2M+1)^(2r)/(2Mr+1) ≤ A_{2r}(0) ≤ (2M+1)^(2r)
+for every nonnegative M,r, with the integral numerator-cleared form in Lean. In particular for each fixed positive regulator M, S_charge/(2r)→log(2M+1) by a direct squeeze. This excludes the log(2M) per-puncture exponent of naively iterating (IV.12) into that distinct thermodynamic limit without invoking a central-limit theorem. Identical even spin-1/2 CS factors may be multiplied on both sides as in the parent note. The sharp −½log P subleading term still uses the analytic local CLT, not this inequality.

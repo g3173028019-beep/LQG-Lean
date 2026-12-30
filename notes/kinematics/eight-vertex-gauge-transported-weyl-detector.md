@@ -1,0 +1,31 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Can a common LQG detector see one Weyl cone? A minimal positive construction and its cost
+
+Companion to graph-superposition-common-vertex-weyl-spectrum.md. Use the same leading flat, graph-preserving sector of Zhang–Liu–Han [arXiv:2212.00933, Eqs. (151)–(158)](https://arxiv.org/html/2212.00933), cubic refined graphs $a_m=a/m$ and an energy band separated from zero. The failure of a common-vertex point insertion to give one Weyl cone does not preclude an explicitly different graph-adapted detector. This note constructs one, proves a support obstruction, and shows what the detector cannot change.
+
+## A new insertion on the actual graph
+
+For each base vertex $v$, take its positive coordinate octant in the local cubic frame. On graph $m$ define
+$$B_m(v)=\frac18\sum_{c\in\{0,1\}^3}U_m(v\leftarrow v+a_m c)\,\psi_m(v+a_m c).$$
+Each term is transported along at most three existing fine edges, in a fixed coordinate order. $\psi_m$ here has the physical volume normalization of the original two-point function. The expression transforms as a single spinor at $v$; closing two insertions using the base holonomy gives a gauge invariant. The orientation convention is a choice of detector, not a recovered diffeomorphism-invariant frame. A single block-diagonal detector on the direct sum is defined by using this formula separately in each graph sector, with the model's sector projectors. It is **not** a single graph-independent finite linear combination of the old point fields on $V(\gamma_1)$. Compact-group transport on an existing edge is bounded; this argument does not assert that gravitational inverse-volume insertions are bounded or that their full interacting principal symbols have a graph-uniform remainder. The following free leading contraction uses flat unit transport.
+
+The Fourier amplitude is $H(z)=\prod_i(1+e^{iz_i})/2^3$, with $z=a_m k$. At the eight lifts of physical $q$, $z=a_m q+\pi b$, its power is a product of $u_i=\cos^2(a_m q_i/2)$ for $b_i=0$ and $1-u_i$ for $b_i=1$. These powers sum to **one**, not eight. On an even graph all eight lifts fold into the base acoustic momentum, so the filtered two-spinor spectral matrix is exactly
+$$C_m^{\rm even}(q)=\tfrac12\left(I-\sum_i\hat s_i\cos(a_m q_i)\sigma_i\right),\qquad \hat s=s/|s|,\ s_i=\sin(a_m q_i).$$
+Its trace is one for every graph. On an odd graph the acoustic base channel contains only $b=0$ and contributes $(\prod_i u_i)P_m(q)$. Here the same low-energy selection as in the companion note is used, e.g. $0<|q|<\pi/(4a)$ and a compact frequency filter equal to one at $E_m(q)$ and vanishing at $E\ge 1/a$. For $q$ along axis 1 the wrong helicity weight on an even graph is exactly $\sin^2(a_m |q|/2)$, zero on odd ones. In a given graph the **total** low-energy satellite spectral weight attributable to this field across all the coarse momentum cells is
+$$1-\prod_i u_i\ \le\ \sum_i(1-u_i)\ \le\ \tfrac14a_m^2 |q|^2.$$
+This is a positive trace bound. It is uniform on compact acoustic bands and immediately yields $(a^2|q|^2/4)\sum_m |w_m|^2/m^2$ for a normalized mixture. For uniform weights it is at most $\pi^2 a^2|q|^2/(24L)$. No assumption that all $O(t)$ gravitational remainders remain uniform at fixed Planck scale has been made. For $q$ in a compact annulus the ordinary acoustic spin and frequency also tend to continuum Weyl values with $O(a_m^2)$ error by the sine Taylor estimate.
+
+## Eight vertices are necessary for a normalized scalar stencil
+
+Let a gauge-transported translationally covariant **scalar** finite stencil have flat symbol $A(z)=\sum_{n\in S}c_n e^{in\cdot z}$. Collect coefficients by their three coordinate parities $C_r=\sum_{n\equiv r\pmod 2} c_n$. The eight nodal amplitudes are $A(\pi b)=\sum_r(-1)^{b\cdot r}C_r$. The inverse finite character transform gives $C_r=1/8$ for **every** $r$ if $A(0)=1$ and every other nodal value vanishes. Thus at least eight parity classes, and at least eight fine vertices, are necessary. On a prescribed single $2\times2\times2$ cell the equal coefficients above are the unique solution. Without the scalar restriction one may apply the parity inversion to each matrix entry if the requirement is the full matrix $A(0)=I$, $A(\pi b)=0$; projected helicity-only criteria can be weaker.
+
+Quantitatively, if the stencil meets only $d$ parity classes and $A(0)=1$, Parseval and Cauchy give
+$$\sum_{b\ne0}|A(\pi b)|^2=8\sum_r|C_r|^2-1\ge8/d-1.$$
+The lower bound is attained by equal parity sums $1/d$ on the represented classes. For an even refinement every smearing built solely from base vertices has just **one** fine parity class: normalization on the acoustic node forces all seven satellites to have exactly the same nodal amplitude. Moving from one base point to an arbitrarily wide array of base points by itself cannot fix the problem. It is access to distinct *fine-graph* parity classes that makes the difference.
+
+## What is—and is not—repaired
+
+The seven complementary fields use the same transported cube with coefficient $(-1)^{r\cdot c}/8$ instead of $1/8$. Each is normalized at its own node and zero at all seven others. At a fixed momentum the eight powers sum to one; the unfiltered fermions on the cell can be reconstructed from their eight (transported) linear combinations. Thus the new detector obtains an honest single-cone **response** on a low-energy band in the fine limit, but it has not removed states, cured interacting anomalies, or altered the Hamiltonian. No local fermionic single-particle species claim for the underlying model follows. Reconstructibility at one cell assumes the chosen parallel transports and uses their inverses. No claim about the gauge-averaged ultraviolet field CAR normalization is needed.
+
+Verification split: ALCubicWeylBlock.lean exhausts the exact 8×8 character orthogonality, all nodal amplitudes of the normalized box, finite-bank normalization and the three surviving spin coefficients; gauge transport, semiclassical propagator use, positive spectral estimate and Cauchy inequality are in the analytic argument.

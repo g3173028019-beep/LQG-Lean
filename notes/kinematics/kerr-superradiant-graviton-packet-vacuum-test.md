@@ -1,0 +1,33 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Rotating background: genuine superradiant graviton wavepackets
+
+This kinematical gravity/Fock bridge concerns a **selected radiative spin-two channel** of subextreme vacuum Kerr, $0<a<M$, after solving the linearized constraints/gauge redundancy. It is different from the Schwarzschild parity and zero-frequency memory results. No full interacting LQG S-matrix, all-mode completeness or global Kerr Hadamard theorem is used.
+
+## Which modes and normalization
+
+Fix $m>0$, $\ell\ge\max(2,m)$ and a compact nonthreshold band $J=[\omega_1,\omega_2]\subset(0,m\Omega_H)$ with positive transmission. Its regular separated gravitational scattering modes have positive asymptotic frequency $\omega$ and negative corotating frequency $k=\omega-m\Omega_H$ at the horizon. Use unit *symplectic flux* for an independent physical graviton mode; do not use a bare radial Teukolsky coefficient as a probability or count $s=+2$ and $s=-2$ as two freely chosen copies of the same mode. The physical flux connection uses the linked Teukolsky–Starobinsky pair: [Teixeira da Costa and Casals, Lemmas 4.1–4.3](https://arxiv.org/abs/2102.06734), the original spin-two calculation in [Teukolsky and Press](https://adsabs.harvard.edu/pdf/1974ApJ...193..443T), and the radiative symplectic/CCR normalization and past Boulware mode choice in [Iuliano and Zahn](https://arxiv.org/abs/2307.07467). One can shrink $J$ about any nonsingular strictly amplified physical mode to bound the gain away from zero.
+
+Let $Z(\omega)=|R(\omega)|^2-1>0$ be the *physical* spin-two energy amplification at infinity. At the same infinity frequency energy flux and number flux ratios coincide. After symplectic normalization the outgoing annihilator has the two-port form
+$$a_{\rm out}=R a_{\rm in}+B b_{\rm up}^\dagger,\qquad |R|^2-|B|^2=1,\quad |B|^2=Z.$$
+The conjugate horizon mode is at positive $|k|$ with reversed Killing labels; in/out transport phases do not enter the following number statistics. In the past Boulware no-incoming state (not the empty outgoing state), the measured outgoing graviton on this band is centered gauge-invariant Gaussian with occupation multiplier $n=Z$; no sub-threshold Hawking bath is needed. For a thermal past horizon of inverse temperature $\beta_H$ and empty past infinity, the same formula gives $n=Z[1+n_{\beta_H}(|k|)]=Z/(1-e^{-\beta_H|k|})$. This restricted Unruh-channel statement is not a construction of a global state.
+
+Since $\omega$ stays away from zero, the nonzero frequency factors relating the outgoing Weyl curvature $\Psi_4^0$, Bondi news and energy-normalized radiation are bounded/invertible on this band. Hence it is a radiative curvature/news measurement, not an auxiliary zero-frequency bulk gauge mode. The spin-weighted angular harmonic depends on $a\omega$; performing the projection with that frequency-dependent spheroidal profile is part of selecting this channel.
+
+## Infinite-time obstruction with no UV or infrared extrapolation
+
+On the continuum spectral Hilbert space $L^2(J,d\omega)$ the antilinear scattering block is frequency conjugation/relabeling times multiplication by $B$. This is not Hilbert–Schmidt on any nonatom interval where $|B|\ge c>0$: choose infinitely many unit vectors with disjoint frequency supports there, each with image norm at least $c$. The usual bosonic Shale criterion excludes a unitary in/out vacuum intertwiner *already on that bounded band*, when all stationary observation times are allowed. Finite packets remain regular. Physically this is persistent spontaneous Kerr superradiant emission, not a high-frequency divergence, infrared graviton memory or an infinite number detected during a finite measurement.
+
+## Sharp finite-packet discrimination rate
+
+Let $\Delta\omega=\omega_2-\omega_1$ and use the orthogonal band packets
+$$f_j(\omega)=(\Delta\omega)^{-1/2}1_J(\omega)
+e^{2\pi i j(\omega-\omega_1)/\Delta\omega},\quad 0\le j<N.$$
+They are separated by $2\pi/\Delta\omega$ in retarded time, with sinc tails; this is a finite bank, not a measurement with both compact time support and exact band support. Its effective duration $T_N=2\pi N/\Delta\omega$. The occupation matrix $K_{ij}=\langle f_i,n f_j\rangle$ is the positive Toeplitz matrix of the physical $n$. A passive unitary diagonalizes it without changing the number vacuum. The probability of seeing **no gravitons in all $N$ measured modes** is exactly $p_0=\det(I+K_N)^{-1}$. Against the empty outgoing Fock vacuum, the equal-prior minimum error on this bank is $p_0/2$: the Gaussian state is diagonal in the number eigenbasis and the outgoing vacuum is a joint eigenvector. The number test is optimal; the result is not a classical Poisson approximation.
+
+For bounded continuous $n$ on the selected regular band, the eigenvalues of $K_N$ lie in $[0,\|n\|_\infty]$. The first Hermitian Toeplitz eigenvalue-distribution theorem gives
+$$\lim_{N\to\infty}-\frac{\log p_0}{T_N}
+=\frac1{2\pi}\int_J \log(1+n(\omega))\,d\omega>0.$$
+Endpoint jumps in the periodic representation do not change this limit. One direct proof: for trigonometric polynomial symbols, a fixed matrix power has only $O(1)$ end rows affected by the finite section; normalized traces approach the angular integral of that power. Bounded Fejér approximation is valid in $L^2$ even with an endpoint jump; the Hilbert–Schmidt distance of the two truncated matrices divided by $\sqrt N$ is bounded by the normalized symbol $L^2$ difference, so polynomial trace limits pass by telescoping. Uniform polynomial approximation to $\log(1+x)$ on the bounded spectral range completes the proof. Similarly $\mathbb E[N_{\rm grav}]/T_N=(2\pi)^{-1}\int_J n$ and $\operatorname{Var}(N_{\rm grav})/T_N\to(2\pi)^{-1}\int_J n(1+n)$. This gives a directly defined long-observation statistic for true gravitational amplification on Kerr, rather than extending a Schwarzschild single-particle unitary into the superradiant sector. No assumption about finite backreaction times or exact observation of a permanently stationary astrophysical source follows.
+
+Verification split: ALKerrGravitonPackets.lean checks signed-flux/positive-occupation identities, the thermal sign conversion, exact growth rule for finite Toeplitz square traces, diagonal multiplicities and the two-packet vacuum determinant. Physical Kerr spin-two normalization, Bogoliubov interpretation, non-Hilbert–Schmidt argument, Gaussian diagonalization and the continuum packet-rate proof are analytic.

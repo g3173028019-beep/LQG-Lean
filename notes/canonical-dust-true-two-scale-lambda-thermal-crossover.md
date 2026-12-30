@@ -1,0 +1,56 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Two distinct cosmological-constant thresholds of the actual hot Gauss graph, and an exactly sharp distinction between thermal preparations
+
+Fix physical Planck constant and a finite marked periodic cubic graph (n≥3), with d=6n³ independent trivalent spin labels. Let A be the sum of the standard external-edge Casimir areas, H_(α,λ) the ORIGINAL positive [Han–Li–Liu](https://arxiv.org/abs/2005.00883) dust Hamiltonian, λ=2Λ/κ_GR, and K_(α,λ)=H_(α,λ)+ηA, η>0 (closed form sum). All area and energy units are held fixed. We compare a FAMILY of Hamiltonians; the cosmological constant is not tuned by an observer inside one solution. The thermal preparation is ρ_(b,α,λ)=exp(−bK_(α,λ))/Z and σ_b∝exp(−bηA). We neither add this area penalty to the later original dust evolution nor take a continuum-graph limit.
+
+There are two parametrically DIFFERENT crossover scales. At |λ| of order b the actual energy detector changes from curvature/vector sensitivity to leading volume sensitivity. The normalized full Gibbs density matrix does not change by order one until |λ| reaches order √b. At criticality it is trace-norm equivalent to a COMMUTING physical area/volume ensemble, and its entire energy distribution and virial below are fixed. For |λ|≫√b, including any fixed nonzero Λ, the true and area-only preparations become asymptotically perfectly distinguishable by an explicit charged-energy window. This is not merely a change in a leading logarithm or in a prepared coherent state.
+
+## Critical family: from the genuine fourth roots to a normal commuting reference
+
+Put h=b, A_h=hA, V_(v,h)=h^(3/2)V_v and V_h=Σ_v V_(v,h). Let k_b=λ/√b. The actual local signed primitive for (b h_(v,α,λ))² has the same-space finite-word expression
+    (√h C_(v,h)+k_b V_(v,h))†(√h C_(v,h)+k_b V_(v,h))
+          −α h Σ_i D_(v,i,h)†D_(v,i,h),
+where C_h=√h C and D_h=√h D, with D including the conventional factor 1/2. The positive local operator is the fourth root of the closure's T* T; it is NOT replaced with a signed square root as a global identity. In the regular full Gauss cotangent quotient write a=Σ_e|p_e| and v=Σ_v v_v, v_v∝√|Q_v| with original normalization. On compact regular packets at bounded scaled momenta, all Q_v≠0, if k_b→k finite the local fourth-root concentration argument of the previous thermal packet gives
+    ||(bK_(α,λ)−ηa(z)−|k|v(z)) ψ_(z,h)|| → 0.
+Indeed the displayed T on the packets and T* T have scalar limits k² v_v² and k⁴ v_v⁴. The quarter-root Hölder bound transfers spectral rms concentration even at k=0. A smooth finite-spin tail cutoff puts the test packets in the common domain before applying finite-word estimates. Summing the positive local roots and adding the actual area gives the stated concentration in the full form-sum operator on this core. All λ here refer to the ORIGINAL local volume term, not to the improved effective LQC holonomy.
+
+With F(s,η)=(2π)^(−d)∫ exp(−ηa−s v)dL on the principal reduced cotangent phase space, one obtains
+    b^d Z_(α,λ(b))(b,η) → F(|k|,η).
+More strongly, putting ω_(b,s)=exp(−η A_b−s V_b)/Tr exp(−η A_b−s V_b) (s≥0),
+    ||ρ_(b,α,λ(b))−ω_(b,|k|)||₁ → 0.
+A and all V_v commute since the endpoint generators in the volume preserve each original link spin; different vertex endpoint actions commute. This result is about full density matrices, not an operator identity for K. In particular the two original dust prescriptions and opposite signs of λ give the SAME critical reference up to vanishing trace distance. For two limiting nonnegative costs s,t the limiting norm distance is exactly
+    ∫ | exp(−ηa−s v)/∫exp(−ηa−s v) − exp(−ηa−t v)/∫exp(−ηa−t v) | dL .
+This is strictly positive for s≠t and strictly below two at every finite pair. The volume is positive and not constant almost everywhere by radial scaling on its regular open set. A physical threshold on the total rescaled volume implements the asymptotically optimal test between the two different critical references, since the ratio of their commuting weights is a monotone exponential of V_b. In particular for λ=o(√b), σ_b and the actual state become trace-distance indistinguishable.
+
+Here are the trace details, which matter when comparing noncommuting original H and A. On compact regular charts use the positive coherent-state partition in the previous fixed-Planck Weyl argument, based on the smooth equivariant trace theorem of [Küster–Ramacher](https://arxiv.org/abs/1508.03540). Against each normalized localized packet either bounded heat half-weight has limit exp[−(ηa+|k|v)/2] in norm. For tails write K≥ηA as a FORM inequality, not exp(−bK)≤exp(−bηA) as an operator (not generally true). Instead
+    Tr[exp(−bK) 1_{bA>R}] ≤ Tr[bK exp(−bK)]/(ηR)
+              ≤ C Tr exp(−bK/2)/(ηR) ≤ C_η b^(−d)/R.
+The last inequality is min-max for K≥ηA and the known exact area count. Identical bounds hold for the positive commuting comparison. Inside bounded area, the trace mass of excluded singular chart regions is at most their localized kinetic dimension because the heat operator is a contraction; the reduced volume of these compact omitted regions can be made arbitrarily small. This proves the heat-trace limit. Applying the same compact partition and estimates to the squared Hilbert–Schmidt difference of the UNNORMALIZED two heat half-weights yields b^d ||exp(−bK/2)−exp[−(η A_b+|k|V_b)/2]||²_HS→0: locally the two functions have the same scalar packet limit; outside, bound the squared norm of the difference by twice the two individual squared norms. The product inequality in Schatten norms and the positive limiting normalization give the announced trace-norm equivalence. The exact L¹ expression for the commuting references follows by joint spectral/packet convergence of their continuous absolute difference and the same cutoff. This proof does not require inverse-volume control of unbounded moments at a rank-two pinch.
+
+## A thermodynamic law measurable without resolving all spin labels
+
+Normalize dμ_s∝exp(−ηa−s v)dL. Write the positive radial fiber magnitude r=a, v(r u)=r^(3/2)v(u), a(u)=1. Radial integration of the derivative of r^d exp[−ηr−s r^(3/2)v(u)] gives
+    η μ_s(a) + (3/2)s μ_s(v) = d .
+For s=0 the radial law is the previous Gamma(d,η). For s>0 radial magnitude is correlated with volume shape; at a fixed shape with v(u)>0, the conditional radial law has density proportional to r^(d−1) exp[−ηr−s r^(3/2)v(u)]. The sign of λ and the clock variant do not occur in these critical Gibbs laws.
+
+The original charged-energy Laplace transform at temperature multiple u>0 is Z(ub,η,λ(b))/Z(b,η,λ(b)), freezing the actual λ(b) while changing temperature. Its limit is u^(−d)F(s/√u,η)/F(s,η), equivalently the μ_s mean of exp[−(u−1)(ηa+s v)]. This identifies the full law of bK. Exponential moment control for u<1 near one gives convergence of its first moment. Convex finite difference quotients for log Z as a function of η give b Tr(ρ A)→μ_s(a); the finite regulator derivative uses the positive common form and the variational formula. Subtraction, not a raw trace-norm argument for unbounded H, then gives
+    b Tr(ρ H_(α,λ)) → s μ_s(v),
+    b Tr(ρ K_(α,λ)) → d−s μ_s(v)/2 .
+When s=0 the dust energy contributes o(1/b) as before; s>0 makes it carry a strictly positive share of the leading heat energy. No assertion about arbitrary unbounded higher dust moments is implied.
+
+## Intermediate clocks and the two different crossover scales
+
+For λ/b→L finite the same true-word rescaling gives a bounded-test law for √b H_(α,λ) under ρ: its principal observable is Σ_v √|(C_v+L v_v)²−α Σ D_(v,i)²|, on the FULL reduced quotient with the area-only density. Both the scalar and vector information survive. This covers L=0 from the previous packet as well as a genuine curvature-volume crossover. In contrast, throughout b≪|λ|≪√b the density matrix is still trace-norm equivalent to area-only while the measured b^(3/2) H_(α,λ)/|λ| tends instead, in bounded tests, to the total volume v with the same measure. Here division by |λ| normalizes the dominant volume; the coefficient of C_h becomes b/|λ|→0 and the vector Gram is order (b/|λ|)². Thus clock dependence disappears at the leading mass detector parametrically before the ensemble changes. At |λ|∼√b that detector has the same volume symbol but the ensemble is now the distinct tilted μ_s. We are not declaring equality of the two actual clock generators or of their full time evolutions.
+
+## Supercritical fixed-Λ graph: an explicit asymptotically perfect test
+
+If k=|λ(b)|/√b→∞, on compact regular area-scaled packets bK/k concentrates at v(z)>0 in norm: divide the charged primitive and area by the indicated scale; both √b/k and 1/k vanish. The distribution under σ_b converges, in bounded tests, to the area-law distribution of v>0 almost surely. The unnormalized heat trace now obeys b^d Z_(α,λ)(b,η)→0 by the same compact partition: exp(−bK/2) tends to zero on each such packet by the spectral theorem, and the preceding area-tail bound is uniform in λ. A ratio of partition functions alone does not prove that the normalized states are distinguishable. Here is a detector proving more.
+
+If 1<k≤b^(−1/2), set t=b k^(2/3)→0. In this intermediate spin scaling
+    b|λ|/t^(3/2)=1,    bη/t=η k^(−2/3),    b/√t=√b k^(−1/3).
+In any fixed compact regular chart of positive finite Liouville measure, bK on t-scale packets now concentrates at the finite v(z); thus its heat trace is at least c t^(−d) by localized Weyl counting, uniformly along the sequence. The universal upper heat bound Z(b/2)≤C b^(−d) then implies Z(b/2)/Z(b)≤C k^(2d/3). If k>b^(−1/2), the exactly frozen planar spin-stack states of the original graph have both V and all the zero-Λ constraint words zero, hence remain exact zero states of the Λ-shifted dust Hamiltonian. Their area count gives Z(b)≥c b^(−d/2), so Z(b/2)/Z(b)≤C b^(−d/2) ≤ C k^d. In both cases, for sufficiently small b the single charged-energy spectral projector
+    P_b = 1_{ b K ≤ (2d+4) log k }
+accepts under ρ with probability at least 1−C k⁻², by the elementary half-temperature tail bound. Under σ_b it has probability tending to ZERO, since bK/k converges in distribution to an almost surely positive volume and (log k)/k→0. Consequently ||ρ_(b,α,λ)−σ_b||₁→2. This proves actual asymptotic orthogonality for fixed nonzero Λ as well; it does not identify the exact low-volume thermal Weyl exponent or whichever near-degenerate divisors dominate the charged ensemble there.
+
+**Verification boundary.** Std checks the full bilinear Gram scaling across arbitrary finite matrix rows, the frozen-λ temperature dilation, the virial-to-energy identity and the two-outcome discrimination inequality. True heat-trace localization, asymptotic trace distance, radial measure and Gibbs thermodynamics are analytical. This does not invoke the cosmological perturbation paper as claiming these new thermal laws.

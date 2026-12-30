@@ -1,0 +1,23 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# A one-vertex area/volume echo for genuine HLL proper time, starting in the vacuum
+
+This is a preparation and readout, not another choice of Hamiltonian. For the two-square fundamental Wilson product W and seven-site state χ of canonical-dust-local-clock-molecule.md, no coherent superposition of prescribed spin networks and no energy postselection are actually required to see the clock move. Two bounded, geometrically local Wilson kicks, a single AL-volume phase, free forward original physical time, and ONE local area or volume measurement suffice. At fixed Planck constant there is a uniform finite-pulse, finite-time probability difference on arbitrarily large periodic cubical lattices.
+
+Let Ω be the normalized stationary all-zero spin network, W=W† the multiplication by the two traces, ||W||≤4, WΩ=χ, and V_cχ=v_*χ at their unique nondegenerate common vertex c. Set Dφ=exp(iφ V_c/v_*). For P take either the zero eigenspace of the single original area on any molecule edge or the zero eigenspace of the single original AL volume V_c. The only exact geometry identities needed are PΩ=Ω and Pχ=0. Start from Ω and measure the true probability
+
+    f_t(s,r;φ)=||P exp(irW) U_t Dφ exp(isW) Ω||²,  U_t=exp(−itH/ħ).
+
+Both signed kick angles are externally controlled geometry probes. Dφ and exp(isW) do not replace the deparametrized H in the entire forward propagation interval. At s=r=0 the vector is Ω. Its first-angle derivatives are i exp(iφ) U_tχ and iχ; its mixed derivative is −exp(iφ) W U_tχ. Hence ⟨iχ,P i exp(iφ)U_tχ⟩=0 exactly, irrespective of leakage under the full dynamics. In the other term stationary-vacuum and WΩ=χ give
+
+    ∂s∂r f_t(0,0;φ)=−2 Re[exp(iφ)⟨χ,U_tχ⟩].
+
+Thus φ=0 reads the *cosine* of the true local mass measure, and φ=π/2 reads its signed *sine*. This is an ordinary single-volume (or single-area) probability, not a projection onto the whole evolved state or a phase observable on a postulated effective two-level system. In particular both quadratures as functions of genuine t determine the entire spectral probability measure μχ of the two-loop preparation by characteristic-function uniqueness. This is a theorem of identifiability, not a promise of a stable numerical inverse from finite noisy data.
+
+There is an explicit finite-angle estimate independent of the norm of the generally unbounded Hamiltonian. Define Dεf=[f(ε,ε)−f(ε,−ε)−f(−ε,ε)+f(−ε,−ε)]/(4ε²). This is the square average of f_sr. Each mixed kick derivative of total order k is bounded by (2||W||)^k: in the Heisenberg picture each bounded source differentiates by a commutator and the intervening operators are unitary conjugations of a projection. Average over the first centered interval then the second. In each step the linear term cancels and the second Taylor remainder costs at most (2||W||)^4 ε²/6. Consequently
+
+    |Dεf_t−f_sr(0,0)|≤(2||W||)^4 ε²/3≤4096 ε²/3.
+
+At t=ηħm/S (0<η≤1), with the uniform m,S of the preceding note, the sine of the genuine clock law is ≥g=(η−η²/2)m²/S>0. At t=0 it is zero. Taking ε²≤3g/(2·4096) makes the difference of the two finite-angle responses in the correct measured sign ≥g. In unscaled detector probabilities at least one of the four signed kick settings has a change of magnitude ≥ε²g between t and zero. Every constant here is uniform in the number of spectator graph sites. The formal source checks the signs, finite-error and individual-setting extraction. The spectral and operator analytical derivation is written here, not advertised as checked by Lean.
+
+The experiment-like protocol starts with all geometric excitations made by bounded unitary operations on eight links; it is not a dynamical creation of geometry from an unperturbed stationary vacuum. Before the free interval exp(isW)Ω is a smooth function of those finitely many holonomies, hence its Peter–Weyl coefficients are rapidly decreasing. The local AL phase is block diagonal in the edge spins and preserves the corresponding Sobolev block bounds. The finitely many holonomy factors and polynomially bounded local volume/spin factors of HLL give a uniform finite second mass moment of this actual prepared packet at fixed angles; other completely empty stars annihilate it. The centered origin remains the only required meter. A genuine clock phase is thus converted physically into a local geometry probability by the specified final Wilson kick; bare, unpulsed nondegenerate macroscopic shape transport is a separate question.

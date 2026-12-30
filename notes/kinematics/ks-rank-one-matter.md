@@ -1,0 +1,28 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# What finitely many charged vertices can and cannot cancel in a rank-one KS Gauss phase
+
+On a smooth rank-one patch let Eᵃ=n Xᵃ, with n(x) a unit internal direction and X a real spatial vector density. The local stabilizing subgroup consists of g_t(x)=exp(t θ(x)n(x)) (our generators τ_i are one-half the unit imaginary quaternions). True quaternion multiplication gives n·(g⁻¹dg)=t dθ in these colour coordinates; the derivatives of n drop out by n·dn=0. Hence α=∫Xᵃ∂ₐ(tθ)=−t∫θ div X on the compact Abelian test with no boundary term. This is the stabilizer already identified in [Campiglia–Varadarajan §IV.2, (49)–(51)](https://arxiv.org/html/1311.6117). A rank-changing internal line bundle need not admit one chosen global n; the localized test and obstruction below only use a single rank-one trivializing chart.
+
+## Including actual open links and point spinors
+
+In the local magnetic basis of n(v), let q_v be the **integer doubled net weight** of all charged node factors at v. For a fundamental link matrix element oriented from v to w the contributions are the left magnetic sign at v minus the right magnetic sign at w; a spinor contributes its own sign and a dual spinor the opposite. Symmetric powers, products and antisymmetrized products carry the resulting weights (especially double-occupied antisymmetric spin-up/down states have net zero). Choose the same orientation convention for transforming charged tensors throughout. A neutral scalar’s polymer frequency is not an internal colour charge. For any simultaneous definite-weight vector the infinitesimal character is
+    L(θ) = (1/2) ∑ᵥ qᵥ θ(v) − ∫ θ div X .
+There is one coefficient per distinct site, not per arrow endpoint. A general finite cylindrical state splits into a finite sum of these weight components. Local gauges on a graph are determined by its endpoints; the angle need not vanish on its entire geometric edges.
+
+To see why the two terms cannot cancel if div X is continuous, take a small ball B where div X has strict sign and a chart coordinate p in the ball. Use the genuine semialgebraic compactly supported angle
+    θ(x) = (r²−|x−p|²)_+^(2k+1) ∏ᵥ |x−v|² ,
+extended by zero. It is C^k for any chosen finite differentiability class and vanishes **at all** marked sites; away from the finite set it is positive in the ball. Then L(θ)≠0. Choosing t=π/L(θ) produces a −1 stabilizer phase acting uniformly on every magnetic component, forcing any invariant (also distributional) rigging functional to annihilate the state. This is a bulk obstruction independent of how the finite charged graph is chosen. Conversely if div X=0, tests supported near a particular site (multiply the analogous bump by the product over all *other* sites) prescribe its angle independently. The connected residual torus averaging on the finite tensor block projects exactly onto the components with every q_v=0. This is necessary and sufficient for this stabilizer, not sufficient for combined full SU(2) and spatial-diffeomorphism averaging. Boundary, singular electric sources, and an infinite accumulation of charged vertices are not included.
+
+## Globally analytic three-torus check without a compact analytic cutoff
+
+On T³ of period 2π, take the everywhere rank-one background X=(2+sin x)∂ₓ times the standard density; n may for instance be (cos y,sin y,0). Then div X=cos x in the same density. For ANY finite set of marked vertices, write z_v=exp(ix_v), P(z)=∏ᵥ(z−z_v), and choose the periodic real-analytic angle θ(x)=cos x |P(exp(ix))|². Every charged vertex is unrotated. Normalizing volume to probability, periodic integration by parts gives a stabilizer slope
+    α'(0) = −∫ cos²x |P(exp(ix))|² dx/(2π)
+           = −(1/4)∑ₖ |[(z²+1)P(z)]ₖ|² ≤ −1/2 .
+The constant and top coefficients have norm one and different degrees, including for the empty set, by elementary Fourier orthogonality. This bound uses the displayed, unnormalized test, not a uniform bound for gauges of unit sup norm. The exact θ is globally analytic, so the witness does not depend on admitting a smooth but non-analytic cutoff.
+
+## Check levels
+
+Four new stock targets: **KSRankOneActualPhase** (actual varying-axis unit quaternion and differentiated rank-one phase); **KSResidualChargedNetwork** (arbitrary finite SU(2) matrix entries and fundamental/dual point matter, true product action and localized rate); **KSAtomicGaussCharges** (aggregation at actual distinct sites, repeated occurrences allowed); **KSSemianalyticMatterCut** (concrete compact polynomial support test with the exact exclusion and positivity properties). Ordinary **KSRealSemianalyticGaussTests** targets the real C^k regularity and Lebesgue integral sign; source-only, no pinned Mathlib receipt. Integration by parts, Haar projection, and the global torus Fourier estimate are analytic arguments here, not asserted to follow from the stock receipts alone.
+
+The smooth/local rank-one stabilizer diagnostic assumes n has the regularity admitted by the gauge group; in a semianalytic gauge category take n semianalytic on the chosen patch. The explicit torus example has analytic n and θ globally. The exact torus lower bound now has three additional native leaves (KSTorusScreeningPolynomial, KSPhysicalTorusPolynomial, KSTorusUnscreenedLowerBound): a true monic notch product, reconstruction of (z²+1)P by Horner evaluation, and its two unit endpoints in the coefficient energy. KSRealTorusAnalyticNoScreening supplies the ordinary normalized Haar/Fourier link in pinned source only.

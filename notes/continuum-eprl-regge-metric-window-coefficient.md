@@ -1,0 +1,34 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Exact leading coefficient of the ALL-area Lorentzian foam with one positive physical AB-length window
+
+Use the preceding single spectral projector for AB²/T∈[a,b] at the i-th actual internal tetrahedron. Fix 0<a<1<b. Include every admissible h, every other physical shape identity, all virtual excitation shells and the full SL(2,C) vertex group domains, with the usual 2h+1 face weight. At the original balanced, weak-resolution near-null boundary, let σ=s_i=√(1+y_i²)/2, Λ=Σ_i 1/s_i and
+
+    R(x)=∏_(cyclic i)[1+x(1/s_i+1/s_(i+1))]^(-1/2),
+    p(x)=(2/π)[asin(min(1,x/(aσ)))−asin(min(1,x/(bσ)))].
+
+Then the complete ordinary complex measured amplitude has the equivalent
+
+    Σ_(h=0)^h_max Z^Π_n(h)
+      ~ phase_n C(0) sqrt(π/Λ) n^(−137/2) (log n)^4 I_i(a,b),
+    I_i(a,b)=∫_0^(bσ) 2x R(x) p(x) dx  >0.
+
+The same equivalent without the outer phase holds for Σ_h |Z^Π_n(h)|. This obtains the NONZERO coefficient, and not only the upper bound which excluded a fifth logarithm. For any bounded continuous test of x=h/n the limit inserts that test in the integral. Thus the normalized absolute-amplitude area distribution in this physically metric-filtered problem is absolutely continuous and supported in [0,bσ]; it is not a point mass at the Regge area x=1/2. Distinguish the actual Born law at one given Hilbert-space input in the previous note from this normalized distribution of spin-foam *amplitude* weights. The complete unrestricted, unmeasured zero-source sum remains a different question.
+
+At γ=4/3 put the detector on the first shared tet (σ=√17/8). With the concrete ±10% squared-length window a=0.9,b=1.1, the coefficient C(0)sqrt(π/Λ)I is 0.00001952896328343. The median of the limiting measured h/n distribution is 0.43932357, and the fraction in 0.49≤h/n≤0.51 is 0.09330587. The fixed-h acceptance multiplier at x=0.5 is 0.31246426. One side measurement makes the unrestricted 2h+1 sum well controlled at leading order, but does NOT enforce the entire metric.
+
+## An arbitrary bounded physical insertion can be paired with the true plateau trace density
+
+At x=h/n in an arbitrary compact positive interval, cut the physical opposite-heavy-pole frame U only temporarily to |m|≤K sqrt(n) on all four edges. The known vertex estimates are operator estimates: outside this window on either incident side the normalized operator norm is O(exp(−cK²))+o(1) and a different vertex has trace norm O(sqrt(n)). The vertex scale is n^(−71/4)log n. These bounds still control each telescoped trace error with Π of norm at most one, including when the projector itself mixes magnetic windows or touches the edge where the difference is taken; for example insert the two edge windows on the two sides of Π separately, always putting the outside factor next to its incident genuine vertex. Thus no fictitious commutation ΠD=DΠ is being used. After sewing, a single cyclic density paired with Π has only the genuine identity transfers at the remaining three edges.
+
+On the fixed growing window the lower same-tip plateau a_rapidity∈(0,1/2) has a matrix-diagonal asymptotic in operator norm, not merely a trace asymptotic on the identity. Indeed each middle strong shear tends to identity there, and the weak shear costs O(h exp(r)/sqrt(T))=o(1) on compact subintervals. The exact axial hinge compression preserves m and approaches the centered boost Gaussian of variance (1+γ²)x/2 with the linear compact/boost phases; the two small faces end on their physical equatorial coherent vectors. The Gauss-normalization comparison of restricted S and U intertwiner maps is also diagonal up to o_K(1) after their genuine positive normalizations: U†S is the diagonal equatorial c_m times the coupling identification to an error O(n^(−1/2)) in relative common units, and |c_m|≥c_K n^(−1/4). This identifies precisely the phase factors, rather than a freely chosen unitary within a nearly equal range. Thus after returning to U, each lower vertex is diagonal in these windows up to an o_K(1) normalized operator error. The axial magnetic Gaussian, determinant R_i, and telescoping exterior phases of their cyclic product give diagonal entries
+    phase_n C(0) R(x) exp(−Λ m²/n)
+in the product normalization, independent of the starting edge. The radial endpoint strips cost O(their relative length) in operator norm. The upper common region is cut by the actual two-light Fourier gap at at least one of the two unequal outer currents, including x=s_i; opposite charts have no leading logarithm. After taking the rapidity strip margins to zero this gives the same diagonal density across every compact positive x range. These are exactly the full signed-vertex estimates previously used before taking the identity trace. Taking the trace with a bounded operator in a window of size O_K(sqrt(n)) costs o_K(sqrt(n)), not O(n) times that error.
+
+Now only Π's *own diagonal elements* enter this leading trace. The physical pair-spin |m> and polar-U |m> rank-one projectors are close individually in norm, O(n^(−1/2)); the expectation of any contraction therefore differs by o(1) per diagonal, irrespective of its off-diagonal phases. The true untruncated length local law gives these diagonals p(x)+o_K(1), uniformly. First sum exp(−Λm²/n) at fixed K, then send K→∞ using the outside trace bound. It follows uniformly on positive compact x ranges that the scaled fixed-h amplitude is the ordinary plateau formula multiplied by p(x), with an additive o(1) in the normalized coefficient (not a relative claim at points where p(x)=0).
+
+## No uncomputed h-tail contributes to this coefficient
+
+By the length gap, h≥Bn through T/16 is exactly annihilated for an appropriate fixed B at the chosen a,b; the remaining very high tail is super-polynomial after inserting any bounded operator. For 0≤h≤δ n the trace-ideal bound for the genuine signed vertex matrices applies with the norm-one projector, giving O(δ²) in the final units. Thus the positive compact x result can be summed as a Riemann integral and then δ→0. Its positive leading integrand and the additive uniform error also justify the claim for the sum of absolute fixed-area amplitudes. The integral's two arcsine corners at x=aσ,bσ are continuous and integrable. As an independent representation,
+    I_i(a,b)=(2/π)∫_0^(π/2) dφ ∫_(aσ sinφ)^(bσ sinφ) 2xR(x) dx.
+This confirms strict positivity and gives a finite nonzero density in the further narrow window limit a,b→1 by dividing by b−a. The replay evaluates both formulas and compares them directly. Lean checks the exact interval scaling and first corner's actual ratios; the noncompact asymptotics and spectral assertions are analytic, not a claim of a Lean formalization of principal-series integration.

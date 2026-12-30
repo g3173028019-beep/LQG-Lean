@@ -1,0 +1,69 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# From a 3D cell to a 4D Ooguri/BF cell: genuine non-uniformity, a marginal bubble and discrete magnetic flux
+
+**Scope.** On the standard cubical minimal cellulation of a torus T^m, retain the actual m edges and the \(\binom m2\) commutator face words \(W_{ij}=g_i g_jg_i^{-1}g_j^{-1}\). The lattice *flat* compact SU(2) BF amplitude regulates each face by the actual positive group heat kernel \(K_{t/w_{ij}}\), \(w_{ij}>0\). This is a genuine 3D flat/Ponzano–Regge and 4D Ooguri/BF benchmark **before** BF translation gauge fixing and before any 4D gravity simplicity constraints, not a claimed physical EPRL inner product. Dividing just by the raw partition function is the operation under test. Do not replace these face variables by independent Haar. We use normalized SU(2) Haar and \(K_t=\sum_n(n+1)e^{-t n(n+2)/4}\chi_{n/2}\); numeric prefactors below depend on this normalization.
+
+Prior work: Bonzom–Smerlak [twisted-cohomology analysis](https://arxiv.org/abs/1008.1476) and [cell-structure power counting](https://arxiv.org/abs/1103.3961) include the ordinary three-torus regular flat-connection dimension/degree and address singular loci. The critical dimension of the **noncompact** purely bosonic SU(2) matrix integral is known to be 5, not a new discovery here ([Austing–Wheater](https://arxiv.org/abs/hep-th/0101071)). Our compact graph readout keeps the full normalized Wilson law, region uniformity, face-weight dependence, flux sectors, and the observable that discriminates them.
+
+## Start from holonomies and keep the singular charts
+
+Write \(g_i=(a_i,u_i)\in S^3\), \(a_i^2+|u_i|^2=1\). Exactly, \(2-\mathrm{tr}(W_{ij})=4|u_i\times u_j|^2\) and their class angles are \(\gamma_{ij}=2\arcsin|u_i\times u_j|\). The ordinary flat set consists of collinear \(u_i\), with shared axis \(n\in S^2\), signed angles \(\theta_i\) modulo simultaneous Weyl inversion, \(x_i=\sin\theta_i\), and all-central tuples \(g_i=\pm I\). Do not linearize the latter in advance. At a regular flat tuple use an edge k with \(|x_k|>0\) for the common axis, \(\theta_k\in(0,\pi)\), \(g_k=(\cos\theta_k,\sin\theta_k\,n)\). For \(i\ne k\) use the actual S³ coordinates
+\[
+ (a_i,u_i)=(\sqrt{1-|y_i|^2}\cos\theta_i,\ y_i+\sqrt{1-|y_i|^2}\sin\theta_i\, n),\qquad y_i\perp n .
+\]
+The Haar element there is exactly \((2\pi^2)^{-1}d\theta_i\,d^2y_i\) (the metric determinant is one). For k it is \((2\pi^2)^{-1}x_k^2d\theta_k\,d\Omega_n\). A compact partition over good pivots avoids vanishing chart axes. Small time \(y_i=\sqrt t\,\eta_i/2\) gives the normalized leading Gaussian
+\[
+  \exp[-\sum_{i<j}w_{ij}|x_i\eta_j-x_j\eta_i|^2],\qquad \eta_k=0.
+\]
+The quadratic form in each of two orthogonal colours is the **same** minors matrix; the Gaussian integral is \(\pi^{m-1}/\det B_k\), not its square root. For equal weights \(B_k=(\sum_i x_i^2)I-x_{\hat k}x_{\hat k}^\mathsf T\), so \(\det B_k=x_k^2(\sum_i x_i^2)^{m-2}\). The actual Haar \(x_k^2\) cancels. The equal-weight regular prefactor for normalized n and full signed angular torus, with the axis double cover divided by two, is
+\[
+ C_m=(2\sqrt\pi)^{\binom m2}(2\pi^2)^{-m}4^{-(m-1)}\pi^{m-1}(2\pi).
+\]
+In particular \(C_2(2\pi)^2=\sqrt\pi\), independently checking the earlier one-handle convention.
+
+For a uniform bound near *each* central tuple write \(r=\max_i|u_i|\le\epsilon\), choose k attaining it; Haar in these central imaginary coordinates is uniformly comparable to ordinary 3D volume, for each fixed lift sign. For every \(i\ne k\) decompose \(u_i=z_i n+y_i\), \(|z_i|\le r, |y_i|\le r\). Discarding the other positive faces gives a Gaussian upper bound \(\exp[-c r^2\sum|y_i|^2/t]\) times the global \(O(t^{-3\binom m2/2})\) heat prefactor. Integrated before this common prefactor the entire central patch is at most
+\[
+ C\int_0^\epsilon r^{m+1}\min(r^2,t/r^2)^{m-1}dr .
+\]
+A comparable lower shell bound holds by restricting \(|z_i|\le r/2,\ |y_i|\le c\min(r,\sqrt t/r)\): all pairwise cross products are then \(O(\sqrt t)\). Outside the flat locus off-diagonal heat mass is exponentially small by the Gaussian bound on the compact group, and compact regular charts admit dominated convergence. These estimates explicitly control the corner where the differential loses rank, rather than assuming every flat connection is regular.
+
+## Actual T³ angular law and a simple Wilson discriminator
+
+Write \(A=w_{12},B=w_{13},C=w_{23}\), \(D=AB\sin^2\theta_1+AC\sin^2\theta_2+BC\sin^2\theta_3\). In pivot 1 the two-colour minor is \(x_1^2D\), from the true three-face polynomial \(A(x_1\eta_2)^2+B(x_1\eta_3)^2+C(x_2\eta_3-x_3\eta_2)^2\). For m=3 the central upper bound is \(O(\epsilon t^2)\), so no missing atomic component or extra divergence. Consequently,
+\[
+ t^{5/2}Z_3(t)\to\frac{(ABC)^{3/2}}{8\pi^{3/2}}\int_{\mathbb T^3}\frac{d^3\theta}{D(\theta)} .
+\]
+The actual weak probability limit is \(D^{-1}d^3\theta\) normalized, with independent uniform common axis then Weyl quotient. Three commuting angles are **not independent uniform angles** even for equal heat times. In T² the residual angular density was constant. The null all-central set is integrable here, locally \(r^{-2}d^3\theta\).
+
+1. Speed up only the (1,2) face, \(A>1,B=C=1\). With \(U,V,W=\sin^2\theta_{1,2,3}\), interchange U,W in the integral of \((W-U)/[A(U+V)+W]\). The symmetrized integrand is \((A-1)(W-U)^2/(2DD_{\rm swap})>0\) off a null equality, so the two genuine single-handle spin-one Wilsons \(\chi_1(g_1)-\chi_1(g_3)=4(W-U)\) now have strictly positive mean instead of zero. A common normalization does not fix the face anisotropy.
+2. Even the equal choice is not invariant under all handle slides: \(\mathbb E[\chi_1(g_1)]>\mathbb E[\chi_1(g_1g_2)]\). Use \(\chi_1(\theta)=1+2\cos2\theta\) and \(1/D=\int_0^\infty e^{-hD}dh\). Put \(b_i(h)=\int e^{-h\sin^2\theta}\cos(2i\theta)d\theta\). At h>0, \(0<b_1<b_0\) (pair opposite signs of cos2θ and use its positive tilt). The axis and slide terms are respectively \(b_1 b_0^2\) and \(b_1^2 b_0\); integration is absolutely justified by the finite mass above. Thus fixed-presentation heat normalization differs by an actual Wilson reading even on strictly flat holonomies.
+3. Multiplying the unnormalized graph amplitude by the bounded, conjugation-invariant factor \(D=\sum c_i[1-(\mathrm{tr}(g_i)/2)^2]\) restores uniform angular measure. This is uniquely required *on the flat locus*, up to normalization a.e., among absolutely continuous angular measures invariant under the full integral handle group. Indeed Fourier coefficients of an \(SL(m,\mathbb Z)\)-invariant Haar-integrable density are constant along every dual orbit; every nonzero integral frequency has an unbounded orbit, so Riemann–Lebesgue forces all nonconstant coefficients to vanish. This is an observable-level correction on this cell, not an identification of a general spin-foam gauge-fixing algorithm.
+
+## Four dimensions: a logarithm changes the normalized theory
+
+For ordinary m=4 and six equal heat times, \(R^2=\sum_i|u_i|^2\), the formal regular angular density is \(R^{-4}d^4\theta\). Here the log divergence at each of the sixteen simultaneous central quadruples cannot be ignored. In the core \(r\lesssim t^{1/4}\) the bound above gives \(O(t^3)\) before the heat prefactor. In \(t^{1/4}\ll r\ll1\) it gives \(O(t^3\,dr/r)\), versus \(O(t^3)\) outside fixed central neighborhoods. A two-sided annular bound already proves \(Z_4(t)\asymp t^{-6}|\log t|\) and that the normalized measure puts all weak-limit mass on the centres. Sign symmetries are independent in all four handles, hence the **sixteen atoms each have mass 1/16**. A generic commuting probe and a central one are physically different: e.g. \(\mathbb E[\chi_1(g_i)]\to3\), while the usual angular Haar law gives 1.
+
+There is an exact coefficient for the above heat convention:
+\[
+             Z_4(t)\sim\pi\, t^{-6}\log(1/t).
+\]
+To justify retaining it, integrate first on intermediate shells \(t^\beta<R<t^\alpha,\ 0<\alpha<\beta<1/4\). There \(R\to0\) and \(t/R^4\to0\) uniformly. In each good pivot (\(|u_k|\ge cR\)) rescale the transverse variables by \(y_i=\sqrt t\,\eta_i/(2R)\); for bounded η the quadratic forms converge uniformly to the stated minors with \(x_i/R\), with the genuine quartic cross term of order \(t/R^4\) after division by t. The Gaussian of the pivot faces bounds the tails \(e^{-c|\eta|^2}\) uniformly. Angular charts/partitions can equivalently be based on the commuting \(x_i\): on this tube their normalized ratios change by \(o(1)\); a smooth partition on the unit 3-sphere avoids artificial boundaries. Also \(R/(\sum x_i^2)^{1/2}=1+o(1)\) uniformly for bounded η, so passing between these cuts affects \(o(\log(1/t))\). Each central signed-angle chart contributes \((2\pi^2)(\beta-\alpha)\log(1/t)\) times \(C_4=1/(8\pi)\) to the rescaled mass. The unmatched end strips contribute at most \(O(\alpha+1/4-\beta)\log(1/t)+O(1)\) by the global bound. Taking \(\alpha\downarrow0,\beta\uparrow1/4\) gives \(16(2\pi^2)(1/4)/(8\pi)=\pi\). The same argument yields the **distribution of collapse scales**: \(\log R/\log t\) tends to uniform probability on [0,1/4], with sign tuple independent. A single fixed-width \(t^{1/4}\) central core misses most probability.
+
+For observables with the extra nonnegative counterweight \(R^4=(\sum_i[1-(\mathrm{tr}(g_i)/2)^2])^2\), the central bound gains \(O(r^4)\) and the generic regular limit is integrable; after its own normalization the full uniform four-angle torus is recovered. This explicit alternative is nontrivial: ordinary scalar division by \(Z_4(t)\) gave only centres. This does not establish a regulator-independent four-dimensional gravitational physical measure. With unequal weights fixed and bounded away from zero the λ-dependent angular coefficient and log constant need not equal the formula above, but the rate and sixteen central atoms remain by the same two-sided estimates.
+
+## Nontrivial SO(3) lift flux: three distinct behaviours
+
+Lift signs \(p_{ij}\in\{\pm1\}\) specify central targets \(W_{ij}=p_{ij}I\). Their F₂ matrix is alternating (− corresponds to one). If some \(p_{12}=-1\), fix the first pair to i,j by simultaneous conjugation. For every remaining edge its two lift-commutation signs force its unit quaternion to lie along precisely one of ±1, ±i, ±j, ±k. For m=4 compatibility of edges 3 and 4 is exactly
+\(b_{12}b_{34}+b_{13}b_{24}+b_{14}b_{23}=0\bmod2\).
+Thus rank 0, rank 2 and rank 4 are **not** interchangeable. At rank 2 the solution set on SU(2) lifts is \(2^{m-2}\) compact conjugacy orbits (equal by independent lift flips); all project to a single flat SO(3) gauge orbit whose stabilizer is Klein four. A magnetic adjoint has zero invariant ground fiber there. This classifies flat holonomies for the specified relators, not all nonflat bundles or action minima of arbitrary topological Yang–Mills sectors.
+
+At any rank-two solution, adjoint actions diagonalize simultaneously as three distinct sign lines. For each line the linearized relator in edge coordinates is \(a_i z_j-a_j z_i\), with \(a_i=1-\operatorname{Ad}_{g_i}\) on that line, up to harmless orthogonal conventions. The vector a is nonzero on every colour. Consequently all kernel vectors are \(z_i=c a_i\), i.e. only the three infinitesimal common conjugations. Every compact orbit is a regular normal minimum, giving \(Z_\text{rank 2}(t)\asymp t^{-3/2}\) on T³ and \(\asymp t^{-9/2}\) on T⁴, for any fixed positive face weights. At rank 0 these were \(t^{-5/2}\) and \(t^{-6}\log(1/t)\), respectively. With one shared normalization and no compensating weights a finite sum over lift flux sectors is therefore dominated by the rank-zero contribution. The constant for rank two need not be the same after changing face presentation or flux representative.
+
+For rank four no flat point exists and positive heat weight is exponentially small by compactness. In the canonical representative with only \(p_{12}=p_{34}=-1\), more is exact: **the minimum of the sum of the six fundamental trace deficits \(\sum(2-\mathrm{tr}(p_{ij}W_{ij}))\) is 4**, attained at (i,j,1,1). Indeed write \(X=|u_1\times u_2|^2,\ Y=|u_3\times u_4|^2\). For any a,b and c,
+\[
+ |a\times b|^2|c|^2\le(|a|^2+|b|^2)(|a\times c|^2+|b\times c|^2).
+\]
+Align c with ez and expand the transverse two-vector Gram; Cauchy in the two z-coefficients gives the inequality, including a,b collinear and c=0. Thus \(X|u_i|^2\le2\sum_{j=1,2}|u_j\times u_i|^2\). Since \(Y\le |u_i|^2\) for each i=3,4, the sum over mixed areas is ≥XY. The total dimensionless loss is ≥\((1-X)+(1-Y)+XY=1+(1-X)(1-Y)\ge1\). Multiplication by 4 is the genuine trace normalization. This is not a claim that 4 is the exact minimum of the *sum of squared Riemannian group angles* or that every GL(4,Z) presentation has the same sharp finite-loss number.
+
+**Evidence.** ALCubicalBFTorusNormals checks the genuine quaternion curvature including the quartic term, weighted T³ minor and T⁴ determinant, and the weight-dependent Wilson discriminator. ALCubicalBFTwistedPfaffian checks the actual Q8 multiplication and exact lift obstruction after bringing one anti pair to i,j, plus the complete differential kernel on each colour. ALCubicalBFFullRankGap checks the positivity inequality, normalization and sharp saturating configuration (full quantified Euclidean quaternion lower bound and saturating field have current direct receipt 060398aa). The radial chart proof, uniform integration estimates, compact heat asymptotics, Haar disintegration, moment limits, and analytic four-torus prefactor are derived here; they are not falsely described as complete Mathlib measure-theory receipts.

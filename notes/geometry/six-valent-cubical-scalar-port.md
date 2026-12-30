@@ -1,0 +1,7 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Actual six-valent cubical scalar port — finite tomography model; not original dust Hamiltonian
+普通六价图v的真实端通量 J_{a±} 基于v，c_e=j_e(j_e+1),ΣJ=0。端点偏移 p_{x+}=(1,2,0),p_{x−}=(0,2,0),p_{y+}=(2,1,0),p_{y−}=(2,0,0),p_{z+}=(0,0,1),p_{z−}=(0,0,0)。u_e=φ(v+p_e),δ_a=u_{a+}−u_{a−}。正平方 KG 梯度 3Q_v=||Σ_eJ_e u_e||²+||Σ_aJ_{a+}δ_a||²+||Σ_aJ_{a−}δ_a||²。ℓ⁴/h³加权、densitized lapse参考动能普通正节点权。每平方在光滑区同一E·∂φ相容离散，闭合杀常数、ℓ²J_{±a}=±h²E^a+O(h³),p+−p−=e_a，逐胞O(h)同极限。常正定 triad Fourier Σ E^a e^{ikh·p_{a−}}(e^{ik_a h}−1)，范数夹在最小最大奇异值乘普通一阶差分，整个BZ无额外零；正交平坦严格七点 Laplacian。一般光滑正定场正反两项一致强制。
+30有向偏移差互异，组装非对角块唯一来自v和指定面二元组。h_fg=3倍所测块/已知节点格距因子。跨轴 h_{στ}=D_{aσ,bτ}+στ(D_{a+,b+}+D_{a−,b−})，A+D=(h_{++}+h_{−−})/3，全逆。对侧 h_opp=D_opp−c_+−c_-，跨轴和 C_±已知，Gauss c_±=−D_opp−C_±，3D_opp=h_opp−C_+−C_-，不用预知自旋。局域D生成六价真Inv的End（先前pair tomography），乘全v给全纠缠。
+从完整底面逐层按x+y升序：z+唯一上层偏移，其余下层非负且 z−以外x+y>0，唯一未达邻点正上方。纵向块 h_zz=D_opp−c_+−c_-≤−(c_++c_-)/2，纵向两自旋不同时0即严格负，独立V零模，以极分解给 E_{v+z,v}⊗I。全位点单位后压块。开箱侧缘φ箱外钉0，只覆盖任意深且横向两格缓冲核心；全周期图 n_x,n_y≥5,n_z≥3 可切换八种周期/反周期缝条件，三符号平均消去跨缝块，用开箱布路，再压原周期波恢复每点；需切换和相干串联。
+色块无限直和：每固色有限维，任意两活跃色块直和用共同负纵块极分解多项式，恢复不同标量c_e，因此 inequivalent，活跃vN精确∏_j B(G_j)，不是跨边色 B(⊕G_j)。活跃块与失活块无公共子表示：到对方第一失活纵边前共同推出矩阵单位，对方传输列为0、活跃侧可逆，任何 intertwiner 杀活跃该点，由不可约即全零。活跃色块投影实际测量代数强极限。参考 https://arxiv.org/abs/gr-qc/0207031 与 https://arxiv.org/abs/2105.01086 ；固定图初末扇区读出，不是演化证明。

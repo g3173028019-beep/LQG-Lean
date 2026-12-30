@@ -1,0 +1,56 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Genuine four-ray volume-cutoff graph domains and high-frequency large-volume selection
+
+This is a single-active-star result in the original ordinary E/T no-erasing chart at fixed eta>0. It identifies an actual dense common volume-localized graph domain that need not have finite history support, and shows that in this chart high positive scalar energy bands force actual large instantaneous volume **for every normalized physical state in the band at every scalar reading**. It is complementary to the fixed-old-color explicit high-frequency packets, the high-volume ordinary near-zero Weyl result, and the earlier fixed-band instantaneous-rate construction. It does not bound the inverse rate from above or establish the cumulative proper-time domain.
+
+## 1. Use the four-ray magnetic spectrum with a better pairing choice
+
+At the sole active old surrounding four-ray center, on any genuine Gauss history, let k_1,...,k_4 be the actual total inner irrep spins (all endpoint recouplings retained). AL volume is nu sqrt(|Q_123|), nu a fixed nonzero physical factor, because the true four-ray orientation and Gauss closure reduce the oriented cubic to a fixed nonzero multiple of a triple product. Use precisely the original reduction and Heron spectral proof in `notes/geometry/alm-dust-four-ray-invariant-positive-volume-gap.md` and the already checked FourSpinLabelGap. The nonzero signed root satisfies |4Q_123| >= c(U+1), where U is the smaller upper pair-triangle sum of **any pairing** of these four spins. This follows from the true tridiagonal Heron matrix after the corresponding recoupling, whose signed orientation may change but whose absolute spectrum does not.
+
+The new observation is to sort the four true spins as a>=b>=c>=d. Gauss polygon admissibility implies a<=b+c+d<=3b. Recouple the largest and smallest together, and the remaining middle two together. Their smaller upper sum min(a+d,b+c) is >=b>=a/3. Thus the genuine local positive volume eigenvalues satisfy
+  V >= c_eta sqrt(1+a) .
+The statement holds on each actual irrep multiplicity component and all finite histories, independent of their depth and unchanged original middle colors. It is about the positive spectrum, not all four-valent states; the exact zero eigenspace may still occur with arbitrarily large a. It does not improve the typical-volume scale or assert equality for any given shape.
+
+Choose the true original graph with only this active nonplanar vertex and other old vertices genuinely planar, degenerate or bivalent (the usual fixed old-color exterior Gauss connections, no other independent active volumes). Thus total V is this sole local volume. On the actual nonzero-global-volume Q_+=1_(V>0) subspace define
+  E_R = 1_(0<V<=R),   M=V^(-1)|Q_+ .
+All projections here are genuine actual unbounded-volume spectral projections; E_R commutes with graph grade and the total inner-spin labels. On E_R every actual current inner spin is <=C_eta (1+R)^2. This step would be FALSE for general multi-star global Q_+: a second active star could have arbitrarily large inner color in an exact local volume-zero sector while the other supplies all the small positive global volume. This packet does not apply the following estimates to such a multi-star chart.
+
+## 2. Actual uncut common finite-volume graph domain
+
+The original bounded fresh-spin change rule and bounded incoming/outgoing actual graph-branch counts hold independently of existing radial depth (the genuine no-erasure proof of ks-qsd-deep-nonerasing-local-history-and-physical-time-cone.md). For a fixed input cutoff on maximum inner spin a<=L, a genuine ordinary E/T word has output inner labels <=L+C, and the maximum intermediate auxiliary spin obeys the same enlarged bound. The original conservative raw Lorentzian estimate in ks-qsd-full-raw-lorentzian-nested-holder-growth-and-guard.md and ks-qsd-raw-infinite-positive-extension-independent-physical-propagation.md bounds the physical full ordinary H by C_eta(1+L)^5 on such source vectors. Its proof uses the actual total magnetic generators of the four original rays; fixed fresh/temporary spinor factors, polynomial raw fractional-volume estimates and finite row/column graph/color branches suffice. In particular it depends on the actual incoming total inner spin bound, not on the number of passive already present radial endpoints. This use is valid also near zero volume (no smooth replacement is needed for this crude polynomial estimate). The actual outgoing V upper bound is C_eta(1+L)^(3/2). Fixed-spin color-preserving old magnetic multiplicities change none of these norms. We keep H'=Q_+ H Q_+ and the genuine actual density Theta=-2 W H' W, W=sqrt V.
+
+Taking L=C_eta(1+R)^2 gives for physical finite-core z,
+  ||H' E_R z|| <= C (1+R)^10 ||E_R z|| ,
+  ||Theta E_R z|| <= C (1+R)^12 ||E_R z|| .
+Indeed the input W is bounded by sqrt R on E_R, the outgoing W by C(1+R)^(3/2) from the true one-step inner-spin bound, and the original complete H costs (1+R)^10. The intervening Q_+ can only discard the actual total-volume kernel. All original physical constants here are fixed; the powers are intentionally conservative. There is no full graph dimension factor. More generally for a fixed m>=1, the m-th raw density power after E_R has true current inner spins <= C (1+R)^2+C m at every stage, and hence
+  ||Theta^m E_R z||<=C_m (1+R)^(13m-1) ||E_R z|| .
+The first factor has the sharpened power 12 and subsequent factors each at most 13. Use all ordinary E/T histories, not a finite-depth scalar spectrum.
+
+These inequalities extend to the **entire** actual Hilbert range E_R, which can have unbounded radial-history support. Approximate any such vector by its increasing finite-graph-grade projections; they commute with V and the inner labels, and each approximant is in the original algebraic core. The bounded rectangular actions just proved show the graph pairs and all finite power graph norms are Cauchy. Closedness of the minimal graph closure, successively for each power, places the vector in its domain and each finite power domain. Every compatible self-adjoint extension has the same action there. Thus the union over finite R of E_R Q_+ H is a dense common domain of all the original finite density powers, much larger than just finite-support spin networks. The same construction works for the ordinary source. The union is actually invariant under the original density expression: its outgoing inner-spin cutoff is finite, hence its true outgoing volume is bounded by C(1+R)^3, though it need not stay inside the SAME E_R. No full-domain self-adjointness or analytic-vector condition is inferred from these polynomial norm bounds.
+
+## 3. A true energy-volume uncertainty bound independent of graph history
+
+Let Theta_ext be any compatible self-adjoint density extension on this singleton active chart. For b>0 let P_b=1_[b,infty)(Theta_ext) be its actual positive spectral tail. Since the true rectangular Theta E_R is bounded as above and all E_R vectors are in its domain, the adjoint rectangular E_R Theta on Dom Theta extends boundedly with the same norm. Apply the spectral inverse B_b=(Theta_ext|P_b)^(-1) on P_b, with norm <=1/b. Then
+  E_R P_b=(Theta_ext E_R)^* B_b P_b,
+  ||E_R P_b|| <= min(1,C (1+R)^12 / b).
+Thus every true normalized positive physical state psi in P_b obeys
+  Pr_psi[V<=R] <= min(1,C² (1+R)^24 / b²).
+No independence of energy and volume, or commutation of their spectral projections, was used. The positive scalar unitary commutes with P_b, so this bound holds for the actual instantaneous volume at EVERY scalar reading for an initial state in that band. It is not a statement about conditional expectation on a simultaneous sharp energy and volume measurement.
+
+A sharper consequence is the dyadic negative-volume moment:
+  sup_(||psi||=1,psi∈P_b) <psi,V^(-s) psi> <= C_s b^(-s/12),
+                          0<s<24, b sufficiently large.
+Choose R_*=b^(1/12) in fixed physical units. Split V>R_* and the shells 2^(-h-1) R_*<V<=2^(-h)R_* for h>=0, down to the original fixed positive gap g. On each nonempty shell absorb 1+R <=(1+1/g)R and use the low-volume probability bound above, <=C' 2^(-24h). Multiplying by the inverse power upper value 2^((h+1)s) R_*^-s gives a convergent geometric sum because s<24. The remaining V>R_* contribution is at most R_*^-s. Thus at any fixed physical upper volume threshold the high-frequency acceptance probability of that small-volume event falls at least quadratically in b; and even thresholds growing more slowly than b^(1/12) are ruled out in probability. One obtains also ||V^(-s) P_b|| <= C'_s b^(-s/12) for 0<s<12 by applying the moment to 2s. No claim that 1/12 is optimal: the proof deliberately uses the conservative original raw Lorentzian bound.
+
+## 4. Relevance to the true rate, and what remains
+
+On any preassigned true positive compact density band P=1_[b,c0*b](Theta) with fixed c0>1, set K=sqrt(Theta)|P, and C=P V^(-1/2) P as in the original instantaneous proper-rate construction. The previous moment estimate with s=1/2 implies
+  ||C|| <= C_0 b^(-1/24),     ||K|| <= sqrt(c0 b).
+The actual inverse-rate operator J=C K C is positive bounded and injective on the physical band, by the original gap and compact positive frequency branch argument. Its inverse true instantaneous rate R_phys=J^(-1) is positive self-adjoint, now with stronger lower spectral bound
+  R_phys >= c_1 b^(-5/12) I 
+for all sufficiently high such bands, rather than merely g/sqrt(c0*b). The constants use the fixed eta and units; the inequality is about the exact compressed physical rate, not an expectation of volume replaced by a classical number. It follows because J<=C b^(5/12) I. It does not supply an upper bound on that unbounded rate or a relative estimate controlling C^(-1) U_t. It also does not license an extrapolation from single-active geometry to arbitrary genuine zero-volume spectator sectors.
+
+The dense E_R graph-power domain is an actual starting subspace for weighted resolvent and compact-band analysis, not automatically a cumulative proper-time form core. In particular a true spectral projection P need not preserve the finite-volume cutoff, and the previously derived global high-volume ordinary H' Weyl obstruction involved two active reflected stars. That obstruction does not imply failure of every band-specific weighted resolvent estimate; it also cannot be solved just by this lower-volume control. The remaining needed direction is an U_t-invariant, integrable range-control argument for the actual C when the volume is *large* or grows along the graph histories. No first moment of elapsed rate or unrestricted positive-energy physical geometry construction is asserted here.
+
+**Verification.** The core leaf checks the exact polygon/pairing inequality and the elementary moment arithmetic. The original four-ray Heron spectrum, local true volume-to-inner-spin reduction, finite-core graph closure and actual spectral estimates are the analytic arguments above; no different operator, full build or artificial history cutoff spectrum is used.

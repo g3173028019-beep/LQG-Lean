@@ -1,0 +1,52 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Actual independent scalar future quantum scattering on the exact full mixed homogeneous dust geometry
+
+The earlier original signed source solved the expanding positive-dust full non-diagonal homogeneous matrix geometry, including nonzero twist, with future-complete actual continuum metric and asymptotic shape. We now use that actual solution as the center of the ORIGINAL independent scalar tangent quantum dynamics. All nonzero scalar modes admit true future positive-frequency scattering with an implementable Bogoliubov map for a specified regular high-mode initial preparation and finite OUT particle energy. This gives a full all-mode quantum tangent benchmark of the original evolving mixed geometry over its infinite classical future, separate from fixed-graph full gravity long-time dynamics or unrenormalized absolute stress.
+
+## 1. Genuine original exact background and scalar Hessian
+
+Use the actual full positive regular homogeneous expanding original material solution previously derived, with scalar CENTER zero (P=0, so its first independent scalar tangent is genuinely decoupled), nonzero true homogeneous twist if desired. The original dust mass M>0, κ=16πG, V=a³=V0+w0t+3κMt²/8, mixed shear Σ constant q0-self-adjoint. Set
+    q(t)=a² Q(t), det Q=1,
+    Q(t)=Q0 exp(2Σ I(t)),  I(t)=∫_0^t ds/V(s).
+Q0 is SPD (with unit determinant) and Q(t) remains SPD; arbitrary actual offdiagonal mixed shear is allowed. True future limit Q∞ is positive and Q∞−Q=O(t^-1), since V~c t². The genuine independent scalar source at center zero has actual linearized Hamiltonian
+    H_S=(1/2)∫[Π²/a³+a Q^{ij} ψ_i ψ_j] d³x .
+All Fourier modes on the unit material torus have fixed comoving k=2πn; coefficients spatially constant but NOT necessarily diagonal, so frequency is kᵀQ^-1k. No external matter coupling is substituted. For genuine real sine/cosine modes (one oscillator per nonzero ordered k), use conformal time dη=dt/a and v_k=a ψ_k. The exact mode equation and preserved canonical Wronskian are
+    v_k'' + [kᵀQ^-1(η)k−a''/a]v_k=0 .
+This follows directly from the original scalar Euler equation and real canonical variable substitution; the Q determinant is one and there is no additional anisotropic friction. In particular the original actual nonzero mixed metric appears in the physical scalar frequency, not only in a prescribed tensor readout.
+
+Let t0≥0 regular, η0 finite chosen positive by additive constant. At t→∞, a~c_a t^(2/3), η~3c_a^-1 t^(1/3), so η→∞ and a~c_η η². Using the exact quadratic V, derivatives give a''/a=O((1+η)^-2) and its n-th η derivative O((1+η)^-2-n). One can check these bounds directly using a_η= a a_t, a_ηη/a=a_t²+a a_tt, and the exact V derivatives; each η derivative a d/dt lowers the t exponent by 1/3. The same derivative argument with I_t=1/V yields Q(η)−Q∞=O((1+η)^-3) and n-th derivatives O((1+η)^-3-n) for n≥1. All coefficients are smooth on the full regular future, uniformly positive SPD Q,Q∞ with bounded inverses. These estimates use the ACTUAL complete expanding positive-mass solution, not a generic adiabatic assumption about an arbitrary external spacetime.
+
+## 2. Direction-uniform future scattering normal form
+
+Let K=|k|>0, e=k/K, c_e(η)=√(eᵀQ^-1e). Uniformly for every direction e, c_e bounded above and below by strictly positive constants, converges to c_e∞, and c_e−c_e∞=O((1+η)^-3) with all analogous derivative bounds. Define the actual scalar optical time for each direction τ=∫_η0^η c_e dη and transform v=c_e^-1/2 u. This is a mode normalization only, not a new material clock or a replacement of the original Hamiltonian. The exact equation is
+    u_{ττ} + [K² + U_e(τ)]u=0,
+    U_e = −a''/(a c_e²) − c_e''/(2 c_e³) + 3(c_e')²/(4 c_e⁴).
+The u_τ terms cancel exactly; the true conformal Wronskian equals the u τ-Wronskian. Since τ comparable to η−η0 and c_e uniform, U_e and all derivatives have uniform bounds O((1+τ)^-2-n). In particular U_e,U_e',U_e'' ∈L¹ uniformly, and their continuous suprema finite. This exact transformed equation treats all directions and the actual changing physical twist (including directions not aligned with principal eigenaxes).
+
+At every fixed K>0 the real integrable potential has a unique normalized future outgoing positive-frequency mode. Explicitly use the Volterra equation from infinity for f(τ) with normalization f~e^(-iKτ)/√(2K), f'~−iK f. Its kernel is sin(K(s−τ))/K times U_e(s), with sign chosen by the above differential equation; successive Volterra terms are bounded by (||U_e||_1/K)^n/n! times the free wave, so existence and uniqueness in the bounded outgoing class hold for all nonzero K. Differentiation gives the derivative asymptotic, and the conserved f-conjugate Wronskian has its nonzero free value. Back in v, because τ=c_e∞η+constant+o(1), the outgoing mode corresponds to frequency ω_e∞=K c_e∞ and normalization 1/√(2ω_e∞) up to constant phase. Thus it is the true asymptotic scalar mode defined by the physical limiting rescaled metric, not an isotropic coordinate cutoff frequency.
+
+## 3. Actual high-mode initial preparation, number and particle-energy bound
+
+Choose high K sufficiently large that Ω_K(τ)=√(K²+U_e(τ))≥K/√2 uniformly for all directions/times. On the fixed regular initial slice define the actual normalized u reference data u(0)=1/√(2Ω_K(0)), u_τ(0)=−i Ω_K(0)u(0). Their v,Π data are determined by the precise above canonical/time transforms; this is a specified Gaussian reference state for the original genuine scalar Hessian, not an assertion about an arbitrary instantaneous original matter vacuum. For the finitely many low modes (including any brief negative effective Ω²) choose any regular normalized positive-frequency initial canonical data. Exclude the constant zero mode from oscillatory particle scattering; it is the actual separate homogeneous free scalar momentum mode.
+
+Write u=(a_K e^(-iθ)+b_K e^(iθ))/√(2Ω_K), with canonical u_τ=−i√(Ω_K/2)(a_K e^(-iθ)−b_K e^(iθ)), θ=∫Ω_K dτ, a_K(0)=1,b_K(0)=0. The exact first-order equations have mixing r_K=Ω'_K/(2Ω_K)=U'_e/(4Ω_K²), namely a_K'=r_K e^(2iθ)b_K, b_K'=r_K e^(-2iθ)a_K. They preserve |a|²−|b|²=1. The uniform weighted derivative controls give
+    ∫|r_K|≤C K^-2, ∫|r_K'|≤C K^-2, sup|r_K|≤C K^-2.
+For the derivative use U''/(4Ω²)−U'^2/(4Ω⁴), so integrability is uniform. Gronwall yields |a|+|b|≤exp(C/K²) and |b|≤C/K². The limits a∞,b∞ exist since their derivatives are integrable. They are the true outgoing Bogoliubov coefficients up to constant phases, since Ω_K−K=O(U_e/K) integrable and Ω_K→K. Improve the large mode bound by integrating the exact b∞=∫_0^∞ r_K a_K exp(−2iθ)dτ by parts, using (exp(−2iθ))'=−2iΩ_K exp(−2iθ). The endpoint at infinity is zero, the initial endpoint is O(K^-3). Remaining terms are bounded by
+    C[∫|r_K'|/K + ∫|r_K| |a_K'|/K + ∫|r_K Ω_K'|/K²]
+      =O(K^-3),
+because |a'|≤C|r_K|, Ω'_K=U'_e/(2Ω_K); all coefficient products have uniform finite bounds. Consequently
+    |β_k|=|b∞|≤C(1+K)^-3
+for the actual initial Gaussian preparation, uniformly in all directions on the genuine non-diagonal dust background. No high-frequency replacement of Q by its limit over the finite scattering interval was made.
+
+For the 3D ordered periodic mode lattice, each shell j≤|n|<j+1 has O((1+j)²) points. This follows from enclosing disjoint lattice fundamental cubes in a thick shell of volume O(j²). Thus ∑_{k≠0}|β_k|²<∞, and the Gaussian incoming-to-outgoing symplectic map is unitarily implementable in the genuine continuum scalar CCR Fock sector by the standard Hilbert-Schmidt Bogoliubov criterion. Equivalently the normalized squeezed product is well-defined because ∑|β|² converges. Moreover
+    ∑_k ω_k∞ |β_k|² <∞
+by O(j²·j·j^-6)=O(j^-3) shell tail. This is the **out particle excitation energy** of the initial vacuum relative to the true future out particle counting basis, with asymptotic comoving frequency ω∞. It is not the unsubtracted absolute UV vacuum energy, or a proof that every local anomalous squeezed-stress product is absolutely summable. No full absolute stress tensor or full interacting quantum gravity scattering conclusion follows from it.
+
+The actual mixed homogeneous shear example can be retained with Σ_xy=s nonzero: Q inverse has the genuine −sinh(2s I) mixed term, so c_e∞ for e and its single-axis reflection generally differ. The above mode theorem uses the correct actual direction-dependent asymptotic frequency throughout and therefore applies to genuinely twisted, expanding future-complete original geometry. It does not assert equal spectra or particle numbers for different twists; every such physical center separately has the proven finite number/energy and true outgoing normalization.
+
+## 4. Original graph and exact limits
+
+At each fixed regular finite proper-time interval the true original source uses the independent scalar lattice Hessian and genuine scalar positive reference oscillator realization, with all-mode resolving energy theorem already established. For finitely many prescribed Fourier coefficients the actual true full source quadratic/scalar tangent transfer on Gauss-localized gravity packets and chosen scalar preparation recovers the corresponding continuum modes. The scalar future scattering result above is a theorem of the original continuum linearized source on its actual exact nonlinear center: take the ordered regular continuum limit before the asymptotic infinite-time limit. The all-continuum-mode Hilbert-Schmidt estimates specify this genuine asymptotic tangent benchmark; we do not claim uniform fixed-graph-in-time bounds or a full finite-Planck interacting gravity Fock scattering theory. The physical scalar zero center ensures the true linear Hessian decoupling; including a nonzero background scalar would require the actual coupled matter/gravity tangent analysis separately. This is a new exact regular future quantum test of the original source geometry rather than an arbitrary optical model.
+
+**Verification:** HLLActualTwistedBianchiScalarFuture.lean checks the original conformal friction cancellation, true Liouville transformation and Wronskian, and 3D particle-number/energy shell exponents. The actual full background bounds, Volterra Jost construction and uniform adiabatic integration estimates are analytic proofs above.

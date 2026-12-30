@@ -1,0 +1,58 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Nonlinear gravitational-wave focusing at fixed physical mass and volume: actual finite-proper-time shear memory in the original unfiltered Gaussian graph
+
+Beyond the resolved crossed-wave tensor output itself, a genuinely finite-amplitude pair of orthogonal incoming gravitational modes leaves a robust **positive retarded focusing response** in the ordinary material dust geometry. The result is nonperturbative as a local proper-radius comparison, with all nonlinear shear and matter dilution retained. It gives a positive sign theorem at ANY fixed nonzero regular duration for a sufficiently small but FIXED pair of incoming amplitudes, decoded using actual HLL volume and mass geometry rather than an instantaneous connection derivative. The two modes have the same matched total physical mass/initial volume across launch profiles; lower-dimensional single-wave readouts vanish in the selected mixed spatial channel by exact symmetry.
+
+## Exact local comparison on the genuine Einstein–Gaussian geometry with zero current
+
+Use the ordinary Einstein dust subcase of the Gaussian reference solution with J_i=0; this is preserved exactly by its material momentum conservation. The frame is synchronous with zero spatial stress, and m(x)=√q E is conserved on each material line. All volumes and m are positive on the selected compact regular interval. Let D(t,x)=√det q(t,x) and L(t,x)=D^(1/3), a local physical volume ruler per fixed initial coordinate cube (not a radial distance unless the metric is isotropic). Write Θ^i_j for mixed proper expansion, θ=trΘ=3 L̇/L, σ^i_j=Θ^i_j−θδ^i_j/3, σ²=tr(σ²)≥0. The exact timelike Raychaudhuri equation is
+    θ̇=Λ−θ²/3−σ²−gE/2 .
+Using conservation E=m/L³ this gives the ACTUAL nonlinear local volume equation
+    L̈=(Λ/3)L − (g m/6) L^(-2) − (σ²/3)L .                 (1)
+This is the physical shear focusing term of the full Einstein development, not a linear tensor-energy substitute or an effective scalar field inserted into the graph.
+
+At each material label define a shear-free proper-volume comparison Y by the scalar ODE
+    Ÿ=(Λ/3)Y−c(x)/Y²,          c(x)=g m(x)/6,
+    Y(0,x)=L(0,x),             Ẏ(0,x)=L̇(0,x).
+This is an instrument-defined local comparison using the SAME initial geometric volume, true material rest mass and expansion. Its scalar ODE is the homogeneous Einstein-dust scale equation with integration constant spatial curvature fixed by those two initial numbers and c. It is not another global metric or claim that independently specified local comparison rulers form a common FLRW universe. Use Λ≥0 and a compact interval on which both the physical development and these auxiliary radii stay positive (the weak finite two-wave family satisfies this for any prescribed finite regular comparison interval after choosing small amplitudes).
+
+Subtract (1) from the comparison exactly. δ=Y−L obeys
+    δ̈=K(t,x) δ + (σ²/3)L,     δ(0)=δ̇(0)=0,
+    K = Λ/3+c(L+Y)/(L²Y²) ≥0.
+Even though K depends on BOTH exact solutions, it is just their known finite smooth coefficient along the histories. Its retarded solution is
+    δ(t,x)= (1/3)∫₀ᵗ G_K(t,s;x) σ²(s,x) L(s,x) ds,
+where G_K solves ∂_t²G=K(t,x)G, G(s,s)=0, ∂_tG(s,s)=1. The kernel is positive for t>s: while G≥0 its derivative is at least one by the differential equation, so it cannot cross back. Its Volterra integral equation gives G≥t−s and, on any compact positive interval with K≤K_max, G≤sinh(√K_max(t−s))/√K_max (limit t−s if K_max=0), by monotone successive integral comparison. Consequently
+    δ(t,x) ≥ (1/3)∫₀ᵗ (t−s)σ² L ds ≥0.
+In particular the actual equal-initial-mass density m/L³ is at least the matched shear-free density m/Y³. If the true shear is nonzero on any prior portion of the material line this inequality is STRICT at later t on that interval. A fixed lower bound σ²≥s₀>0, L≥L_min gives δ≥s₀ L_min t²/6 there. This comparison uses the actual full interval and retains arbitrary nonlinear mass/ruler variation; it is not an initial Raychaudhuri derivative relabeled as a late result. It is a material-patch focusing statement, not a sign claim for global Buchert-scale acceleration with spatial variance terms.
+
+## Two crossed genuine tensor modes give a positive cumulative mixed focusing response
+
+Use the resolved fixed-amplitude crossed-wave ordinary initial geometry in canonical-dust-resolved-crossed-waves.md with Λ=0 if desired. In a fixed initial flat marked metric a₀² I, prescribe Θ=h(u,v)I+c[u A cos(kx)+v B cos(ky)] with A=diag(0,1,−1), B=diag(1,0,−1), c=k/(2a₀). Adjust h exactly as previously to maintain the SAME whole positive rest mass and initial physical volume for every launch, and choose the exact ordinary momentum-free constrained data. All graph initial Gauss equations have exact own-axis closure there; alternatively the general exact lift applies. Choose one fixed finite interval [0,T₂] and fixed T₁>0 less than T₂ on a regular ordinary expanding background. Use the same original unfiltered Gaussian analytic stability on this interval and choose small positive u,v fixed after the interval (the general wider-strip finite continuation in the resolved-wave proof applies).
+
+At u=v=0, L=Y=a_bg(t) and shear vanishes, so δ and its first parameter variations vanish identically over the interval. Equation (1) is already an exact nonlinear comparison; differentiating it twice in the two incoming amplitudes therefore gives the mixed focusing coefficient with NO derivatives of K multiplying a nonzero lower δ response. The real linear TT strain of each incoming wave is its actual ordinary Einstein mode f(t) at the fixed common k; normalize pure velocity as in the resolved-wave proof, f(0)=0, dot f(0) nonzero. In proper-time mixed shear variables
+    ∂_u σ|₀=(1/2)dot f A cos(kx),
+    ∂_v σ|₀=(1/2)dot f B cos(ky).
+Their local tensor contraction is NOT zero: tr(A B)=1. The source coefficient is therefore
+    ∂_u∂_v σ²|₀=(1/2) dot f² cos(kx)cos(ky).
+Although the global first Fourier averages of the two distinct modes cancel, this physical local shear energy has a nonzero mixed spatial harmonic. For the exact comparison δ take scalar Fourier readout
+    Z(t;u,v)=4∫ cos(kx)cos(ky) δ(t,x;u,v) dμ_material
+using the normalized material torus measure, so the coefficient of this product is normalized to one. No tensor field is inserted into the comparison Y's ODE; Y is independently inferred from its local positive m and θ at the actual launch on each profile. This removes differences in the initial dust density due to the scalar constraint.
+
+At u=v=0 the mixed coefficient is exactly
+    ∂_u∂_v Z(t;0,0)
+      =(1/6)∫₀ᵗ G_(K₀)(t,s) a_bg(s) dot f(s)² ds,
+    K₀=Λ/3+g m_bg/[3 a_bg³].
+It is POSITIVE for every t>0 (including after changes of sign of the oscillatory instantaneous tensor velocity). Its derivative is nonnegative, since G'_K≥1 for t>s; it is strictly increasing once the initial nonzero pure-velocity seed has contributed. Thus it has a positive minimum on every compact [T₁,T₂] above. Unlike a signed instantaneous interference source, this cumulative shear response cannot be made zero just by choosing a later time when the original waves have different phase from the launch.
+
+In the exact nonlinear continuum, the single-wave initial data and evolution are invariant under translations in the other wave's direction, as is the matched local comparison construction. Thus Z(u,0)=Z(0,v)=0 for ALL small amplitudes and times in the interval. Smooth analytic dependence and two integrations in the parameters now yield
+    Z(t;u,v)=u v [ ∂_u∂_v Z(t;0,0) + o(1) ]
+uniformly on [T₁,T₂]. Choose nonzero positive amplitudes small enough ONCE for this prescribed finite interval so the actual response has at least half the strict positive minimum of the mixed coefficient times uv. The proper-time interval need not shrink as amplitudes or regulator change. This is a FINITE-amplitude cumulative geometry comparison measured after true time propagation. It is also distinct from the emitted TT sum-wave curvature itself: this is a material scalar ruler focusing effect due to the contraction of the two initially orthogonal traveling directions. No assertion of uniform control for a caustic endpoint, permanently arbitrary wave amplitudes or the full Brown graph follows.
+
+## Original finite-time graph-to-continuum and true quantum geometric readout
+
+Use the actual graph classical initial data and its true unfiltered positive Gaussian trajectory from the resolved-wave proof. In its regular analytic comparison interval all normalized AL-volume principal values per μ³, regular initial expansion and original scalar positive mass densities converge uniformly to their corresponding physical continuum values, including the local initial m. The original graph h_v may redistribute mass at finite μ, so do NOT posit its separate exact conservation on every graph cell. For this diagnostic take the actual launch mass measurement (or positive heat-effect local mass share calibrated to total H) as the input to the scalar comparison ODE Y_μ, and the L_μ launch/expansion as its initial geometry. During the free original graph evolution read its actual AL-volume ruler L_μ(t) and form Y_μ(t)−L_μ(t) by this prescribed postprocessing. The matched ODE depends continuously on those three initial local numbers on the fixed positive compact interval. Thus resolving μ gives uniform convergence of this diagnostic over the fixed physical spatial domain and that entire finite time interval. Fixed smooth mode averaging retrieves the continuum Z, which has the strict cumulative positive uv-margin just established.
+
+On each finite graph prepare a true Gauss semiclassical packet peaked at the SAME matched positive-density launch. For the initial density readout use the genuine bounded local-mass effect or a regular chart of the original local scalar, and metric/expansion from the actual flux/connection and normalized AL-volume meters. The finite time ruler reading uses the actual physical positive HLL unitary, not the comparison ODE as its generator. Gauged regular packet concentration at this single orbit and a common sufficiently small h_μ across the finite probes and the whole chosen interval resolve the diagnostic to below half its positive margin. The data may be acquired on identical preparations or in one continuously evolved graph run with the previously proved unconditional vanishing-disturbance soft history instrument, since all the compared input/late-time accuracies are finitely specified on each mesh. The classical initial comparison can then be computed from those actual input measurements; it is not used to retune the physical graph after launch. Because the incoming fixed amplitudes, duration and total mass/volume are physical constants independent of mesh and h, no subtle division by an unresolved fluctuation or vanishing output signal is needed. This is a genuine controlled finite-time semiclassical nonlinear backreaction measurement, not an all-state operator identity at fixed Planck scale.
+
+**Check boundary:** stock Lean verifies Raychaudhuri-to-volume scale contraction, positive force-difference factorization, density order algebra, exact crossed local shear contraction, finite retarded constant budget and real Fourier normalization. The positivity of the retarded ODE kernel, full matter constraints, nonlinear genuine continuum evolution, unfiltered original graph stability and physical quantum comparison readout are separate analytic arguments above.

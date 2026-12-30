@@ -1,0 +1,38 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# An unforced, local, fixed-ħ gravitational interaction: two individually stationary Wilson loops become entangled
+
+Consider the two fundamental plaquette loops meeting at the unique four-valent site c of canonical-dust-local-clock-molecule.md. Each Wilson loop, including an arbitrary superposition with the vacuum, is an exact zero mode of the original HLL scalar and vector words when prepared on its own. If the two loops are spatially disjoint the entire pair of qubits remains stationary. If they share c in the specified transverse configuration, their product is active only at c. Starting from an unentangled pair of these Wilson qubits and running **only the original free physical Hamiltonian for one nonzero proper time** produces a pair with negative partial transpose. The result survives tracing out all other links and uses no postselection, pulse, spin cutoff or large-spin limit.
+
+## Why a planar star is exactly stationary in this Hamiltonian
+
+Use [HLL Eqs. (32)–(36)](https://arxiv.org/html/2005.00883v3#S2.SS2) in the original rightmost ordering. Fix an old Peter–Weyl spin block on which both oriented links on one material axis d have zero spin at a site w. Write E_(i,s)=h_(i,s)[h_(i,s)^−1,V_w], with the fundamental auxiliary still present before the final trace. The old AL generator Q is zero on this whole block (not merely zero in expectation). If i≠d, the conjugated Q also contains the entirely missing d factor and is zero. If i=d, unitary holonomy conjugation shifts the old flux by the one auxiliary spin t. On the old spin block tensored with that auxiliary, the two shifted Q's are ±T, with T the same oriented t-contraction with the centered fluxes in the other two axes. The other old magnetic/spin indices are kept, so T need not vanish. The old block is reducing for these shifted generators, as they involve only invariant Lie derivatives at w and the auxiliary spin and preserve the old edge Casimirs. The **functional calculus** gives the same true volume for the two signs since (−T)²=T². Thus (E_(i,+)−E_(i,−))ψ=0 for every i. This argument does not discard an intermediate non-Gauss auxiliary state, and does not assume the individual E_(d,s)ψ vanish.
+
+In each genuine Euclidean scalar and vector word the plaquette prefactor depends on the first two signs but not the last; the antisymmetrized last gesture is the coframe difference just analyzed. The SAME is true of the full nested Lorentz word: its two K commutators appear to the left of the rightmost coframe. Hence on this block C₀,w, C_a,w and C_L,w all annihilate the state. Since V_w=0 the cosmological term does too. This yields exact joint annihilation, as well as h_w=0 on these states for both original dust clocks.
+
+It suffices for some complete axis to be absent at each occupied site; the chosen missing axis can change from site to site. In particular take any gauge-invariant square-integrable spin network using only horizontal x,y links on arbitrary z layers. Its finite Peter–Weyl components are killed at every site; the closed positive clocks and their form sum annihilate the entire closed subspace. It is infinite dimensional already at a fixed graph (arbitrary characters on one loop). These genuine normalizable joint zero states can carry nonzero area, but their AL volume is zero. They are in the specified discretized HLL sector, not claimed to give all vacuum Dirac states of continuum LQG.
+
+For the two-square molecule all its six bivalent sites have a missing axis. Thus, sharpening the safe previous seven-term bound, Hχ=h_cχ EXACTLY on the prepared state. At c the earlier true exterior-plaquette calculation proves positive spectral weight of Gaussian h_c at ANY β>0 and real Λ, and a positive Brown clock weight where its signed-radicand witness holds. This yields the same uniform positive first-moment bound m and finite second-moment ceiling S of the preceding note (possibly improved by dropping the six identically zero terms). No invariance of the active subspace under later evolution is assumed.
+
+## Exact two-body contact under the original clock
+
+Let A be the (+x,+y) loop and B the (−x,+z) loop, sharing a vertex but *no edges*. On each set of four links use the two normalized real gauge-invariant functions 0_i=1 and 1_i=tr Hol(loop_i). Their gauge transformations at the shared vertex each close within its own character, so tensor-product logical preparations, rotations, and gauge-invariant logical measurements are well defined. The ambient kinematic link factors give an operational bipartition of the two loop algebras. Other links start in their vacuum.
+
+The four logical words with the external vacuum form an orthonormal code. The absent-axis identity gives H|00⟩=H|10⟩=H|01⟩=0 for all couplings. But |11⟩=χ is the previously constructed positive-energy state at the one contact. Write z(t)=⟨χ,exp(−itH/ħ)χ⟩. From an initially factorized |+⟩_A |+⟩_B, the exact output is
+
+    (|00⟩+|10⟩+|01⟩+exp(−itH/ħ)χ)/2.
+
+Projecting both loops to the two-qubit code and the spectator links to vacuum would give (|00⟩+|10⟩+|01⟩+z|11⟩)/sqrt(3+|z|²) with probability (3+|z|²)/4≥3/4. But **no such postselection is needed** for the entanglement assertion.
+
+Use the fixed normalized vector w=(|+−⟩+i|−+⟩)/sqrt(2) in the real Hadamard bases of the two Wilson qubits, and the witness J=(|w⟩⟨w|)^(T_B) extended by zero outside this code on the two loops and by identity on all other links. It is gauge invariant, has norm 1/2, and is nonnegative in expectation on every separable state of these two loop link sets. Trace all spectator links. In the local projected density matrix the vacuum-spectator part in the code is exactly the unnormalized vector with coefficient matrix (1,1;1,z)/2. Orthogonality to all three stationary logical words and the definition of z guarantee that no leftover code×vacuum cross term exists. The remaining contribution is positive with trace at most (1−|z|²)/4, including completely arbitrary entanglement of the leakage with spectator links. Its contribution to the witness is at most (1−|z|²)/8. The explicit pure part gives
+
+    Tr[J ρ_AB(t)] ≤ (|z−1|²+4 Im z)/16 +(1−|z|²)/8.
+
+The checked 2×2 complex calculation keeps the imaginary sign appropriate to forward positive energy. For u=t/ħ≥0, positivity and bounded second moment imply 4 Im z≤−4mu+2Su². Also |z−1|²+(1−|z|²)=2(1−Re z)≤Su². The two leakage costs share the latter SAME cosine bound. Combining these inequalities gives
+
+    Tr[J ρ_AB(t)] ≤ (Su²−mu)/4.
+    t=ħ m/(2S)  ==>  Tr[J ρ_AB(t)] ≤ −m²/(16S)<0.
+
+So even after tracing out the full environment the two original geometric Wilson subsystems become NPT-entangled at a graph-size-independent finite proper time, with a uniform, bounded, two-loop witness. No mediated feed-forward or logical entangling operation is applied after preparation. Initially the only volume eigenvalues are 0 and the genuine one-center v_*. Every finite spin in the input is 0 or 1/2. Translating loop B so it is disjoint from A restores a missing axis at every site for every one of the four code words, so the same initial two logical qubits placed apart remain stationary under this bare clock. This is a selected original graph contact interaction, not a derived continuum force, propagation speed, or complete Einstein evolution.
+
+The Lean leaf verifies the local even-root selection identity and the exact Gaussian-rational fixed-witness algebra and spectral error budget. The identification of original operator words, physical code and partial trace is the analytic proof above.

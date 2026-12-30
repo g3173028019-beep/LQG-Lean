@@ -1,0 +1,30 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Genuine exterior color-interference witness for two different reachable regular macro metrics sharing an exact quantized 4D length support
+
+Unequal-uniform-star-strip.md established exact integer radial length fillings between regular macro caps of distinct b0,b1, with the physical common link lengths identical. On a positive fraction of the exact radial grid, BOTH actual true exterior rays are reached from the same bivalent comparator by the original unmarked full T_h, each with overlap >=mu_J=c J^-90 exp(-CJ). This does not prove their direct transition coefficient. Instead we now obtain a true coherent exterior test detecting their relative-phase contribution in the ONE full original outgoing vector. A diagonal mixture of those actual physical color blocks cannot reproduce that test. The two caps can thus occur coherently in the same exterior quantum state while sharing an exact integer Lorentzian length support. This complements, rather than substitutes for, the still-open original direct equal/unequal macro-to-macro amplitude.
+
+For each close but distinct integer pair b0,b1 in the physical support boxes, keep the >=cJ² good exact integral radial configurations of the common link parameter s. Pack their distinct normalized s/J values at separation M/sqrt(J). The actual moderate thin-strip grid count of unequal-uniform-star-strip.md is <=C(J² delta+J), and each packing interval covers <=C_M J^(3/2) good assignments. Thus there are N>=c_M sqrt(J) packed pairs of regular caps. For each endpoint j=0,1 its dimensionless axis L_j/sqrt(J) is a smooth strictly monotone function of s/J with derivative bounded above and bounded away from zero in this compact regular patch. The physical compact LS Gram Gaussian bound previously proved for the uniform regular cap therefore gives, in BOTH endpoint colors,
+
+    |<v_(j,k),v_(j,l)>| <= C exp(-c J |s_k/J-s_l/J|²).
+
+The mirror kets v_(j,k) are genuinely normalized full regular cap states. Their within-color Gram eigenvalues are between 1/2 and 3/2 for a sufficiently large fixed M, and the two different integer b color blocks are exactly orthogonal. Use the actual known integer mirror rephasing of the full transfer (or absorb its scalar phase into the exterior test vectors), so the two observed coefficients alpha_(j,k)=<v_(j,k),T_h u_biv> are real nonnegative and each >=mu_J from the actual complete crossing-vector noncancellation. This is a test on the original full ordinary outgoing ket in the original Hilbert space, not an identification of the two different shared-label blocks as one density algebra.
+
+Define the two unit exterior tests q_k^±=(v_(0,k)±v_(1,k))/sqrt(2). The positive effects E_±=(2/3) sum_k |q_k^±><q_k^±| form legitimate jointly measurable outcomes together with I-E_+-E_-. Indeed their sum is (2/3) sum_(j,k) |v_(j,k)><v_(j,k)|; the disjoint color syntheses have Gram upper 3/2, so this sum is <=I. This also checks the effects' common normalization with no posterior renormalization of the two color families. It is immaterial that the two q families are not themselves exactly mutually orthogonal across different k. The effect construction is an ordinary external POVM and requires no operation at any intermediate transfer depth.
+
+On the genuine normalized original outgoing vector psi=T_h u_biv/||T_h u_biv||, the outcome imbalance is exactly
+
+    <psi,(E_+-E_-)psi>
+       = (4/3) sum_k Re(conjugate(alpha_(0,k))*alpha_(1,k)) /
+                         ||T_h u_biv||²
+       >= (4/3) N mu_J² /rho_h² >0,
+
+where rho_h is the true full norm, not the norm of a color-restricted transfer. In contrast a density operator which is block diagonal in these two physical color blocks gives exactly zero imbalance, because E_+-E_- has only the off-diagonal inter-color matrix elements. Thus this is an actual coherent amplitude readout between differing regular macro area data, not just simultaneous nonzero color probabilities. Operationally the exterior observable tests the phase-adjusted sum versus difference of two exact physical metric cap rays sharing a true Lorentzian piecewise-length support with unequal integer cap areas. It does not prove that either physical cap by itself evolves directly into the other in one band.
+
+One may choose Theta(J) disjoint pairs of b values in two small separated subintervals of the original positive macro b box, with their fixed sufficiently small difference as in the unequal geometry proof. All physical color blocks used for different pairs are mutually orthogonal. The same compact uniform bounds apply and the combined POVM still satisfies its positive complement by direct-sum Bessel bounds. With >=c J^(3/2) paired external tests its genuine outcome imbalance is at least
+
+    c J^(-357/2) exp(-C J)/rho_h².
+
+No principal occupation or order-one weight is inferred; the lower can be exponentially small. A relative phase convention on the original physical ket is included in the definition of the measured coherent sums and differences. A block-diagonal mixture here means a mixture of the EXTERIOR outgoing physical vector-state density, not the eigenoperator of the distinct reflected Hilbert-Schmidt transfer construction. No such off-diagonal HS block across different shared labels was assumed. This precisely distinguishes the direct common-support length geometry, the genuine one-band generated exterior coherences, and the still unresolved two-endpoint unmeasured propagation coefficient.
+
+Verification: UnequalMetricCoherence.lean checks the normalized two-outcome complex interference/complementarity and the aligned positive lower, plus the aggregate exponent. The true Gram packing with exactly integral Lorentzian support draws on the established unequal-strip grid/count and actual compact coherent Gram estimates above. Stock direct check pending under read-only. No full build or further local noncompact calculation.

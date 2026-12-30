@@ -1,0 +1,29 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# The null sky of the first exact positive-dust clock failure: generic incidence vs the grazing circle
+
+Same isolated matched axial Szekeres first shell crossing as canonical-dust-szekeres-eulerian-null-ruler.md. The two axial rays were not representative of the limiting *tangent circle*. For every direction on the local dust-frame sky there is an actual incident ray ending at the event. Nonzero normal incidence gives a once-integrable divergent screen, but exactly grazing incidence produces one logarithmically divergent optical velocity and one finite one, with bounded frequency in *both* cases. This compares geodesics in the same smooth exact solution on their regular sides, not arbitrarily continued rays in a Hölder metric.
+
+**Exact ray equations.** Work in the reflection-invariant meridian determined by the limiting direction, with a signed dipole angle θ, radial unit n, meridian tangent e=∂θn, ℰ'/ℰ=h(r)cosθ. D=R'−Rh cosθ is the true positive radial length; let D_t mean the partial material time derivative, H=R_t/R and M/R³=m. For a future null tangent use t as parameter, relative direction l=μ n+ν e, μ=cosχ, ν=sinχ, positive dust-frame energy E=dt/dλ. On e=0 flat Eulerian slices v_{,i} has principal rates S=D_t/D along n and H along both tangents (differentiate the exact embedding at fixed material labels). The exact PG Hamilton equation for l is −(S−H)μ(n−μ l); the material radial dependence of the pole frame adds θ_r|labels=−h sinθ. Hence
+  rdot=μ/D,   θdot=ν/R−h sinθ μ/D,   (log E)dot=−H−(S−H)μ²,
+  μdot=(H−S)μ(1−μ²)+(1−μ²)/R−h sinθ μν/D.
+Time and radius are *not* interchangeable at grazing incidence.
+
+**Nonzero normal incidence, all angles.** If the prescribed terminal μ*≠0, take r as independent variable. At the endpoint all four equations are regular smooth ODEs, including at μ*=±1 when written using χ:
+  t'=D/cosχ,    θ'=D tanχ/R−h sinθ,
+  χ'=(D_t−HD)sinχ−D tanχ/R+h sinθ,
+  (log E)'=−HD/cosχ−(D_t−HD)cosχ.
+Thus data t=T,θ=0,χ=χ*,E=E*>0 give a unique local meridional ray on its pre-crossing side. With ρ=r−r0 and the actual a,b>0 coefficients of D=a(T−t)+bρ²+O(θ²+(T−t)²+|ρ|³+(T−t)|ρ|), we obtain
+  t−T=bρ³/(3μ*)+O(ρ⁴),  θ=b tanχ* ρ³/(3R*)+O(ρ⁴),
+  χ−χ*=−a sinχ* ρ+O(ρ²),     log(E/E*)=a μ* ρ+O(ρ²).
+In particular D~dθ τ^(2/3) with τ=T−t and dθ=(9b μ*²)^(1/3). The frequency limit is finite and λ*−λ~τ/E*. Uniformity is *not* asserted as μ*→0.
+
+**The grazing circle exists, rather than being imposed as a matching condition.** Orient each meridian so the prescribed tangent has ν*=1. Use ρ=τ V, θ=τ W, μ=τ U. At the actual first point D/τ=a+O(τ) smoothly for bounded (V,W,U); D_t=−a+O(τ) since the linear spatial gradient of D vanishes. In the scaled equations τ d(V,W,U)/dτ=F, at τ=0 the right side is
+  (−V−U/a, −W−1/R*, −2U−1/R*).
+Its unique zero is (1/(2aR*), −1/R*, −1/(2R*)); the derivative matrix has eigenvalues −1,−1,−2 and is diagonalizable. This is a regular-singular terminal-value construction: subtract the zero, use x(τ)=∫₀^τ (τ/s)^A [O(s)+O(s|x|)+O(|x|²)] ds/s; the propagator norm is ≤C s/τ. On a bounded ball in sup|x(τ)|/τ the map is a contraction for small τ after choosing the radius to absorb the source. Thus V,W,U equal their displayed values plus O(τ) on a genuine ray, with the regular metric for τ>0. Moreover any meridional arrival with μ→0 and ν→1 lies in this bounded class: write μdot=Lμ+B, B=(1−μ²)/R, L=[(HD−D_t)(1−μ²)−h sinθ ν]/D>0 near the endpoint. A backwards integrating factor gives −Cτ≤μ≤0. Since D≥cτ it follows from the first two equations that ρ,θ=O(τ); the scaled stable integral equation then forces their displayed limits and O(τ) errors. Rotation supplies the full tangent circle. No assumption about a post-crossing Einstein extension appears. On such a ray D=aτ+O(τ²); (log E)dot=−H*+O(τ). Thus E/E*=1+H*τ+O(τ²), rather than the fractional-power redshift of the oblique rays.
+
+**A polarization-selective null singularity.** For dust the Ricci focusing term is K=4πρ_d; the electric Weyl eigenvalues are (−2ℰ,ℰ,ℰ), ℰ=m−K/3, with zero magnetic part. Project the exact Weyl tensor onto the in-plane and out-of-plane null screen. The two affine focusing coefficients divided by E² are precisely
+  F∥/E²=K(2−μ²)−3m(1−μ²),      F⊥/E²=K μ²+3m(1−μ²).
+Their sum is 8πρ_d, as required; axial incidence is isotropic. Reflection fixes the odd unit screen normal to the meridian, so it is parallel; the even screen line has no rotation into it. For μ*≠0 both coefficients diverge as τ^(−2/3) but are once-integrable, and finite nonzero beams can have finite endpoint velocity in both components. For the grazing ray let N*=2(M'−3Mh)/R*²>0, evaluated at the event. Now F∥~E*² N*/(aτ), whereas **F⊥→3E*² M(r0)/R*³**: the leading Ricci divergence is canceled only in the out-of-plane polarization by the true Weyl term. In affine distance s=λ*−λ, F∥=C/s+O(1), C=E*N*/a; the O(1) follows from the smooth scaled-ray expansion. Volterra integration (or the two endpoint indicial solutions) gives a beam with J∥=J₀[1+C s log(1/s)]+O(s), dJ∥/dλ=−C J₀ log(1/s)+O(1) for J₀≠0. Its orthogonal component and derivative can both be finite and nonzero. Frequency stays finite: divergent optical convergence is not an infinite-redshift statement. End results specify the cone of constructed finite-energy terminal directions; they are not a classification of arbitrary causal extensions or dust clocks in LQG.
+
+Source for the exact Szekeres fields: [Sussman–Bolejko](https://arxiv.org/abs/1109.1178). The two signed ODE cancellations and Weyl/Ricci polarization algebra were independently replayed symbolically. The Lean file contains finite cleared identities and exact grazing leading coefficients; meridional/Fuchsian existence and optical asymptotics remain analytic.

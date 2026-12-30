@@ -1,0 +1,35 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# From a kinematical circle to a genuine area-clock Dirac observable, with an endpoint test
+
+The previous [true Kasner circle](ks-kasner-analytic-circle-wilson-and-hh-missing-term.md) and [two-pulse spectral obstruction](ks-true-circle-forces-regular-beta-spectrum.md) concerned kinematical matching on a whole vacuum line. A nonstatic locally rotationally symmetric vacuum has a simple enough *actual gravitational Hamiltonian constraint* to solve and group average. On this reduced physical space a closed, unoriented Wilson circle has a bounded Dirac quantization, while its putative signed background momentum has **no self-adjoint extension on a single positive-length half-line**. The closed circle is also a concrete relational measurement of which allowed endpoint quantization of its square was used. This is a vacuum minisuperspace sector, not a solution of the inhomogeneous KS constraints.
+
+## True clock and physical Hilbert space
+
+Use a unit coordinate-volumed, marked rectangular T³ with transverse scale b=e^α in x,y, longitudinal scale c=e^ζ>0, zero shift. The four-dimensional ADM action gives
+  L=−V(α̇²+2α̇ζ̇)/(κN),   V=b²c,
+  π_α=−2V(α̇+ζ̇)/(κN),     π_ζ=−2Vα̇/(κN),
+  H[N]=κN π_ζ(π_ζ−2π_α)/(4V).
+On the nonstatic transverse-clock branch π_ζ≠0 impose the equivalent constraint C=π_α−π_ζ/2=0; the other branch π_ζ=0 is deliberately not included. Every such classical point has the (2/3,2/3,−1/3) vacuum Kasner development with appropriate origins and scale moduli. The clock T=α is monotone, and Q=ζ+α/2, P=π_ζ are its Dirac constants: the pulled-back Liouville form is P dQ exactly. Time reversal is not imposed; both signs of P are retained. Quantize this branch in its specified de-densitized order. In the Schrödinger kinematical chart (T,Q), C=−iℏ∂_T. Haar averaging its genuine translations maps a compact test f(T,Q) to ∫f(T,Q)dT and gives physical L²(ℝ,dQ), up to the conventional common normalization. There is no added atom at P=0. This is a direct vacuum constraint reduction, not an assumption of an external matter clock or group averaging of the *unrescaled* quadratic constraint.
+
+At a chosen transverse area clock T the ordinary connection on x,y is
+  A_x^1=A_y^2=γ b α̇/N=−(γκ/2)e^(−T/2)e^(−Q)P .
+An intrinsic small circle of fiducial radius R in the marked, intrinsically flat homogeneous transverse torus has proper radius bR; its position and frame angle do not affect its trace by the homogeneous isotropy. Its normalized trace is read at that *area*, not at a chosen coordinate proper time. Put x=e^Q>0 and p=P/e^Q, so P dQ=p dx. Defining d_T=γκ R e^(−T/2)/2, the exact relational observable is **W_T=−cos(π√(1+d_T² p²))**. In particular its only time dependence is determined by the constrained vacuum evolution; it Poisson-commutes with C. The genuine physical spatial volume at this clock is V_T=e^{3T/2}x and is a second, independent observable.
+
+## Why a circle can be quantified although the signed generator cannot
+
+On the compact test core in L²(dQ), symmetric quantization of e⁻ᑫP is −iℏ e⁻ᑫ(∂_Q−1/2). The unitary map ψ(Q)↦x⁻¹/²ψ(log x) sends it to −iℏ∂_x on L²(0,∞;dx). Solving the two elementary deficiency equations gives indices (1,0): one exponentially decreasing solution, no increasing square-integrable one. Hence **no** self-adjoint extension of this signed generator exists on the single positive orientation component. Its classical translation flow also exits x>0 in finite parameter. This excludes a complete strongly continuous signed translation group with that action on the compact test core, not all affine quantizations or a doubled oriented-triad construction. One cannot simply carry every kinematical signed β pulse into this physical branch.
+
+The unoriented Wilson only needs p². The nonnegative Dirichlet and Neumann self-adjoint realizations K_D,K_N of −∂_x² separately give bona fide bounded self-adjoint physical readouts
+  W_T^{D/N}=−cos(π√(1+ℓ_T² K_{D/N})),    ℓ_T=ℏ d_T .
+The even β cosine cos(πℓ_T√K) is equally valid. Their physical spectral parameter k≥0 is absolutely continuous by ordinary half-line sine/cosine transforms. The previous low-curvature separation can thus be formulated entirely with even, self-adjoint relational observables. Two incommensurate polymer **cosines** have joint density given by the product of arcsine laws (pushforward of independent two-torus Haar), whereas the relational cosine pair for regular k in a bounded interval lies on a smooth curve of two-dimensional measure zero. No nonexistent signed physical generator is used in this comparison. This is not a claim that the unreduced KS construction must choose this positive-branch inner product.
+
+## An exact domain-sensitive physical measurement window
+
+At fixed T these two Wilson quantizations are minus the Klein–Gordon cosine propagator at time π, mass one and speed ℓ_T, with respectively odd and even reflection at x=0. Let K(t,z) be its full-line kernel *before* the Wilson minus sign. Neumann minus Dirichlet Wilson kernels are −2K(π,x+y). Finite propagation therefore gives exactly equal Wilson expectations on any packet supported on x≥x₀ with **2x₀>πℓ_T**. This is an expectation equality, not an operator-norm equality on the whole Hilbert space. It is a statement about the physical longitudinal-volume modulus x and measured area time, not a coordinate-boundary switch in the four-dimensional spacetime.
+
+The difference can be measured. Inside |z|<ℓ_T t, the full-line kernel is
+  K(t,z)=−[t/(2ℓ_T)] J₁(√(t²−z²/ℓ_T²))/√(t²−z²/ℓ_T²)
+in addition to the usual light-front delta at equality. This follows by differentiating the one-dimensional Klein–Gordon sine kernel J₀(√(t²−z²/ℓ_T²))/(2ℓ_T). Choose a nonnegative real smooth packet supported in a sufficiently small neighborhood of x=(ℓ_T/2)√(π²−1/4). There 0<√(π²−(x+y)²/ℓ_T²)<1 uniformly and the light-front delta never enters. The alternating power series gives J₁(r)>0 in this interval, so W_T^N−W_T^D has strictly positive expectation. Thus even with the same branch, same physical measure, same constraint and same classical Wilson symbol, the two endpoint prescriptions are operationally distinct and their distinction has an exact finite reach. A spectrum of numbers or a single semiclassical principal symbol would miss it.
+
+**Boundary.** Positive-root and Neumann/Dirichlet choices are explicit alternative relational quantizations, not uniqueness assertions for full LQG. The actual SU(2) circular holonomy is the one derived in KSCurvedKasner; KSRelationalCircle checks the true branch kinetic, Kasner and reduced symplectic-form identities. Group averaging, deficiency indices, functional calculus and the image-kernel comparison are analytical.

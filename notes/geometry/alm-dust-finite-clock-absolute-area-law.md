@@ -1,0 +1,48 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# True finite-clock joint area-displacement law and escape in absolute area, not just graph count
+
+The previous scaled-clock theorem controlled normalized metric stationarity and the probability of many special loops, but did not tell whether the actual unsuppressed area ever moves by many spectral spacings. On the same original common-QSD/Master pure integer-color states we now identify the complete limiting distribution of the four *absolute* area displacements at every fixed scaled dust time. In an iterated limit a typical star eventually leaves EVERY box of fixed microscopic area displacement even while its normalized face areas remain sharp. This separates physical, operational changes from mere growth of an auxiliary graph description.
+
+## 1. Four honest commuting face-area measurements
+
+Use the previously established full signed spin-two ALM dust dynamics and contact-word comparison in alm-dust-graph-word-spectrum-and-escape.md. Fix one nondegenerate oriented surrounding tetra star on a rigid fixed-integer-color graph; all four old spins j_i are of order k. The old state is the normalized coherent bare invariant intertwiner; choose the allowed product sector extension if other stars are evolving. At that star make four ordinary through-vertex cut area measurements, in units of the fixed AL area prefactor:
+  B_i = sqrt((J_i^total)^2) − sqrt(j_i(j_i+1)).
+These are true Casimir functions, commuting on *distinct tangent groups*, even when two groups contain opposite endpoints of the same loop: left and right regular endpoint generators commute. The second term is the actual old fixed-color eigenvalue. There is NO division by k. B_i preserves each loop graph and its underlying colors, whereas the actual quantum state at dust clock T=τ/sqrt(k) is moved by the full original ALM self-adjoint unitary, not by a word truncation.
+
+Consider a fixed actual old-original-wedge word w with d_i loop ends in group i. Its total J_i^total=J_i+S_i, S_i is the sum of the corresponding spin-two endpoint operators. The coupled spin differs from j_i by an integer in [−2d_i,2d_i] and ||S_i|| is bounded at fixed word depth. On that whole local fixed-spin word block,
+ B_i= (2 J_i·S_i+S_i²)/(sqrt((J_i+S_i)²)+sqrt(j_i(j_i+1)))
+     = (J_i/j_i)·S_i + O_w(1/j_i)
+in operator norm. The identity follows by factoring the difference of squares; the two operators in that denominator commute with the numerator, its spectral values are 2j_i+O_w(1), and the numerator norm is O_w(j_i). It does not require an invariant-sector inverse-volume estimate. In particular on a fixed-depth block B_i is uniformly bounded, and its eigenvalues approach integer spacings. We will use only bounded joint spectral tests on the full evolved state unless explicitly taking an ordered truncation.
+
+## 2. Conditional physical law on each word and the actual finite scaled time
+
+In the normalized genuine angular word preparation the limiting symbol at each special loop w=(i,j) is its actual spin-two Hamiltonian mode h^t proportional to Tr(D^(2)(α)J_t), t a unit vector in the direction f_i×f_j. Conditional on a common old gauge frame the individual independent loop variables carry the product of those normalized modes. This follows from the actual construction of the word embedding, including old momentum insertions; all fixed-degree reordering errors are O_w(1/k). In particular ordered moments of the gauge-invariant contractions (J_i/j_i)·S_i tend to those with the classical oriented unit directions n_i=f_i/|f_i|. This is a statement about gauge-invariant joint moments: one may integrate their common rotated classical frame, and the joint area contractions are unchanged. One is not asserting concentration of a particular Cartesian magnetic component in an invariant singlet. The uniform finite-word bounds above pass from polynomials to bounded continuous joint functions.
+
+In physical spin-two magnetic bases let |m;n_i> be the eigenvector of J_(n_i) with eigenvalue m. One loop at wedge (i,j) has a single JOINT mark of area displacements (m,−n) with probability
+   |<m;n_i | J_t | n;n_j>|² / Tr(J_t²),       m,n∈{−2,−1,0,1,2}.
+Spectator faces get zero. This is normalized by Tr(J_t²)=10. It follows by Peter–Weyl identifying the actual loop angular coefficient with the normalized Hilbert–Schmidt matrix J_t: the two endpoint generators act by left and negative right magnetic multiplication. Equivalently its joint characteristic is
+   G_ij(θ_i,θ_j) = Tr[J_t† exp(iθ_i J_(n_i)) J_t exp(−iθ_j J_(n_j))]/10 .
+Reversing the arbitrary common phase of the source mode does not change it. Within one loop the two increments need not be independent. Conditional on a fixed word, different loop marks are independent since their variables are independent Haar coordinates in that word and the leading magnetic symbols are fixed. Their increments add at each of the four tangent groups; the formula is unchanged by permitted reordering of disjoint contacts.
+
+Let p_w(τ)=|<w,exp(−iτ L/hbar)Ω>|² from the actual bounded leading contact generator (including its scalar shift, irrelevant to p). Different true contact-word graphs are orthogonal and the joint cut area measurement preserves each graph. For ANY fixed finite scaled τ, the limiting joint characteristic from the FULL genuine state is precisely
+  lim_(k→∞) ⟨ exp(iΣ_i θ_i B_i) ⟩_(exp(−iτ H_v/(hbar sqrt(k)))ψ_k)
+    = Σ_w p_w(τ) ∏_(letters r of w) G_r(θ_i,θ_j).                             (1)
+Indeed truncate the leading unitary using its finite-word polynomial approximation on the fixed τ interval; the error of applying the joint bounded area test is controlled in norm, irrespective of the true B_i's large-depth spectra. On that finite span only identical contact graphs contribute, and their preceding fixed-word laws apply. Then remove the polynomial truncation. This is convergence in law, inclusive of all finite-k graphs and their angular states. At finite time the mixture weights are actual coherent quantum walk probabilities, not assigned Poisson weights, nor probabilities for a classical Markov history.
+
+The marginal mark at either incident face is independent of which of its other faces was paired. Since n_i⊥t,
+   Pr(m)=<m;n_i|J_t²|m;n_i>/10=(6−m²)/20,
+i.e. (1/10,1/4,3/10,1/4,1/10). It has mean zero and variance 13/10. The two endpoints' covariance in a loop is −(4/5) n_i·n_j by the true spin-two trace in alm-dust-area-velocity-noise-field.md. Thus in the limiting conditional law
+  Var(B_i | w)=(13/10)d_i(w),
+  Cov(B_i,B_j | w)=−(4/5)(n_i·n_j) #(ij letters in w),   i≠j .
+The mean remains zero for every word. The limiting law at fixed τ has finite moments: since L is bounded and nearest-depth, the norm tail at depths ≥m is bounded by the exponential Taylor tail beginning at order m. These are moments of (1), or true bounded/truncated moments followed by removing the cutoff AFTER k→∞. They are not asserted to be directly untruncated finite-k moment limits.
+
+## 3. Genuine escape in absolute microscopic geometry
+
+For d independent marks of the above one-face law the maximum point probability is ≤C/sqrt(d) for d≥1. For completeness its characteristic is φ(s)=(1+5cos(s)+4cos²(s))/10. It has |φ|<1 for 0<|s|≤π (the support has positive mass at 0 and ±1), and φ(s)=1−(13/20)s²+O(s⁴). Fourier inversion on [−π,π] then proves the bound by a Gaussian integral near zero and an exponential remainder elsewhere. Since Σ_i d_i(w)=2|w|, some face has d_i≥|w|/2 for every word, without presuming which face or any asymptotic letter frequencies. Therefore the limiting conditional probability that all four |B_i|≤M is ≤C(2M+1)/sqrt(|w|) for any nonempty word and fixed integer M.
+
+The actual contact-spectrum argument in alm-dust-graph-word-spectrum-and-escape.md showed that p_w(τ) leaves each finite word-depth ball as τ→∞: the initial spectral law is absolutely continuous and finite-depth amplitudes decay. Splitting (1) into depths ≤D and >D, then sending τ and D to infinity, proves the operational statement
+  lim_(τ→∞) lim_(k→∞) Pr[ max_i |sqrt((J_i^total)^2)−sqrt(j_i(j_i+1))| ≤ M+1/2 ] = 0.      (2)
+The half-integer avoids boundary atoms in the genuine weak-limit step. Along a diagonal one can require (a) the actual dust time τ/sqrt(k)→0, (b) all normalized grouped metric readouts remain concentrated at their nondegenerate initial values, and (c) with probability tending to one at least one face changes by an arbitrarily large number of area-prefactor units. Choose each finite τ after increasing the desired fixed displacement box, then k sufficiently large for (1) and for the existing fixed-interval metric estimates. This does not identify a fixed face that must diverge, a signed macroscopic expansion, or a fixed-proper-time high-spin theorem. In contrast to the earlier graph-count escape, (2) is measured entirely in *ordinary AL areas*, not a special-loop counter.
+
+**Scope and verification.** Finite magnetic trace normalization, the exact five endpoint probabilities and variance, Fourier polynomial, count pigeonhole, and difference-of-squared Casimirs are certified by ALMDustFiniteClockAreaLaw.lean. The word embedding, bounded-test limit, Fourier estimate and original physical sector conclusions are analytic. The initial state here has fixed original colors; the separately phase-filtered Kasner witness is not substituted into this result.

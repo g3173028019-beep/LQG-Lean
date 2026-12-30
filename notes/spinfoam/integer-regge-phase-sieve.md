@@ -1,0 +1,76 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Simultaneous nonzero genuine local EPRL Regge vertices on an exact integer, unequal-cap Lorentzian strip
+
+Unequal-uniform-star-strip.md gave true nondegenerate Lorentzian length geometry on the original 24-cell strip with differing nearby-but-macroscopic regular cap colours b_0,b_1, all tetrahedra spacelike, and every exterior, equator and radial face area exactly integer. This note strengthens the local dynamical content at ordinary fixed real gamma!=0. We use the standard unfiltered Lorentzian Regge coherent vertex asymptotics already used in the project, and the exact two-dimensional radial grid, to avoid possible cancellation of the two local orientation saddles SIMULTANEOUSLY at all 24 genuinely different local cells. On a fixed compact interior patch, at least c J² true integral radial configurations have each of their 24 actual local Lorentzian EPRL vertices nonzero with a controlled J^-12 lower in standard raw coherent vertex normalization. Both endpoint regular metric kets can at the same time be chosen from the previously proved genuinely unmeasured full bivalent-to-cap amplitudes. It remains essential that integrating all shared face shapes and summing the internal spins are separate complete dynamical operations; the product lower below is a local coherent integrand lower, NOT an assumed lower on the full one-band quantum amplitude.
+
+## 1. A genuine nonconstant real middle-hinge boost angle in every cell
+
+Use the matched growing integer h with its fixed real normalized area ratios determined by the original tilted geometry, so a_e/J tend to the fixed actual ratios. Choose b_0,b_1 by rounding two fixed positive close normalized values in the interior macro interval, with a small nonzero difference, as in the previous exact support construction. We may choose the normalized perturbation and the local inverse-area patch smaller than before. At the equal-cap base b_1=b_0 the explicit Lorentzian simplex formulas from uniform-star-radial-holonomy.md give the real positive boost rapidity chi_(e,i) between the actual two spacelike side-facet rays in the normal plane to the middle radial triangle P-Q-i:
+
+    sinh chi_(e,i) =
+      [2a_e sqrt(S-h_e²) sqrt(u-S)] /
+      [(R²+u/4)(H²-S)].
+
+Here u=L², R²=4b²/u, h_e²=u X_e²/(X_e²+u/4), and the COMMON nonmatched cap edge altitude squared H²=u R²/(R²+u/4) satisfies h_e²<H²<u for every one of the true flags. On the actual common regular interval max_e h_e²<S<H² all these are real, finite and positive. At its upper end S approaches H², each of the real boost magnitudes tends to infinity, because 0<H²-h_e² and H²<u. Thus for every individual real cell this dihedral boost angle is a nonconstant analytic function of the true physical S parameter, even while u and all other cap/equator areas are fixed. This statement concerns the actual local boost between the normals to the two incident tetrahedral facets at this radial triangle, which is the same positive magnitude calculated by the real spacelike-ray Gram.
+
+Choose an interior S interval and a small actual compact patch of the equal-cap geometry where all these local derivatives with respect to S are nonzero (each derivative is real analytic and not identically zero, and there are finitely many cells). Their signed real oriented Lorentzian dihedral angles likewise vary, with signs fixed on such a strict geometric patch. For a sufficiently small fixed nonzero normalized b_1-b_0, perturb to the unequal-cap support. All true facet, volume, orientation and angle derivative margins hold continuously and the inverse radial-area map is nonsingular as established earlier. Thus for every one of the actual simplex geometries in this new support, its signed middle radial dihedral angle Theta_(e,i) is a nonconstant smooth real-analytic function of the local geometric coordinates. We only need this in an open region, not a global monotonic sign formula. All normalized spin rounding tends to the same chosen limiting geometry; margins on a sufficiently small compact patch persist for all large J.
+
+## 2. Phase derivatives in the genuine integer physical radial variables
+
+Let x=r_m and y=r_p be the actual physical integer radial spins in the local inverse-area disk. Other actual face spins are the fixed integer a_e,b_0,b_1. Use their normalized variables xbar=x/J and ybar=y/J. For the standard Lorentzian Regge boundary coherent vertex, the two genuine orientation-related critical points give at this regular nondegenerate geometry in the usual raw projected coherent normalization
+
+    A_(e,i)(J) = J^-12 [N_+(xbar,ybar) exp(iJ gamma I_(e,i))
+                       + N_-(xbar,ybar) exp(-iJ gamma I_(e,i))]
+                   + o(J^-12),
+
+up to the ordinary conventional wedge phases. Here I_(e,i) is the actual local Lorentzian Regge action in dimensionless spin-j area units, and N_± are the nonzero local stationary determinants with the ordinary measures. This is the standard UNFILTERED nondegenerate Lorentzian coherent Regge asymptotic input used also in global-regge-virtual-cutoff.md. We are using that standard theorem and its parameter-dependent uniform stationary-phase form on a compact regular patch, not asserting a new end-to-end Lean derivation of the infinite local integral. Indeed the two critical configurations, nondegenerate gauge-fixed Hessians and strict regularity persist smoothly on the patch, so its local asymptotic error is uniform there under that same ordinary unfiltered theorem; the conventional discrete orientation/thin-wedge signs are constant choices on the patch. The N_± can be made uniformly bounded above and below away from zero by choosing the compact patch inside this regular domain. The ordinary wedge terms linear in integer labels either give an irrelevant common phase or a fixed multiple-of-pi increment in the orientation relative phase; they do not change the argument below.
+
+The real Lorentzian Schlaefli identity for a genuine simplex gives sum_f area_f dTheta_f=0 under actual Minkowski length variation. All exterior and equator areas are fixed at their actual values when varying the radial-area coordinates. There is exactly one middle radial triangle in each flag, and two peripheral radial triangles. Therefore, differentiating the actual local action in normalized area coordinates,
+
+    partial I_(e,i) / partial xbar = Theta_(e,i),
+
+since ybar is held fixed. This does not require the local or glued Regge vacuum edge equations, only the standard flat-simplex Schlaefli identity and the nonsingular actual area chart. It is important that x is an actual physical independent integer area, not an arbitrarily varied one-edge length while the other defined areas would change.
+
+Choose a smooth local phase lift of the nonzero N_+/N_- quotient; it exists on a sufficiently small simply connected coordinate patch. The relative leading phase of the two terms is
+
+    Psi_(e,i)(x,y) = 2J gamma I_(e,i)(xbar,ybar)
+                  + arg(N_+/N_-) + fixed-linear-wedge-phase.
+
+For fixed integer h between 1 and M-1 (M will be a fixed block size), Taylor's theorem on the true smooth compact area patch yields
+
+    Psi_(e,i)(x+h,y)-Psi_(e,i)(x,y)
+        = h*(2 gamma Theta_(e,i)(xbar,ybar)+c_(e,i)) + O(M²/J),
+
+where c_(e,i) is any fixed wedge-convention increment just mentioned. The derivatives of the smooth determinant phase contribute O(M/J). All constants are uniform on the actual compact patch for the finite 24 cells. There is no approximate stationary assumption at a discrete radii configuration: both simplex geometry and radial spin-area data are exact before computing this smooth phase difference.
+
+## 3. A finite phase-sieve on the ACTUAL two-dimensional integer grid
+
+Take M=100 for definiteness. At the equal-cap analytic patch of section 1 each cell's signed middle radial angle is nonconstant, and gamma is fixed nonzero. Thus the functions h*(2gamma Theta_(e,i)+c_(e,i)), for 1<=h<M, cannot identically equal any constant 2pi k on an open set. Only finitely many k need be considered on any bounded interior compact chart. Their level sets have empty interior by ordinary real-analytic uniqueness. There is a common regular point avoiding ALL of these finite resonances for all 24 real flags. Choose a small compact normalized coordinate neighborhood of that point with distance from every such 2pi integer multiple at least a common eta>0. By continuity the same property holds for sufficiently small fixed nonzero normalized b_1-b_0 and then for all large J at the actual nearby rounded integer labels. This is why the construction is stated on a suitably chosen normalized patch; no irrationality hypothesis is imposed on every allowed shape. The exclusion is only about the local phase derivative, not the phase itself. Gamma=0 is NOT covered by this particular sieve because its Regge-phase derivative would vanish.
+
+Since the physical radial area map is a local diffeomorphism on this patch, its normalized image contains an ordinary open rectangle of positive fixed area. Restrict to a slightly smaller closed rectangle. It contains >=cJ² exact integer (x,y) pairs, and every pair corresponds to a fully exact integral length metric of the original 24-cell strip. For each fixed integer y row, partition its integer x values into disjoint consecutive blocks of M, ignoring at most O(M) incomplete endpoints. There are Theta(J) rows and Theta(J/M) blocks per row, so the discarded endpoint values cost only O(J) members.
+
+At each exact grid point and each cell, the leading sum has magnitude
+
+    |N_+ exp(i phase)+N_- exp(-i phase)|.
+
+If this is less than some sufficiently small fixed zeta>0, the relative phase is within O(zeta / min|N_±|) of pi modulo 2pi. Indeed the magnitudes of the leading terms must differ by at most zeta, and subtracting that difference gives |exp(i relative phase)+1|<=2zeta/min|N_±|, which directly bounds circular distance. Choose zeta so that two such near-destructive conditions would place the relative phase difference within eta/3 of zero modulo 2pi. But for any two distinct integer x in the same M-block their gap is a fixed integer h in [1,M-1]; the previous exact phase derivative expansion and chosen resonance margin give circular difference at least eta/2 for all sufficiently large J. Therefore AT MOST ONE x value per block can have leading magnitude <zeta for that particular actual cell.
+
+There are exactly 24 physical cells. Removing each cell's at-most-one destructive point from any block leaves at least M-24=76 out of its 100 true members. Retain all such simultaneous good points. It is a fixed positive fraction of the integer grid, thus still >=c'J² different actual longitudinal integer assignments. At EACH of these points and for ALL 24 ORIGINAL simplex vertices, their entire two-orientation leading term is bounded away from zero. By the uniform o(J^-12) residual their genuine unfiltered local amplitudes satisfy
+
+    |A_(e,i)| >= c J^-12
+
+in the aforementioned conventional raw coherent vertex normalization. If actual unit LS invariant tags are used instead, all true projected raw coherent factors are nonzero and of norm at most one, so dividing them to unit norm cannot reduce this absolute lower (use the corresponding fixed dimension conventions of the ordinary model; this is a bound in the standard vertex normalization, not a rescaled pressure). This avoids asserting a one-saddle sign or the absence of the other orientation term. It does not require the phases of different cells to be statistically independent.
+
+## 4. Simultaneous actual exterior quantum reach and what the local nonzero product means
+
+The original all-unmeasured bivalent-to-uniform-star reach at each of the two regular unequal cap colours follows from the actual positive shared-half coefficient and its true crossing tensors, subject only to their local cross-ratio polynomial zeros. The near-fibre convex lattice and moderate-strip counts of unequal-uniform-star-strip.md hold on this same compact exact integer grid. They also bound the number of points in ANY subset such as the just obtained simultaneous local vertex good set. Thus remove the J^-4 neighborhoods of all actual crossing polynomial roots for both endpoints at cost O(J^(5/3)) and apply the same negative-log average on the remaining subset, still of >=cJ² members. The moderate strip count gives a uniform logarithmic mean per root even with this restriction; the finite root and multiplicity sums cost O(J). Markov again retains a fixed positive fraction where BOTH true complete endpoint amplitudes satisfy
+
+    <z_0,T_h u_biv> >= c J^-90 exp(-CJ),
+    <z_1,T_h u_biv> >= c J^-90 exp(-CJ).
+
+Thus these are two genuinely reached ordinary regular exterior rays, of different physical macro area labels, on the same original 24-cell 4D Lorentzian exact integer length support, for which all 24 ACTUAL local coherent EPRL vertices are genuinely nonzero at the complete matched geometric side shapes. Because those side tetrahedra are spacelike and metrically matched, their ordinary closed invariant LS tags are admissible and can be paired by the genuine compact dual across each internal identity. Choosing each such coherent tag in the ordinary resolution of that identity, the product of local vertex amplitudes on these fixed coherent data has magnitude at least c J^-288 in the stated standard raw vertex normalization (24 factors). It is nonzero on a small open shape neighborhood at each such finite spin assignment by continuity. This is a true local quantum vertex support statement at an exact fully matched length configuration rather than only a geometric compatibility or isolated approximate local saddle assertion.
+
+In the ORIGINAL full transfer those side shape data are integrated in the coherent resolutions (equivalently all actual invariant tags summed), and the actual internal radial spins are also summed. The nonzero coherent product does not prove their full signed contraction nonzero, much less the full complete one-band coefficient between these two regular exterior metrics. No such claim is made. The particular Lorentzian support also retains the previously described nonstandard radial causal-sector count, and its vacuum length stationarity and any complete fixed-spin global stationary-phase comparison remain separate. This theorem is explicitly an analytic consequence of the standard single-vertex stationary-phase input in the already studied original model and the exact new integer-grid/phase sieve. It does not call that noncompact asymptotic itself a kernel-certified result.
+
+Verification: IntegerReggePhaseSieve.lean checks the finite 24-cell exclusion block arithmetic and local product-power ledger. The actual nonconstant hinge boost, real Schlaefli action derivative, finite-resonance avoidance, exact quantized area grid, stationary-phase comparison, and true exterior quantum reach argument appear above. Stock direct check pending in this read-only lane. No new numerical booster truncation, model replacement, whole build, or external paper-correction was used.

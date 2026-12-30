@@ -1,0 +1,25 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Continuum #120: a sharp probability law for the diagonal band of two physical virtual labels
+
+The RMS result in #119 does not alone rule out small-probability outliers carrying the width. For every Gauss state on the same anisotropic tetrahedral sector, we now obtain the **full limiting band probability, including a necessary and sufficient scale for any fixed retained fraction**. The distribution is generally not a single Gaussian. These are probabilities on a unitary EPRL transport at a specified boost, not promised error bars on a wholly contracted spin foam.
+
+**Precise limit.** Let the equal big input spins be J→∞ and the sum K of the other two be o(√J), as in the actual #112 Regge data. Apply the common boost of rapidity r>0, write s=sinh r, c=cosh r, λ=(1+γ²)s² and u(x)=sqrt[1+λ(1−x²)]. Define
+V(x)=λ(1−x²)(c²+γ²s² x²)/u(x)² .
+Then for X uniform on [−1,1] and an independent unit normal variable Z,
+(ℓ₁/J,(ℓ₁−ℓ₂)/√J) ⇒ (u(X),sqrt(V(X)) Z).
+In particular the band |ℓ₁−ℓ₂|≤t√J has limiting probability ∫₀¹ erf(t/sqrt(2V(x))) dx for t>0. The limit is strictly between zero and one at every finite t>0. Any o(√J) band has probability tending to zero, and a width ≫√J has probability tending to one. Both heavy labels separately vary on the much larger scale J. This is stronger than a second-moment upper bound.
+
+**True conditional fluctuation law from the original boost generators.** In #119 the pulled-back Lorentzian angular Casimir Q is five-diagonal in the fixed-m magnetic basis of the principal series, beginning at l=J. Take any sequence m=m_J with x_J=m/(J+1)→x. Subtract its exact conditional mean E Q at the bottom vector and divide by J^(3/2). On every fixed excitation p=l−J the diagonal and second-neighbor entries tend to zero (O(J)/J^(3/2)); the first-neighbor entry to p+1 tends to sqrt(p+1) ζ, where up to a basis convention
+ζ=sqrt[2(1+γ²)(1−x²)] (−γ x s²+i c s).
+Indeed b_(J+p+1)/√J→sqrt[(p+1)(1+γ²)(1−x²)/2], (B_(J+p)+B_(J+p+1))/J→2γx and (l+1)/J→1 in the exact tridiagonal K_z expressions. The limiting operator on initially finite excitations is ζ a†+conj(ζ)a in the oscillator number basis. For any fixed moment order only finitely many excitation levels are involved, so every bottom-vector moment converges to its oscillator counterpart. A phase rotation makes the latter |ζ|(a+a†), whose vacuum characteristic function is exp(−|ζ|²t²/2) by the canonical commutator, or whose even moments are (2p−1)!! |ζ|^(2p). Gaussian moment determinacy gives conditional convergence in distribution, including the zero-variance endpoint. No convergence of a whole unbounded operator in norm is used.
+
+By the Taylor estimate for ℓ=sqrt(Q+1/4)−1/2 in #119, conditional on m,
+(ℓ−J u(x_J))/√J ⇒ N(0, |ζ|²/(4u(x)²))=N(0,V(x)/2).
+This centering uses the *running* x_J: the result does not require m−Jx=o(√J). Convergence of characteristic functions is uniform relative to the continuous limiting characteristic function over the compact x_J range: failure of uniformity would provide a subsequence of m_J with a convergent x_J contradicting the just-proved sequential limit.
+
+**Restore the actual invariant two-leg marginal.** Separate axial magnetic numbers are conserved by both outgoing angular-type effects. After sampling the joint initial magnetic probabilities, the two conditional outcomes are independent; the initial state itself need not factorize. Each m_i is marginally uniform and |m₁+m₂|≤K. Therefore the two conditional centers differ by at most C K=o(√J); x₂ and −x₁ agree in the limit and V is even. Product conditional characteristic functions give the displayed joint mixture without assuming independence of the two magnetic labels. Finite-path moment bounds similarly give bounded higher scaled moments. The unconditional standardized kurtosis of the signed difference tends to 3∫V²/(∫V)²>3 because V is nonconstant; consequently a single Gaussian fitted only to its RMS is not the correct acceptance law.
+
+**Example and limits of use.** For the actual wave rapidity exp r=2, γ=4/3, V(0)=625/656, V(1)=0. Numerical one-dimensional integration gives retained probabilities 50%, 90%, 95% at half-widths 0.603670√J, 1.533671√J and 1.842031√J, respectively; standardized kurtosis ≈3.179689. These constants are reported as numerical evaluations, not exact kernel-certified quantiles. Combining this diagonal band with a one-leg marginal cutoff from #117 can save large parts of a virtual-label rectangle **for this measurement**. Correlations with other vertex amplitudes or conditioning on a small final intertwiner may change the required summation domain.
+
+Lean certifies the true oscillator path moments through order eight, normalization of the variance conversion, distinct transverse/axial limiting variances and fourth-cumulant mixing identity. The arbitrary-moment argument, joint limiting distribution and cutoff interpretation are analytic.

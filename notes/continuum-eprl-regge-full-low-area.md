@@ -1,0 +1,33 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# No exceptional area windows left below the critical scale, including all four actual recoupling thresholds
+
+Earlier fixed-x unmeasured formulas left out x=s_i because an individual edge could lose its two-light null-momentum gap and allow a large middle frame. In the real K5 vertex there are TWO different outer small spins. Selecting one good fiber for common-tip cancellation and using a projective matrix bound on the other node in the low chamber closes this gap uniformly. For the original four-cell Lorentzian ball the ordinary full-shape equivalent
+  Z_n(h)=phase_n C(0) n^(−71)log⁴n (2h+1) R(h/n) sqrt(pi n/Lambda) [1+o(1)]
+now holds on EVERY compact 0<a≤h/n≤b<infinity, with no excluded points or sublinear resonance windows. In particular lists of the four exceptional s_i in the earlier packets specify limitations of that then-available proof, not physical exceptions to this result.
+
+For EVERY fixed b>0 the ordinary complex sum and the sum of absolute amplitudes over all integer 0≤h≤b n have the same leading modulus
+  C(0) sqrt(pi/Lambda) n^(−137/2)log⁴n int_0^b 2x R(x) dx.
+This includes the physical spherical h=0 representation, small h, all four equal-area transitions and the geometric h~n/2. Combining with the critical-endpoint domination gives, for EACH fixed C>0,
+  sum_(0≤h≤C sqrt(T)) Z_n(h) ~ phase_n (A/10) n^(−137/2)log⁵n,
+  sum_(0≤h≤C sqrt(T)) |Z_n(h)| ~ (A/10) n^(−137/2)log⁵n.
+At gamma=4/3, A/10=0.0000357232815483558. Thus the sole remaining possible contributor to or cancellation of this leading zero-source coefficient is the genuinely supercritical intermediate h range (the ultra-hard tail through the exact maximum is already negligible). This is still NOT a value for the full unrestricted, zero-source foam.
+
+## In the low and opposite charts compactness needs no magnetic gap
+
+Resolve shared shapes in the exact opposite-heavy T frame, whose Gram correction is uniformly bounded for h≤b n. In the retained same-sign region min r≤(1/2+epsilon)log n, choose the SMALLER tip i. Both g_i and G_i=g_i^{-1}g_P have normalized off-diagonal size ≤CH, H=S/√T, in the established polar coordinates at the middle P. The true resolved heavy poles are exactly axial there. Multiplication gives
+  ||offdiag(g_P)||/||g_P|| ≤ C H ||g_i|| ||G_i||/||g_P||
+                               ≤ C H ||g_i|| ||g_i^{-1}|| ≤ C H exp(r_i).
+This bound is projective, and does NOT assume the middle matrix was bounded first. For the relevant small heavy shells it tends to zero as n^(−1+epsilon+delta) or faster. If g_P escaped its large left singular line would consequently be one of the z poles (take its rank-one projective limit or use the singular-vector gap), contradicting the one-ended B--P coherent equatorial outer face. That latter necessary condition is independent of the unknown inner magnetic end. Hence P=V and W both stay in fixed compacts uniformly for EVERY h in this chamber, including exact h=s.
+
+With opposite dominant tips the two dominant rows give BOTH projective off-diagonal entries ≤CH directly, even if those tips are arbitrarily large. For normalized X_i=g_i^{-1}/||g_i^{-1}||, the first dominant diagonal gives |(g_P)12|≤C[|(X_i g_P)12|+H||g_P||]≤CH||g_P||, and the other gives its 21 analogue. The same equatorial argument forces boundedness. After that, the old sharp separate strong/weak entry bounds and all angular volumes apply on both chambers. The coherent-to-magnetic azimuthal Gaussian bound was already uniform for all |m|≤s, endpoints included.
+
+## Only ONE good middle node is needed to remove the unrestricted upper common escape
+
+In cell i the two exterior limiting small spins are the ADJACENT s_i and s_(i+1); they are always unequal, with their minimal difference over the four cells >0 (s_i²=17/64,5/18,13/36,25/64). For every x=h/n choose P such that |s_P−x|≥half this minimal difference. This choice depends only on the fixed area labels and is uniform on bounded x. At this selected P the nonresonant one-ended/relative-hinge proof still forces its compactness on the upper common domain: if h<s_P the nonextreme exterior-s magnetic input excludes its projected right pole; if h>s_P the nonextreme hinge input does so via g_Q^{-1}g_P. If the other middle Q also escapes, its allowed left axis is on its own NONPARALLEL equatorial B--Q line, so the relative right-pole argument for P continues to apply. Q itself is never required to be compact on this upper domain. Its integration can be left unmodified up to the global polynomial-volume B log n tail, since it is held fixed as an arbitrary test on the complete P null fiber.
+
+The selected P has |s−h|≥c n and max(s,h)=O_b(n). The old two-light joint-plane Sylvester proof, normalized by n, works even if the smaller h stays fixed or zero: on fixed compact excitation shells the boost-to-next coefficient is O_q(sqrt(j+1)) and the diagonal error relative to gamma J is O_q(1) for any j≥0 (handle j=0 at l=0 by J=0). The lower total compact spin remains ≥c n−O(q), and the zero-magnetic/input tilt conditions are unchanged. The full genuine P-fiber therefore suppresses the whole upper common sector super-polynomially above (1/2+epsilon)log n. At h=0 the spherical compression r/sinh r still has an exponentially integrable K5 graph envelope using a slightly reduced edge exponent; it has not been replaced by a constant everywhere. Consequently no loss of shape bounds at the nonselected possibly resonant Q matters.
+
+On compact positive x ranges all lower-plateau Gaussian, trace-ideal and S-to-U window comparisons now apply without thresholds, uniformly by the fixed chosen gap. To reach the endpoint x=0 it is not necessary to replace the separate known soft/magnetic fixed-h formulas by the fixed-positive-x one. The preceding full matrix estimates give uniformly for 0≤h≤b n
+   |Z_n(h)| ≤ C_b n^(−71)(1+log n)^4 (2h+1) min(2h+1,√n).
+Indeed the trace ideal uses a magnetic Gaussian of squared norm O(min(2h+1,√n)), and the exact full internal dimension is at most 2h+1. Small h does not alter any physical external norm. Summing from zero through epsilon n gives at most O(epsilon²) in the fixed-b band units, uniformly as n→infinity. On [epsilon,b] use the now threshold-free complex equivalent and its h-independent outer phase, then send epsilon→0. This proves the ordinary low sum and, since it is one less logarithm, the stated complete result through C sqrt(T). The Lean checks are actual strict outer-area squares and elementary bounds. Noncompact suppression and limiting coherent sums are analytic.

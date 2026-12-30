@@ -1,0 +1,58 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Genuine material-momentum-resolved matter–geometry entropy from the original signed quantum source
+
+The preceding actual translation charge proof exhibits real quantum scalar-pair to tensor momentum exchange in exactly opposite material translation sectors. This has a further invariant physical consequence: the full actual evolved PURE state, when initialized in total zero character, has an exact block diagonal scalar reduced density whose Born translation-sector entropy lower bounds the true matter–geometry entanglement. The original full finite-clock semiclassical state expansion proves the leading small-h term of that measurable charge entropy is h C log(1/h) with C>0. This gives a genuine continuum-ordered entropy LOWER bound from one fixed resolved physical mixed scalar–tensor amplitude, without summing unfiltered ultraviolet branches or claiming the total entropy finite. It needs no spectator projection or external passive reference: this is entanglement within the actual gravity and scalar factorization of the original source.
+
+## 1. Exact block structure from the physical conserved total discrete charge
+
+Use the same original Han–Liu massless signed gravity and scalar Hilbert and symmetry-compatible self-adjoint extension as han-liu-actual-quantum-material-momentum-exchange.md. Let Π^G_g, Π^S_s be the exact physical finite translation character projectors on the genuine gravity and independent scalar factors. On a normalized pure initial state in combined zero total character, the ORIGINAL full U_H(t) preserves this total character. Hence the actual pure full state at every real material time has the exact finite orthogonal sum
+    Ψ(t)=Σ_s Ψ_s(t),       Ψ_s=(Π^G_{−s}⊗Π^S_s)Ψ,
+and p_s=||Ψ_s||², Σ_s p_s=1. Labels are modulo the true material graph translation group; no unwrapped high-frequency momentum conservation is assumed here. The original distinct gravity characters are orthogonal, so the partial trace over true gravity annihilates cross terms Ψ_s Ψ_r* for s≠r. Consequently the true scalar reduced state is block diagonal in its own actual character:
+    ρ_S=⊕_s p_s σ_s ,
+where σ_s is a normalized reduced density supported on Π^S_s when p_s>0. No flattening of hidden intra-sector gravitational entanglement is made. This relies on the exact tensor factorization of independent scalar versus gauge-invariant gravity (which the original source really has), not a local gravity factorization.
+
+The true von Neumann entropy of the reduced state satisfies
+    S(ρ_S)=H(p)+Σ_(s:p_s>0) p_s S(σ_s) ≥ H(p),
+    H(p)=−Σ_s p_s log p_s.
+This identity follows by spectrally decomposing each positive compact trace-one density block; its eigenvalues are p_s times those of σ_s, and all entropy terms are nonnegative. It remains true with extended value infinity if the actual reduced density has divergent entropy, so no hidden finite entropy assumption is needed. For a pure total state this is the actual scalar–gravity entanglement entropy. The classical H(p) is obtainable from the exact physical material translation measurements; it gives a lower bound, not an assertion that every entanglement degree is carried by momentum sectors. Likewise
+    Tr(ρ_S²)=Σ_s p_s² Tr(σ_s²) ≤ Σ_s p_s²,
+so the actual Rényi-2 entropy obeys S₂≥−log Σ p_s². This latter bound is finite and testable from just the bounded translation projectors even when full spectral entropy is not controlled. Distinct nonzero character probabilities force nonseparability of the original pure state. The material translations here are actual global physical symmetries, not a Gauss superselection identification; we do not assert a particular distillation protocol if additional local symmetry restrictions on allowed measurements were imposed.
+
+## 2. Exact finite graph small-h expansion of physical charge probabilities
+
+Take the genuine regular homogeneous expanding source center with zero independent scalar (and translation-invariant gravity and scalar tangent reference states), the normalized exact zero-charge localized initial product of the previous traveling-sector packet. Choose fixed finite graph, nonzero smooth resolved k,p and positive material time T in the previously established regular comparison interval. The true full signed-H moving-packet expansion already proved in han-liu-scalar-tensor-finite-clock-entanglement.md gives, in physical norm at fixed μ,
+    Ψ_h(T)=Ψ_{0,h}(T)+sqrt(h) Ψ_{1,h}(T)+O_μ,T(h).
+Here Ψ0 is the normalized true translated product quadratic tangent evolution; Ψ1 is the true first interaction correction, represented by the finite time integral of the transported original cubic principal and linear subprincipal polynomials. The actual finite graph tangent oscillator count is finite and the reference is the centered Gaussian. Hence after taking the moving quadratic frame, Ψ1 is a polynomial Schwartz envelope of degree at most three on the complete original mode set, not an unproved unfiltered infinite series. The equivariant regular Gauss chart, invariant localization cutoffs and physical factor normalizations of the previous momentum-sector packet identify its original traveling character components with the exact projections (or with errors smaller than any fixed power of h), including every fixed finite graph's mode labels. The background and scalar centers are translation invariant and its true gravitational and scalar quadratic tangent evolutions separately preserve their own translation characters. Consequently Ψ0 lies in the exact joint zero sector, up to the harmless arbitrarily small chart localization error if one uses that convention. The leading correction's character-sector squared norms tend to well-defined fixed nonnegative numbers c_s as h→0 with μ,T fixed, because they are the norms of its fixed polynomial envelope components and the physical packet identification is norm-preserving to all needed orders. Equivariant cutoffs allow replacing these by the corresponding exact original projectors.
+
+For every s≠0, applying the true bounded joint projector to the full actual state yields
+    p_s(h,T)=h c_s(T)+O_μ,T(h^{3/2}),
+and if c_s=0 then p_s=O(h²) directly from the norm remainder. The exact total zero-sector sum implies
+    p_0=1−h C_μ(T)+O_μ,T(h^{3/2}),    C_μ=Σ_(s≠0)c_s.
+At each fixed graph there are finitely many distinct material characters. The true resolved pair transition exhibited in the preceding packet has scalar traveling momenta (k,p,0),(k,−p,0) and tensor Q=(−2k,0,0), with selected nonzero scalar sector s corresponding to +2k at fine enough μ. Its true physical normalized analyzer is in that sector, so
+    c_s≥|A_μ(T)|²,
+where A_μ(T)=lim_(h→0) true full pair transition amplitude /sqrt(h). For sufficiently resolving fixed graph and a positive sufficiently short actual material T, this is nonzero by the genuine continuum finite-clock coefficient A(T)=i p²∫ a ū w̄² ≠0. Therefore C_μ(T)>0. This lower bound does not assume that scalar and gravity separately have exactly one nonzero momentum exchange channel; all original source channels are retained. Crucially no uncontrolled entropy continuity estimate from norm closeness is used: we derive probabilities of finitely many BOUNDED EXACT charge measurements first.
+
+Now for each c_s>0 the elementary entropy expansion is
+    −p_s log p_s = h c_s log(1/h) −h c_s log c_s +O(h^(3/2)log(1/h)),
+using fixed finite graph and c_s. For c_s=0 the term is O(h² log(1/h)); zero probabilities are assigned entropy zero. The single old p_0 term is O(h). Thus the exact measurable charge entropy of the actual full state satisfies
+    H(p(h,T))= h C_μ(T) log(1/h)+O_μ,T(h).
+Here h is the established dimensionless semiclassical parameter in the source packet units (or use h/h_ref for a fixed reference action unit); changing that reference only alters the O(h) coefficient. The coefficient is strictly positive at the chosen T. Similarly
+    Σ_s p_s² = 1−2h C_μ(T)+O(h^(3/2)),
+    −log Σ_s p_s² = 2h C_μ(T)+O(h^(3/2)).
+So both actual von Neumann and Rényi-2 entanglement entropies have positive lower bounds with actual finite-clock scaling. These are lower bounds, not full entropy expansions: same-character internal entanglement may increase them or make the total von Neumann entropy infinite. They directly use the original true nonlinear gravity–matter interaction correction, not the separate quadratic propagator (whose two factors remain independent at this center).
+
+## 3. Controlled continuum lower bound and exact physical Planck scaling
+
+The actual original scalar-pair/tensor matrix element A_μ(T) of the prior packet converges for the chosen resolved physical modes to its explicit continuum nonzero A(T). We need not prove convergence of C_μ summed over all quantum gravity/scalar excitations. The above exact inequality at every fixed finite graph yields
+    liminf_(μ→0) liminf_(h→0) S(ρ_S,h,μ(T))/(h log(1/h))
+        ≥ |A(T)|² >0
+and similarly
+    liminf_(μ→0) liminf_(h→0) S₂(ρ_S,h,μ(T))/h ≥ 2 |A(T)|².
+These are meaningful ordered relative quantum entanglement lower bounds for the ACTUAL full nonuniform-in-time homogeneous background comparison, obtained from one genuine physical momentum exchange sector. Other unfiltered high-momentum excitations or reciprocal-lattice sectors may add further entropy; the proof neither requires nor establishes finiteness of their continuum sum or a renormalized absolute entropy. The fixed time T is in the common controlled true regular interval and the positive continuum coefficient is the actual finite real-time interaction integral, not its t=0 derivative. Thus the geometry/matter nonclassical correlation survives the controlled resolved comparison in a precisely quantified lower-bound sense.
+
+At any prescribed fixed physical h*>0, the earlier exact original massless Λ=0 scaling H_(h*)=r H_h and U_(h*)(rT)=U_h(T) on compatible extensions transports the same genuine initial/evolved full vector and exact translation projectors to the scaled physical geometry and time. The gauge-invariant gravity and scalar tensor sectors are the same dimensionless Hilbert factors, so their entanglement and Born charge entropy are unchanged under that scaling. Choosing sufficiently small mathematical h in the above positive finite graph regime therefore produces genuinely entangled actual physical matter and geometry at any fixed physical Planck parameter on an appropriate scaled macroscopic graph. This is not a fixed physical cell-size simultaneous h*/μ continuum entropy statement.
+
+The new result is a conservation-based quantitative actual quantum entanglement witness entirely internal to the original two physical factors. It does not rely on an external ancilla, a nonlocal projection onto a particular excited state, or assuming the shape degrees alone form an exact global gravity Hilbert factor. The nonzero selected analyzer is used only to BOUND the probability of an exact naturally conserved translation sector. It leaves all other modes and the actual full signed source evolution retained.
+
+**Verification.** HanLiuActualMomentumResolvedMatterGeometryEntropy.lean checks the finite positive charge probability squared-sum bound, nonzero selected sector coefficient, charge purity leading arithmetic and finite probability summation. Exact sector orthogonality, spectral density block entropy formula, actual full-source finite-frame probability expansion and controlled continuum lower bound are the analytic proof above.

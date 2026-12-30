@@ -1,0 +1,11 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Original LQC diagonal wall: matching Rayleigh upper bound
+
+The preceding [kernel gap certificate](lqc-kernel-original-instantaneous-gap.md) controlled the lower edge of the instantaneous positive operator H(-T)=Θ+q exp(-2aT)N². This is the matching upper bound on the very same half-volume lattice, not a Fourier substitute.
+
+* On a band M≤n≤2M, interpolate from height h to h+d by u(n)=h+d(n-M)/M. At n=2M the next band starts at h+d. For every M≥1 the *full* band cost is exactly Σ_{n=M}^{2M-1}(n+1/2)|u(n+1)-u(n)|²=3d²/2, because the sum of the physical links is 3M²/2.
+* Take k upward unit increments, k flat increments, and k downward unit increments, doubling M from 1 each time. Both u(1)=0 and u(n)=0 for n≥2^(3k); no endpoint contribution is suppressed. Across the k flat bands u=k and Σ1/n≥k/2. Thus the true squared norm is ≥k³/2 whereas the total geometric links equal 3k exactly.
+* Whenever q exp(-2aT)2^(6k)≤1/k², all occupied sites satisfy k²P_n≤1. For every k≥1 the compactly supported test then has Rayleigh quotient ≤(6c²+1)/k², retaining the original coefficient c²=12πG. Equivalently 3k log 2+log k≤aT-(log q)/2. For instance k=floor(aT/(4 log 2)) qualifies at sufficiently large T. This proves inf σ(H(-T))=O(T^-2); combined with the earlier lower bound, inf σ(H(-T)) is Θ(T^-2). The comparison does not determine its leading asymptotic constant.
+
+Lean 4.37.1 targeted receipts: `LQCExponentialDyadicRampEnergy.lean` verifies the arbitrary true dyadic ramp and exact full-chain cost; `LQCExponentialOriginalRayleighTest.lean` verifies the compact support, exact cost, lower original norm and Rayleigh numerator bound for arbitrary k and on-support pointwise diagonal upper wall. The rational test arrays are actual Hilbert states; for the real exponential potential the bound follows by sitewise domination by the rational 1/k² wall, and for any real c² the two separately proved form bounds combine by positivity. Spectral min–max/closure and the previous zero no-point-spectrum argument remain stated analytically. This is a step in verifying the original model, not a replacement of its Hamiltonian.

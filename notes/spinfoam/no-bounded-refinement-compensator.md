@@ -1,0 +1,12 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Why bounded gluing renormalization does not give exact interior-edge subdivision consistency in this EPRL tower
+
+Use the actual compact, infinite-rank one-band Lorentzian transfer T on the FULL h=0 slice Hilbert space, for any finite real gamma. Compactness is from the genuine finite tag contractions and uniform all-spin shell estimate; infinite rank from the unconditioned Wilson minors, not kinematic dimension counting. Both band surfaces are identified by the same physical labels. A proposed cure that leaves the vertex amplitudes unchanged and inserts an arbitrary bounded map R on each new internal slice would need T R T=c T for one exact subdivision, c nonzero (a boundary-independent vertex or volume renormalization can be put into c). Such R DOES NOT EXIST, even if it is nonlocal in all thirty-six spin labels and mixes all intertwiner modes. Indeed TR is compact but equals c times identity on range(T) under this hypothesis, hence on its infinite-dimensional closure by continuity. A compact operator cannot equal nonzero identity there. In particular no scalar normalization by itself can make subdividing the measured edge an exact cylindrical identity at finite gamma.
+
+The obstruction has a quantitative constructive converse. Let T v_a=s_a u_a be its nonzero singular system in decreasing order. To reproduce T on its first N singular channels to fixed relative accuracy epsilon<1 even just in each measured diagonal response requires
+
+ |<u_a,T R T v_a>-c s_a| <= epsilon |c| s_a
+ implies ||R|| >= (1-epsilon)|c|/s_N,
+
+because the first matrix element is s_a^2 <v_a,Ru_a>. Since the norm cutoff shows s_N=O(N^(-1/14400)) at fixed punctures, this cost diverges at least as a small positive power of N. The optimal exact finite-mode balancing operator is R_N=c sum_(a<=N) s_a^(-1) |v_a><u_a|, giving T R_N T=c T_N and norm |c|/s_N. Although T R_N T converges in operator norm to cT, the balancing operators themselves have no uniformly bounded limit. Thus a truncated numerically successful gluing correction need not define a bounded physical refinement map. This does NOT rule out running vertex amplitudes, different state embeddings, an unbounded/distributional renormalization, nonexact low-energy matching, or a different continuum framework; only the precise fixed-vertex bounded-intermediate-map proposal is excluded on this genuine finite-complex tower.

@@ -1,0 +1,37 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Loss of the sign but not the matrix magnitude on original growing Han contours
+
+A small expectation of a long fundamental Wilson trace need not mean that typical measured matrices are small; with a signed microscopic measure it does not even permit a probability argument. We separate the two possibilities on a genuinely growing window and obtain a nontrivial bound also at a macroscopic long side. Use the SAME original signed Han ensemble, fixed real gamma and narrow nonzero central fugacity as the previous Wilson results. Let A_C be the spin-half compressed SL(2,C) product from a rectangular contour in a common endpoint color frame, tau_C=Tr A_C/2. Pointwise ||A_C||<=1. The raw matrix need not be unitary or real. Use integer lattice width w>=1 fixed and odd length k growing, with the collar and even periodic sizes of the physical strip construction.
+
+## Opposite perimeter scales in the actual signed finite volumes
+
+For the same rectangle form M_m(k,w)=I_m(|tau_C|^2) and H_m(k,w)=I_m(tau_C^2), not I_m(tau_C)^2. The pointwise equality of cap matrices for the longitudinal bond reflection extends to the tensor products A tensor conjugate(A) and A tensor A. Their normalized traces are precisely |tau|^2 and tau^2. Applying the original matrix-valued OS inequality to their entries makes the corresponding Hankel forms [M_m(i+j+1,w)] and [H_m(i+j+1,w)] positive semidefinite on the allowed cap depths. In particular H_m is real there although tau can be complex. For either symbol B_m, therefore, its odd longitudinal sequence is positive and logconvex once a single fixed interior strictly positive seed is available. This requires a real positive Gram from the signed Lorentz seam, not positivity of the measure used in the path integral.
+
+At every fixed k,w both seeds tend to one. More precisely -m log B_m(k,w) -> 2 E_(1/2)(w,k) for both insertions. Here E_(1/2) denotes the center-removed fundamental loss in the calculation of continuum-han-adjoint-creutz-force.md, NOT the sign-sensitive fundamental expectation. Indeed the compact trace starts at the central sign with zero first-order variation, the residual boosted corners have no linear term, and the real parts of the two quadratic moments agree at order m^(-1). The fixed-patch moment bounds control all discarded terms. The constant is explicit: its long-time slope is
+   D(w)=2+6 [G_3(0)-G_3(w e_1)] > 0.
+For w=1 it is exactly 3. No uniform extension of the perturbation expansion to long sides is being made.
+
+For any k_m->infinity odd fitting inside the period, including a fixed nonzero physical length, the original finite-cutoff data satisfy
+  B_m(k_m,w)>0,   limsup_m -(m/k_m) log B_m(k_m,w) <= D(w).
+To prove this first fix a longitudinal depth b. The logconvexity lower extrapolation from the two fixed widths 2b-1,2b+1 costs at most their limiting finite-difference slope after multiplying by m/k_m. Then send b->infinity and use the just computed D(w). The positive seed propagates to all allowed odd k by the 2x2 Gram minors, so none of these logarithms assumes that a tiny difference has a sign. This bound is one-sided: it does not say M_m is macroscopically near one. Together with the signed chessboard bound for a norm-one strip observable, log |B_m|/k_m<=O_w(s_m), where s_m=log(Z_abs/Z)/V=o(1), it does imply log B_m=o(k_m).
+
+In contrast the center-odd raw amplitude satisfies |I_m(tau_C)|<=2 exp(-c k_m) by the actual center-flip strip estimate (the argument applies also to the imaginary part or after a constant scalar phase). Consequently
+  limsup_m (1/k_m) log ( |I_m(tau_C)|^2/M_m(k_m,w) ) <= -2c.
+This compares two different physically defined measurements of the SAME spin-half word even at fixed physical longitudinal lengths. It does not use probabilistic Cauchy--Schwarz for a signed measure, does not assert M_m<=1 at each finite cutoff, and leaves the large-distance physical energy and string tension open.
+
+## An explicit simultaneous sequence with a genuine random center limit
+
+There is a window on which one can identify the entire matrix distribution, not only this ratio. On any supporting tubular rectangle of length k and fixed transverse collar, repeated original signed reflections give
+   sup_(|F|<=1) |I_m(F)| <= exp(C_w (k+1) s_m).
+Indeed for the reflected product P of N insertions one has |I_m(F)|^N<=I_m(P)<=Z_abs/Z, |P|<=1, V/N<=C_w(k+1). For complex tests first choose a constant phase and take the real part; translations/reanchoring of raw half-frames are the physical ones. The estimate is for the PUSHFORWARD signed variation on the local strip, not the global variation. The archived finite-bulk bound gives s_m=O(m^(-1/60) log m).
+
+Take any odd k_m->infinity with k_m log m / m^(1/60)->0 in the original physical boxes. The strip pushforward has total mass one and total variation 1+o(1); hence its Jordan negative mass is o(1). Both tensor moments are bounded above by 1+o(1), and the finite-volume lower above gives M_m,H_m->1 since k_m/m->0. Therefore
+   I_m((Re tau_C)^2)=(M_m+Re H_m)/2 -> 1.
+The original center-odd strip upper gives I_m(Re tau_C)->0. Under the normalized positive part (which differs in bounded tests only by o(1)), |Re tau_C|<=1 forces concentration at the two real endpoints, with mass 1/2 each. No uniform law on arbitrary complex phases could pass the second, nontwisted tensor readout. Finally, for a contraction in dimension d=2,
+  ||A_C - sign(Re tau_C) I_d||_HS^2 <= 2d(1-|Re tau_C|).
+Thus the true growing compressed matrix converges weakly, in its normalized signed pushforward, to half a point mass at +I and half at -I. Closeness to the center is invariant under any color-frame conjugation; a fixed frame can be used for other bounded continuous matrix tests. This is weak, NOT total-variation convergence to a pair of atoms at finite m.
+
+Several parallel odd strips of this length at fixed transverse separations can be tested jointly. Choose nonoverlapping contours with collars and a private straight side of each whose k center-flippable links are not used by any other contour. For each nonempty subset the product of its real normalized traces is bounded by one and odd under every one of the selected links of one private side. The original six-face flip/replicated-support proof goes through unchanged, with fixed transverse constants; it kills that product exponentially in k. The signed-to-positive bound applies to their common O(k)-volume tube. Thus all nonempty Walsh moments of the limiting signs vanish, which on a finite two-point product space gives independent Rademacher signs. This does NOT assert independence for repeated, shared-edge, linked or macroscopic-width Wilson loops. At prescribed nonzero physical longitudinal lengths the rigorous statement remains the ratio bound above, not the two-atom law.
+
+The underlying signed setting and physical assumptions are those of [Han](https://arxiv.org/abs/2612.40411v1), the project's spin-row, boost, original OS and strip-pressure proofs. This is a comparison of center dephasing with the magnitude of original Lorentz-compressed holonomies; it is neither a new global positivity axiom nor an infrared deconfinement theorem. Only the finite Jordan, center and moment algebra in the new stock leaf is kernel-checked; positivity of the actual cap Gram and signed limit are analytical joins.

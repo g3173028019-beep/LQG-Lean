@@ -1,0 +1,47 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Isometric AL realization of the true reduced Wilson commutator, with sharp leading leakage
+
+The [curved-solder Wilson contact](ks-curved-wilson-dirac-contact-and-al-leakage.md) excludes a **multiplicative** matching. It does not exclude an isometric compression. For any fixed finite sampling mesh there is an explicit purely SU(2)-Gauss-invariant Haar graph, using the actual measured y loops plus just **one additional independent closed cycle**, on which the ordinary commuting Wilson multiplications reproduce the nonzero reduced bracket *after compression*. On the calibrated vacuum one can saturate the leakage lower bound at leading order for any prescribed noncommuting pair. The input can be an actual separable grid of smooth KS background kets; there is no fictitious additional matter field, no full-Hamiltonian intertwinement, and no claim that the scalar dynamics selects this encoder.
+
+## Coherent comparison on the genuine KS electric lattice
+
+Use an actual finite smooth electric-coordinate chart and its separable background-shift lattice as in the mixed scalar; in linear Darboux units write its basis as |n⟩ at q=q_*+s n, n∈Z^d, s=cℏ with c>0. The nodal brackets κ/h from the previous test are restored in the fixed linear Darboux coordinates. Set B to the dual momentum torus of period 2π/c in each direction. For each translation j and p∈B take the normalized sampled squeezed Gaussian
+  φ_(j,p)(n)=b_ℏ(n−j) exp(i s n·p/ℏ),
+  b_ℏ(l)=C_ℏ exp[−(sl)^T(A−iC)(sl)/(2ℏ)],   A>0, C real symmetric.
+The frame measure is counting in j times normalized Haar dp/|B|. Integrating over p gives δ_nm; summing the shifted |b|² then gives one. Thus these genuine KS states have the *exact* identity resolution, not a Schrödinger state transplanted by fiat. For bounded a let T(a)=Σ_j∫a(q_j,p)|φ_(j,p)⟩⟨φ_(j,p)|dp/|B|. Use the true smooth sampled full functions w_i(z)=cos(ell sqrt(γ²k_2i²+g_i²)) near the target vacuum data in the interior of B; extend the underlying P,k chart smoothly outside a compact positive neighborhood (and periodically in p) before making the actual SU(2) matrices h_i(z). The original expressions and all their derivatives are unchanged inside. An offset q_* can place the target exactly at one lattice site.
+
+## Explicit quantum graph isometry and the one-cycle multiplicity
+
+At each measured site put one independent genuine closed y loop with normalized trace u_i=(1/2)tr g_i. Under Haar this has semicircle law dμ=2sqrt(1−u_i²)du_i/π. Class-average the normalized SU(2) heat kernel centered at h_i(z):
+  p_τ(u_i|z)=∫ K_τ(g_i r h_i(z)⁻¹ r⁻¹) dr,
+where the Laplacian has Casimir j(j+1) and heat generator Δ. For τ>0 the kernel is bounded above and strictly bounded below on the compact group. It is a central positive density relative to μ and integrates to 1. Write
+  D(u)=T(∏_i p_τ(u_i|z)).
+This is positive, measurable, uniformly invertible for *fixed* finite mesh and τ>0, and ∫D(u)dμ^m=I. There is no asserted lower bound uniform as τ→0.
+
+Enumerate an orthonormal basis e_r of the source KS grid, r≥0. Place one disjoint spectator closed analytic cycle with Haar holonomy g_*. The genuine singlet loop characters χ_(r/2)(g_*) form an orthonormal complete basis of its class-function space. Define
+  (Vψ)(g_1,…,g_m,g_*)=Σ_(r≥0) ⟨e_r,D(u)^(1/2)ψ⟩ χ_(r/2)(g_*).
+This L² series is an exact isometry by Parseval and ∫D=I. All variables are actual graph holonomies, and the state is invariant under independent local vertex conjugations. Consequently it lies in the Gauss-invariant graph Hilbert space (also in any fixed-background KS graph copy after the usual gauge completion of that label). The graph basis used for coding is not unique; its choice cancels in all formulas for the measured loops. For **every bounded joint Borel class readout** X(u),
+  V* M_X V=∫ X(u)D(u)dμ^m=T(E_τ[X|z]).
+This is a compression of the actual commuting graph multiplication operators, not a prescription to assign a different self-adjoint operator to each symbol independently.
+
+The single unmeasured cycle is enough and, for this full jointly specified noisy POVM, *zero* cannot work on the bare graph of independently based disjoint single cycles. There that Gauss Hilbert space is exactly L²(μ^m) of scalar multiplicity one. If such a V existed, pointwise densities on two independent input vectors would have the rank-one Gram matrix of their two complex outputs; equality of all bounded set integrals forces its determinant to vanish almost everywhere. But D(u)≥c_τ I has strictly positive determinant on each fixed two-dimensional compression. This does not claim a need for an extra cycle on every connected graph or for a different POVM merely sharing a few moments. Additional unmeasured gauge-invariant relative orientations can themselves supply multiplicity. No upper spin, electric-energy bound or spatial-diffeomorphism invariance of this encoding is imposed.
+
+## Actual pointer moments and the physical contact
+
+The fundamental and adjoint Casimirs are 3/4 and 2. In the true quaternion representation 4u²=1+χ₁(g), so
+  E_τ[u_i|z]=exp(−3τ/4) w_i(z),
+  E_τ[u_i²|z]=1/4+exp(−2τ)(w_i(z)²−1/4).
+The centers are conditionally independent at distinct loops. Choose τ=o(ℏ), for example τ=ℏ² in dimensionless units. Conditional variances of any fixed linear combination of normalized traces are uniformly O_h(τ). Thus for two smooth ribbons or two sites X,Y, writing a,b for their true reduced classical symbols, the measured compression is exactly exp(−3τ/4)T(a), exp(−3τ/4)T(b). Its commutator on a coherent packet tends, after division by iℏ, to {a,b}_h at the chosen centre. In particular the ordinary independently based loops on the affine vacuum have the previous adjacent response κπ²(x_j+x_(j+1))/(64h²). For the smooth X_N,Y_(xN) pair, taking ℏ→0 *first* and then h→0 recovers κπ²∫xN²/32. The geometric Γ and k in the heat centers are the two terms of the same true holonomy, not adjustable target bracket values.
+
+For clarity, here is a local justification of the semiclassical rate on this lattice. The coherent overlap follows from completing the Gaussian square; Poisson summation in the lattice variable gives a sum over reciprocal periods in p. Near the centre all nonzero dual images are O(exp(−c₀/ℏ)); away from it the squared overlap is Gaussian-small in q distance and torus p distance. First and second moments on a fixed interior packet through order ℏ therefore equal those of the ordinary Gaussian frame: for linear/quadratic Taylor polynomials the remaining q-lattice sums are Gaussian Poisson sums with s=cℏ much smaller than sqrt(ℏ). In coherent triple products, after subtraction of the two centre values, the needed integrands are polynomial times a nonsingular Gaussian in the two centre differences (the Weyl phase has only a bilinear imaginary term). The same Poisson estimate holds; points far from both centres are exponentially small. Bounded second derivatives control a Taylor remainder in norm by O(ℏ) on the centre packet using T(R)*T(R)≤T(|R|²) and the fourth overlap moment. Thus products of two centered linearized symbols have O(ℏ^(3/2)) error, uniformly for this fixed mesh/chart and window. The continuous normalized Gaussian has anti-Wick Weyl symbol exp(ℏΔ_G/4)a, as follows by Fourier transforming its rank-one Gaussian projector; see [Nier, §2.2](https://www.math.univ-paris13.fr/~nier/recherche/coursChMy.pdf). The canonical first-order commutator and the half-variance below follow independently by applying this only to linear and quadratic polynomials. This argument does not pass a sharp Brillouin boundary through the centre or exchange ℏ and mesh limits.
+
+## The leakage really is optimal
+
+Let P=VV*, Φ=Vφ_z0. For each single real readout X, using the measured conditional variance above,
+  ||(I−P)M_X Φ||²
+   =⟨T(a²)−T(a)²⟩+O_h(τ)
+   =(ℏ/2)||da||²_(G*)+O_h(ℏ^(3/2)+τ).
+The last relation for an affine symbol is exact in the continuous frame: T(v²)−T(v)²=(ℏ/2)||dv||² I. For a smooth symbol subtract its centre value, then the Taylor/overlap estimate just given suffices. G* is the compatible covariance metric of the chosen pure squeezed Gaussian; arbitrary constant compatible metrics are obtained by A>0,C=Cᵀ. Given d a,d b with c_h={a,b}≠0, they span a symplectic cotangent plane. Choose Darboux covectors on it to put d a=sqrt(|c_h|)dq₁ and d b=sign(c_h)sqrt(|c_h|)dp₁ and complete by its symplectic complement. Select the corresponding squeezed frame about that one vacuum point. Both squared leakages are then ℏ|c_h|/2+o_h(ℏ), so their product of norms is ℏ|c_h|/2+o_h(ℏ): precisely the lower bound forced by commuting full graph operators. We did not claim that one window is optimal for every pair, datum and refinement. The inequivalence of full multiplication and reduced products is now quantitatively attainable, not only a no-go theorem.
+
+**Verification.** KSCurvedWilsonDilation checks the actual SU(2) adjoint trace, exact positive heat-noise factorization, scalar-fibre determinant obstruction and the tangent-plane noise identity. KS frame resolution, isometric character-channel dilation, local Gaussian estimates and constraint-sector interpretation are analytical. The isometry is designed for these marked observables: no claim of an AL physical Hamiltonian, exact scalar/flux intertwinement, controlled spectator energy or common fixed-ℏ continuum geometry.

@@ -1,0 +1,28 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Quantitative proper-time lifetime bound for the original scalar-bound material worldline
+
+The preceding result proved a genuine initially marginal expanding local volume scale u of the original Han–Liu Einstein-scalar/Gaussian-reference-dust source becomes strictly bound due to the actual massless scalar kinetic energy. Here a closed inverse-square comparison trajectory gives a clean quantitative upper bound on its regular future material-chart lifetime. This does not model the actual matter evolution by dust: dust is used only as an upper comparison solution with the same attained local data.
+
+At a regular short time t1 after the selected actual scalar critical event, u1>0, v1=u'(t1)>0, and true local comparison energy is negative:
+    v1²−2C/u1=−η, η>0, C=κ_Eρ0/6.
+Throughout every continued regular positive-volume material interval of that worldline, the actual comparison equation remains
+    u''=−C/u²−u F/3,    F=σ²+κ_E(Uφ)^2≥0.
+Let w solve w''=−C/w² with initial w(t1)=u1 and w'(t1)=v1, only while w>0. Then u is bounded above by w. For rigor, on any compact common regular interval, f(x)=−C/x² is increasing and Lipschitz on a positive compact range enclosing u,w. Their difference satisfies d(t1)=d'(t1)=0 and d''≤f(u)−f(w)≤L d_+. Twice integrating gives d_+(t)≤L∫_[t1,t](t−s)d_+(s)ds. On a sufficiently short subinterval its maximum is at most (L Δt²/2) times itself, hence zero; at the endpoint the local maximum difference is nonpositive and its derivative cannot start crossing positive (or use the once integrated Gronwall bound on the whole compact interval). More directly, the displayed integral inequality on the entire interval implies d_+≡0 by iterating the Volterra operator, whose n-fold norm is bounded by (L T²)^n/(2n)!→0. Thus the genuine coupled u≤w throughout every such interval, retaining rather than dropping the actual nonnegative F.
+
+The comparison trajectory has exact conserved energy w'^2−2C/w=−η and admits the cycloid parametrization
+    w(χ)= (C/η)(1−cosχ),
+    t(χ)−t(χ1)= (C/η^(3/2))[(χ−sinχ)−(χ1−sinχ1)]
+for χ∈(0,2π). Since v1>0, the actual matching data select χ1∈(0,π); the negative energy determines cosχ1=1−ηu1/C and v1²=η(1+cosχ1)/(1−cosχ1), with positive sinχ1. Differentiating gives w'=sqrt(η) sinχ/(1−cosχ), verifies its energy and w''=−C/w², and shows the limiting first zero after the maximum expansion occurs at χ=2π. Hence its remaining lifetime is
+    τ_K=(C/η^(3/2))[2π−χ1+sinχ1] < 2π C/η^(3/2).
+If the actual regular material worldline could extend past t1+τ_K with strictly positive u, the proven comparison on preceding compact intervals and continuity at that event would force u≤0, a contradiction. Thus the original material chart/solution along this label must cease being regular no later than this calculable proper-time bound, or focus to vanishing material volume at/before it. No statement about whether spacetime extends through a material caustic is needed.
+
+For the actual smooth small-ε family used by the true signed-source tangent construction, one can also bound η from below uniformly in small nonzero ε on a fixed short initial interval. The initial scalar field is exactly εχ, and its normalized first variation at ε=0 solves the actual scalar wave on the homogeneous reference solution (no metric forcing in the zero-background-scalar linear equation). At the selected critical point its time derivative satisfies ψ_dot(t0)=0 and ψ_ddot(t0)=−2/a0²≠0. Choose a fixed sufficiently short s1>0 such that ψ_dot has a fixed nonzero lower absolute bound on [s1/2,s1]. Smooth dependence of the actual common regular background family implies ε^-1 φ_dot→ψ_dot uniformly there at this material label. For all sufficiently small nonzero ε, |φ_dot|≥c0 |ε| on that entire closed interval. The actual u and u' likewise have uniform positive lower bounds there since their ε=0 initial values are 1,H0>0. Integrating exact e'=−2u'u F/3, with e initially zero and e nonincreasing during this common short expansion, proves
+    η=−e(t1)≥c1 ε²
+with fixed c1>0. The true critical-point normal residual fixes C=H0²/2 independently of ε. Consequently an actual regular future material lifetime upper bound on this selected expanding worldline is
+    t_end−t0 ≤ s1 + 2π C/(c1^(3/2)|ε|³).
+This is O(|ε|^-3), an upper comparison bound only; the real evolution can fail or focus much sooner. It is not a proof of that power as a sharp asymptotic lifetime, nor a bound for all scalar profiles, infinite-dimensional quantum evolution at fixed graph, or all material worldlines.
+
+The use of the actual common smooth family and its regular short tangent dependence is exactly the source-specific continuum input established by the prior causal-response construction. The quantitative estimate is independent of any continuation assumption after t1: lack of regular continuation is one of the proven alternatives. This clarifies why even an arbitrarily small genuine scalar perturbation need not permit indefinitely regular original Gaussian material rods/clocks in the selected geometry.
+
+**Verification.** HanLiuActualDustKeplerComparison.lean checks the positive-scale comparison force order, cycloid energy trigonometric and normalization identities and closed comparison duration scale. The actual nonlinear volume differential inequality, rigorous Volterra comparison, explicit cycloid trajectory and uniform small-background lifetime bound are derived analytically above.

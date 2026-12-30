@@ -1,0 +1,60 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Strong-anisotropy actual Bianchi-I LQC bounce: fastest-axis Maxwell asymptotic vacuum has nonuniform finite-time local energy in the torus limit
+
+The preceding bianchi-strong-axial-infrared.md derived a genuine non-small-anisotropy exact standard improved massless Bianchi I Hamiltonian bounce, q_i=(−q,q,0), 0<q<π/2, with physical generalized Kasner ends, and found axis-3 photon number nonuniformity in a cubic torus's large-volume limit. The present result is distinct and stronger: along the future fastest-expanding direction, the actual out vacuum itself has a local physical electric energy divergence in large-volume finite-box comparison at a fixed regular bounce time for sufficiently strong offsets. By reflection/interchange symmetry the in vacuum does likewise along the opposite fast direction in the past. This is an invariant gauge-reduced Maxwell field-strength stress effect, not merely a divergent asymptotic occupation or a zero-mode artifact. We do not assert a three-dimensional continuum angular integral divergence from a measure-zero direction; this is precisely a nonuniform thermodynamic/infrared regulator limit of a sequence of actual finite tori.
+
+## 1. True strong Hamiltonian branch and fastest-axis indicial order
+
+Retain the full actual global trajectory derived from the original standard improved LQC Hamiltonian [Wilson–Ewing 1711.10943](https://arxiv.org/abs/1711.10943), §III.A Eq.36, in the preceding note. Set
+    K=cos q(2+cos q)>0, U=√[(q²+K)/3],
+    m=q/(2U)∈(0,√3/2).
+The actual future Kasner exponents are
+    p₁⁺=(1−2m)/3, p₂⁺=(1+2m)/3, p₃⁺=1/3,
+and the past values swap axes 1 and 2. Thus axis 2 is the fastest future-expanding direction, but p₂⁺<1 even at the endpoint approached from within this nonzero scalar-matter family, so its true optical time remains infinite. The exact local volume bounce remains smooth at t=0 for every q in the open interval, as already proved directly by actual Hamiltonian u_dot<0 and y_ddot<0. We will choose the even stronger open range m>4/5, which exists since √3/2>4/5. In terms of the actual q it is equivalent to 11q²>64K by the exact relation m²=3q²/[4(q²+K)].
+
+For actual minimally coupled Maxwell modes propagating precisely along axis 2, use true optical coordinate τ₂=∫₀^t dt/a₂ and h=(log a₃−log a₁)/2. The two canonical partner modes are the ordinary physical transverse electric solutions H±=−∂τ₂²+h′²±h″ (same exact Gauss/action reduction as the axial notes). Analyze H+. The actual future tail of h is
+    h(τ₂)=u log τ₂+h_+ +O(τ₂^-1),
+    u=m/[2(1−m)]>2.
+Indeed h≈(p₃⁺−p₁⁺)log t/2=(m/3)log t, and τ₂≈C t^(1−p₂⁺)=C t^[2(1−m)/3] plus an additive constant. This gives the displayed exponent u with differentiated O(τ₂^-1) (or faster) corrections from the actual smooth phase/volume expansion. Likewise in the past h≈−w log|τ₂|+h_- with w=m/[2(1+m)]>0, though the present local out-state result needs only the future. Put ν=u−1/2>3/2. Its actual H+ potential in the future is
+    h′²+h″= u(u−1)/τ₂² + O(τ₂^-3).
+This is a physical optical inverse-square potential from the true Kasner tail, not the mode potential of an arbitrary assumed metric.
+
+## 2. Sharp actual future out-mode asymptotic at a fixed regular time
+
+Let f_k^out be the genuine future-normalized mode of H+, f∼e^(−ikτ₂)/√(2k) as τ₂→+∞. The normalized reference inverse-square wave is √(πτ₂)/2 Hν^(2)(kτ₂) times a unit phase. Its scaled k→0 limit at fixed τ₂ is a constant times τ₂^(1/2−ν)=τ₂^(1−u), with nonzero coefficient Cν of magnitude 2^(ν−1)Γ(ν)/√π. The true zero-mode with this smaller indicial-power asymptotic is explicit:
+    φ_+(τ₂)=(2u−1) C_+ e^{h(τ₂)} ∫_τ₂^∞ e^(−2h(s))ds,
+where e^h∼C_+ τ₂^u, C_+>0. The integral converges because u>2; the normalization makes φ_+∼τ₂^(1−u). Crucially the physical electric derivative of this zero-mode is not zero:
+    φ_+′−h′φ_+ = −(2u−1) C_+ e^-h ≠0
+at every finite time.
+
+We apply the exact threshold Jost Volterra argument proved in bianchi-strong-axial-infrared.md at this new future end. That argument holds for every fixed ν>0, not just its previous axis-3 values. For clarity, the needed reference bounds are the usual Bessel estimates Jν(z)=O(z^ν), Yν(z)=O(z^-ν) for small z and both O(z^-1/2) for large z, with corresponding differentiated bounds. They also hold for fixed positive integer ν by the limiting Bessel formulas (subleading logarithms do not exceed the leading inverse power). For s≤t≤1/k they give the Green bound C s^(1/2−ν)t^(1/2+ν), and derivative bound C s^(-1/2−ν)t^(1/2+ν). Normalizing by the weight k^-ν s^(1/2−ν) on ks≤1 and k^-1/2 on ks≥1 gives integral majorant C t|remainder(t)| in all cases, including mixed intervals with t≥1/k, because C/k≤C t there. Since the actual remainder is O(t^-3), choose a sufficiently distant tail base point so its majorant integral is <1. The uniform Volterra series and its derivative then admit termwise scaled k→0 limits; the limit solves the genuine zero-energy integral equation with the same smaller indicial-power asymptotic. Finite-time ODE propagation extends these differentiated limits to any actual finite physical time. We thus obtain
+    k^ν f_k^out(τ₀) → Cν φ_+(τ₀),
+    k^ν [(f_k^out)'−h′ f_k^out](τ₀)
+        → −Cν (2u−1)C_+ e^(-h(τ₀)) ≠0
+for every fixed τ₀, in particular τ₀=0, the perfectly regular physical volume bounce. This is a statement about the actual physical canonical electric field, including the derivative of the frame weight, not a divergent raw coordinate potential with gauge cancellation left unchecked.
+
+The corresponding physical energy per normalized mode contribution at fixed t is (as derived from the exact gauge-reduced Maxwell stress in bianchi-photon-anisotropic-stress.md)
+    (P(t)/(2v(t))) [ |f′−h′f|² + k² |f|² ],
+with P=1/a₂ for this direction, and the positive prefactor finite at the bounce. Its leading small-k contribution from the electric term alone is ≥c(t) k^-2ν for all sufficiently small k. At the bounce c(0)>0. This occurs in the out vacuum, whose future positive-frequency condition involves the actual asymptotic long-range tail, and is not an arbitrarily prescribed excited soft source.
+
+## 3. Rigorous finite-volume stress comparison at the true bounce
+
+Put the same local homogeneous effective solution on a cubic comoving torus side L, with the same physical local metric, reference a_i(0)=a_B and scalar density; physical extensive scalar momentum scales with the coordinate volume as required, so this is not changing the physical improved-dynamics trajectory. Exclude the harmonic zero mode of the Maxwell photon sector, as usual for the selected Fourier vacuum (the following effect uses nonzero modes only). In each finite torus select the genuine out positive-frequency states on all nonzero wavevectors and both polarizations. Their ultraviolet behavior is sufficiently regular by exactly the all-direction derivative argument of bianchi-photon-number.md: for fixed q<π/2 all true Kasner exponents p_i^±<1, even if some are negative, so τ∼tP uniformly in direction, all relative optical matrix potential derivatives have L¹ tails, and the all-order incoming/outgoing WKB-Volterra expansion applies. No small-|ε| factor is needed for this fixed-background UV assertion. In particular these finite-volume vacuum mode sets have the usual high-frequency Hadamard behavior of the free Maxwell field strengths on the smooth metric.
+
+For a rigorous comparison of physical local stress rather than an uncontrolled sum of bare vacuum energies, define on each torus a reference vacuum state that is identical to this out state at all |k|≥k₀ for some fixed positive coordinate k₀, but on 0<|k|<k₀ impose at the actual physical bounce a regular canonical covariance:
+    χ(0)=I₂/√(2Ω₀),
+    χ̇(0)−Z(0)χ(0)=−iΩ₀ χ(0)
+with fixed Ω₀>0, independent of k,n,L. This defines a normalized positive pure mode state (the relevant symplectic form is in χ and χ̇−Zχ); use the corresponding real-field conjugacy for opposite wavevectors. The physical two polarizations are well-defined by the actual screen construction even if different local angular charts are used, since these initial covariances are orientation invariant. For each finite L only finitely many low modes are modified, hence reference and out state have the same ultraviolet singularities and their renormalized Maxwell stress difference is the finite sum of ordinary quadratic mode stress differences. Local curvature counterterms cancel identically, and no ambiguous zero-point subtraction has been counted as a positive contribution. The reference low-mode energy density at the bounce is bounded uniformly as L→∞: its energy per mode is bounded by a constant since the displayed covariance is fixed, all actual screen factors are bounded and |k|≤k₀, and the number of those modes divided by coordinate volume L³ remains bounded.
+
+Now consider just the nonzero axis-2 momentum k=(2π/L) e₂ in the actual out state. It is in the modified low band for large L. Its exact physical field energy term derived above contributes at least
+    L^-3 c(0) (2π/L)^(-2ν) = c_* L^(2ν−3)
+to the local positive bare low-mode sum (conventional multiplicities simply change the fixed c_*>0). Every other low-mode raw Maxwell energy is nonnegative; the subtracted reference entire low-mode density is uniformly bounded. Therefore the actual local renormalized state difference at the completely regular bounce satisfies
+    ρ_out(0;L)−ρ_ref(0;L) ≥ c_* L^(2ν−3)−C → +∞,
+since 2ν−3=2(u−2)>0 in the chosen regime m>4/5. This is a statement about local physical energy density independent of any finite renormalization rule, not just a sum of infrared particle occupations with unspecified stress tensor. It holds for either gauge-invariant local Maxwell electric-energy comparison or the total energy as displayed. The exact reflected time/axis-interchange symmetry of the original q=(−q,q,0) solution interchanges the in vacuum with the out vacuum and axes 1 and 2, and the cubic torus is invariant under that interchange. Hence the incoming vacuum has the corresponding large-volume state-dependent energy obstruction at the physical bounce when defined relative to its own regular low-mode reference (identical UV). There is no conclusion about cancellation or difference of the in and out stresses themselves under this reflection.
+
+## 4. Distinct from axial number divergence and precise scope
+
+On the same fastest-axis model the two-ended squeezing exponent can be related to u+w=m/(1−m²) from the two end Bessel orders (nonzero Wronskians of the same explicit smaller-power zero modes); this implies even a late comoving produced-energy moment along discrete axial modes can be nonuniform when m/(1−m²)>2. However the local vacuum energy comparison above is stronger for the stated m>4/5 regime: it is at a fixed regular bounce time and does not interchange the late-time and infinite-volume limits. It does not depend on that two-ended amplification formula. In particular neither vacuum choice is uniformly a finite-energy small spectator in this *finite-box regulator limit* merely because the background volume never vanishes. We do not infer a divergence of the three-dimensional continuum angular integral from one axis, nor claim that the physical universe must be an increasing cubic torus, nor derive a backreacted LQC equation. The result identifies a genuine local-energy nonuniform infrared regulator limit for actual strongly anisotropic Bianchi I trajectories, sharply distinct from the uniform finite-density near-isotropic family.
+
+Proof status: BianchiStrongVacuumEnergyIR.lean checks the rational exponent and actual parameter threshold relations and positivity algebra. Actual spacetime Hamiltonian, optical indicial asymptotics, threshold Jost convergence and finite-volume state-difference energy proof are analytical in this note and its same-project precursor.

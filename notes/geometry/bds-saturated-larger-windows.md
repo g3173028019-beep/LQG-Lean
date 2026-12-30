@@ -1,0 +1,37 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Growing excitation number: a uniform full tetra spectrum, not just sequential limits
+
+This strengthens the sequential corner case in bds-saturated-large-face-spectrum.md. Denote by s=sum_{1..M} j_i-j_0 the excitation number, all M small faces still comparable to J; j_min=min j_i. For a tetrahedron and 1 <= s = o(sqrt J), with a_i=j_i/J and C_J=(sqrt(2)/3)[(sum a_i)prod a_i]^(1/4), the SORTED physical eigenvalues of the positive BDS volume satisfy
+    lambda_k = C_J J sqrt(s) b_(s,k) [1+O((s+3)^2/J)]
+in ordered multiset sense, uniformly in the magnetic entry and in the comparable small-face ratios. Finite J may split equal limiting values, and these need not be its eigenvectors. In particular if 1<<s<<sqrt J, the bottom eigenvalue is asymptotic to
+    C_J 2^(1/4) Gamma(3/4)/sqrt(pi) J s^(1/4).
+No signed AL volume is used for this result.
+
+## The physical polynomial space is exactly centered
+
+Use the projective affine coordinate of the previous note. At degree s less than every 2j_i, coherent evaluations of highest-weight vectors are precisely ALL homogeneous polynomials P in xi_i=sqrt(2j_i)z_i whose common derivative along b=(sqrt(j_i/J)) vanishes. Indeed the coefficient identity n sqrt(binomial(2j,n))=sqrt(n(2j-n+1)) sqrt(binomial(2j,n-1)) makes this derivative precisely total SU(2) raising. The polynomials therefore depend only on omega0=Proj_(b^perp) xi, with no J-dependent projection error. The balanced symbol also depends only on [omega0], exactly, by affine invariance.
+
+The physical product norm differs from the Gaussian polynomial norm only by a positive angular factor that is UNIFORMLY close to one. This applies word for word to any nonnegative bounded multiplier depending on [omega0], including the volume itself. To see this take polar coordinates in the FULL C^M space (the scalar center is still present); put theta on its unit sphere, a_i'=|theta_i|^2, t=||xi||^2, m=s+M. Apart from the common product prod(1+1/(2j_i)), the directional radial factor relative to the degree-s Gaussian norm is
+    Gamma(m)^(-1) integral_0^infty t^(m-1) prod_i (1+t a_i'/(2j_i))^(-2j_i-2) dt .
+By log(1+x)<=x it is at least (1+1/j_min)^(-m). By concavity of log, 2j_i log(1+t a_i'/(2j_i)) >= 2j_min a_i' log(1+t/(2j_min)), so the integral is at most
+    (2j_min)^m Gamma(2j_min-m)/Gamma(2j_min)
+    = prod_(r=1)^m (1-r/(2j_min))^(-1).
+This proves a uniform multiplicative 1+O(m^2/J) for m=o(sqrt J). The constants do not depend on P, the direction, dark concentration or a lower spectral gap. In the norm with Gaussian radial weight the independent center integrates out and the remaining angular expectation is precisely the degree-s Fubini–Study coherent operator.
+
+## Uniform relative symbol control even at a planar tetrahedron
+
+Take a representative omega in b^perp of norm 1 and set zeta_i=omega_i/sqrt(2j_i). The true balanced stereographic representatives satisfy z'_i=A zeta_i+B for complex A,B. Closure and the deficit give max |z'_i|^2<=C s/J, and |A|^2=s(1+O(s/J)). For the latter, xi'=A omega+B sqrt(2j_i); weighted transverse closure makes the norm of the center component at most C(s/J)||xi'||, while ||xi'||^2=s(1+O(s/J)). These estimates are uniform in omega. Define w_i=2a_i/(1+|z'_i|^2), so sum w_i z'_i=0 and sum w_i=2 sum a_i-s/J. The oriented triple Q of the three normalized positive faces is EXACTLY
+    Q=a_0 [w_1 w_2 w_3/(w_1+w_2+w_3)] |A|^2
+         Im(conj(zeta_1-zeta_3)(zeta_2-zeta_3)),
+up to the globally chosen orientation. This follows by taking the cross product with the sum of the three faces and using the zero weighted horizontal mean. In particular there is no additive error at planar zeros. Replacing all smooth prefactors by their limiting values incurs relative O(s/J); the affine differences do not change. The triangle identity with an orthonormal real basis of b^perp now yields
+    V_physical/(J sqrt(s)) = C_J sqrt(|n_y|) [1+O(s/J)]
+with the factor bounded uniformly even in neighborhoods of n_y=0 (both sides vanish exactly there). Combining with the previous positive radial estimate gives two-sided relative bounds for both the positive quadratic form and its physical Hilbert norm. The min-max principle for these generalized Rayleigh quotients proves the whole spectral claim without any false estimate on gaps between adjacent levels. Coupled with the actual magnetic-basis beta integrals and their central gamma ratio in the preceding note this proves the simultaneous, not merely sequential, bottom asymptotic above.
+
+## Gap order up to every comparable strictly admissible coloring
+
+For fixed N>=4 and ratios c<=j_i/J<=C, the estimate
+    minSpec(Vhat_BDS) comparable to J(1+min_sigma |sum sigma_i j_i|)^(1/4)
+extends to all strictly polygon-admissible colorings, now WITHOUT a uniform single-face polygon margin. The one excluded exact equality case has zero in the continuous degenerate-shape extension. What is added beyond bds-moving-colour-wall.md: if one face approaches the sum of the rest, no other signed partition approaches zero (all individual positive ratios are bounded away from zero). The only small signed imbalance is therefore s. If s is in a fixed bounded positive set, use the full finite-dimensional contraction in the companion note and the compact ratio set: its positive bottom and upper trial are uniform by compactness of the limiting finite matrices. If s is sufficiently large but s/J tends to zero, use the regular saddle region of the moving-wall proof with r_-=0, r_+^2=s/J, rho=sqrt(s/J). In this near-saturation setting the minus cluster consists of one face exactly fixed by the choice of resultant axis, the other cluster makes the uniform sphere of centered directions. After rescaling by rho its quotient is the regular compact projective space CP^(M-2) with uniformly controlled charts; the single remaining cluster has unit rescaled spread. The planar locus is its real projective locus (up to the smooth change in centered representatives), codimension d=M-2. The triangle-normal estimate W comparable to rho dist(x,L) still holds since the larger cluster contains distinct normalized slopes and the weighted means remove the same translation. Equivalently the exact centered-affine orbit coordinate gives the same regular link and the same transverse triangle derivative. The uniform Haar lower bound and full boost upper bound in the Gaussian range require J rho^2=s sufficiently large and are independent of the smaller cluster's cardinality. The planar test is obtained by opening two of the larger cluster faces; both available since M>=3. Thus exactly the same thin-tube estimate and genuine planar trial prove the stated gap order. Ratios not tending to single-face saturation are covered by the compact-margin result. This is NOT uniform in arbitrary valence or ratios allowing a face to stay at a bounded tiny spin while the others grow.
+
+The extra near-saturation family is important because missing only a few quanta of total recoupled spin is not the same as the noncollinear closed-shape assumption of an ordinary semiclassical state: the whole true intertwiner space can instead remain finite. The stronger numerical coefficient above is tetrahedral and pertains only to the displayed growing window, not to all s comparable to J.

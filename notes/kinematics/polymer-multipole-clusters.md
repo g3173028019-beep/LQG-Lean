@@ -1,0 +1,24 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Whole coalescing gravitational vertex clusters: dipole, quadrupole and higher scaling
+
+This continues the actual Gaussian massless 3+1 Minkowski covariance and smearing normalization in polymer-graph-smearing.md (H=1/(8π²)). The graph carries configuration holonomies of the real scalar at finitely many distinct positions x_i=X+h v_i with charges q_i, v_i∈ℝ³ fixed. Its regular vacuum matrix element is exp(−Q/2) with the *complete* covariance Q=∑ᵢⱼ q_i q_j C_r(h|v_i−v_j|). Coalesce duplicate labels before comparisons to a polymer charge network. This is a local test of a specified regular state, not a construction of a dynamical LQG vacuum.
+
+**A neutral cluster need not reduce to a two-site link.** At h=r², any nonzero total charge has characteristic tending to zero: Q=(H/r²)(∑q_i)²+O(1). If ∑q_i=0, the leading divergent common mode cancels, and
+Q=(H/3)|∑q_i v_i|²+error,  |error|≤(H r²/60)∑ᵢⱼ|q_iq_j| |v_i−v_j|⁴.
+Indeed ∑q_iq_j|v_i−v_j|²=−2|∑q_iv_i|², and the pairwise critical remainder is retained with its correct sign before summation. The limiting joint configuration character thus admits a transparent realization: one independent common Bohr-Haar phase, and a common real isotropic Gaussian gradient vector G with covariance (H/3)I₃. The latter couples only to the vector dipole ∑q_i v_i. Extra vertices do not give extra independent Gaussian gradient observables at this particular critical scale. If instead h=c r², replace v_i by c v_i.
+
+**Dipole-free matter probes have a different critical scale.** For a collinear triplet (+q,−2q,+q) at −h,0,+h the complete variance, not a fictitious independent-vertex product, is Q=2q²[4D(h)−D(2h)], D(s)=C_r(0)−C_r(s). From the actual third angular moment ∫₀¹(1−u²)³du=16/35 and the signed third Taylor remainder one finds, with P=h⁴/r⁶ and J=h⁶/r⁸,
+−16Hq²J ≤ 105Q−42Hq²P ≤ Hq²J.
+At h=c r^(3/2) the joint character approaches exp(−H q²c⁴/5) with variance error O(r). The h∼r² dipole scale would miss this response completely. For an arbitrary neutral dipole-free cluster M_ab=∑q_i v_i^a v_i^b, the critical quadratic coefficient is H[(Tr M)²+2 Tr(M²)]/30 in Q divided by h⁴/r⁶: this follows by expanding ∑q_iq_j|v_i−v_j|⁴, or spherical fourth-moment averaging.
+
+**General multipoles with a quantitative remainder.** Suppose all moments below order L≥1 vanish: ∑q_i(n·v_i)^j=0 for every direction n∈S² and 0≤j<L. Put t_L(n)=∑q_i(n·v_i)^L; assume it is not identically zero. With d_ij=|v_i−v_j| and normalized angular average ⟨·⟩,
+Q= [H/L!] h^(2L)/r^(2L+2) ⟨t_L(n)²⟩ + R_L,
+|R_L| ≤ H·(L+1)!/(2L+3)! · h^(2L+2)/r^(2L+4) · ∑ᵢⱼ|q_iq_j| d_ij^(2L+2).
+At h=c r^(1+1/L) the regulator-independent variance is H c^(2L) ⟨t_L²⟩/L!, and the remainder is O(r^(2/L)) at fixed cluster geometry and fixed charges. This sequence of distinct powers is for the stated massless three-space-dimensional Gaussian smearing, not a universal LQG exponent.
+
+To verify the factors, the angular Schwinger kernel has the Taylor expansion through L of
+C_r(s)=H/r² ∑ₖ (−1)ᵏ k!/(2k+1)! (s²/r²)^k,
+with absolute remainder bounded by the magnitude of its next term for every real s. This follows by Taylor's theorem for e^(−x), x≥0, and an ordinary integral on [0,1]. Its moments I_k satisfy (2k+3)I_{k+1}=2(k+1)I_k by integrating the explicit derivative of u(1−u²)^(k+1), which has zero endpoint values. Next, spherical symmetry gives |v_i−v_j|^(2k)=(2k+1)⟨[n·(v_i−v_j)]^(2k)⟩. In the signed double binomial expansion for k<L every term contains a killed moment. For k=L precisely the L,L term survives, with coefficient (−1)^L binom(2L,L). Substitution leaves H/L!, not H/(2L)! and not a square of the total span of the cluster. Positivity of the angular average follows because a nonzero real polynomial on the sphere is nonzero on an open patch.
+
+**Evidence levels.** Four fresh directly checked core leaves: PolymerClusterMultipoles ae2c9fc6fbec62b783bbbd8933b69742afa11e0b6a324c79cefaf613a1b045db (arbitrary lower-order cancellations and sole surviving L,L product via exact word multiplicities); PolymerSpatialDipoleLimit 801d40a77437cc00e38caeadd1bb858f2b92c5967cf61bdcdb00c243fe07be0c (actual arbitrary 3D cluster dipole and finite signed remainder); PolymerGaussianTaylorMoments cf9294d4729d05721c526789d2084ce2d5a149faf64cbbf344f77d88e66962b3 (all smooth polynomial primitive derivatives and angular moments using ordinary compact FTC); PolymerQuadrupoleScaling b945324540400fa1b95ace32c47cc3d18f7fa481cc1e9c2da649b686e6b93d80 (explicit two-sided third-order heat and triplet bounds). The general spherical integral, analytic Taylor remainders and distributional limiting statements are proved in this note; not reported as fresh Mathlib theorems. No claim of first discovery in the literature.

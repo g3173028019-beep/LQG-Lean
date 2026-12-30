@@ -1,0 +1,6 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Strict tetrahedron strong Lorentz limit — analytic candidate
+真实三双价通道加直接腿单4-simplex算子Q。四个固定正自旋j1,j2,j3,s严格多边形不等式。每个全积分特征值的强实Γ幂指数恰−9：c Γ^-9 I ≤ Q_γ ≤ C Γ^-9 log^D Γ I。上界是已有wilson-all-excited-spectrum的三活路径（Mφ两个Γ^-2，各端根一条真T_h的L² Γ^-2，三非零末端传输的r积分Γ^-3logΓ）。新的是所有形状方向无抵消的下界，从本来的完整正Gram提取而非在带符号振幅里偷截群。暂不报Γ⁹Q完整极限，也未含s=Σj的最大饱和。
+固定第一中点o，另两中点D,E及直接腿天球n。真实Q(I,I)=正归一∫φ(o,D)φ(o,E)φ(D,E)∥w_I(D,E,n)∥²，w=∫_x [⊗_{i=1}³ T_{j_i}(y_i,x)]⊗E_x^s(n) I dx。r>δ时各固定j压缩矩阵精确为 e^{±iγ j r} 的两支，首项Γ^-1为轴向±最高权相干投影、系数非零：把真实磁核∫_{−r}^r e^{iγju}sinh((r−u)/2)^l sinh((r+u)/2)^(2j−l)du除sinh(r)^{2j+1}逐有限指数展开。对r>δ，所有系数及有界中点D/E导数O(Γ^-1 e^-r)，故局部stationary可排除x→∞。选实际非共面闭合方向Σj_i n_i+s n₄=0，构造x*及三个有限中点和理想边界n使全正分支相位 S(x)=Σj_i d(x,y_i)+s b_n(x)梯度消失。Hessian Σj_i coth r_i(g−u_i⊗u_i)+s(g−vv)正定，四条相干的I值就是普通holomorphic SU₂ invariant评估。
+为了防全支相消，在正范数的D,E实变量上以均匀L²有界的半经典光滑频率滤波器挑目标共轭协向(j₂d_D r_{Dx*},j₃d_E r_{Ex*})。这是数学下界测试，非修改原振幅。两个不同、不同端点的测地线只在x*相交；其它x连无穷端都至少有一个D/E导数分离；近D/E碰撞时用另一坐标非驻相，近o两者同样。全H³尾乘三条传输e^{-3r}可积(dvol∼e^{2r})，末E_x^s L²(n)范数恒定。选择后σ₂,σ₃固定，另一σ₁在x*梯度非零。普通3D驻相额外Γ^-3/2，故w过滤后Γ^-9/2 e^{iγS_*} A · I(n_i)+O(Γ^-11/2)，A非零，邻域对D,E,n占正测度。严格多边形+互异射线可用SL₂平衡到闭合非共面密开形状；若I消失在所有这类形状，则由复群不变/全纯I≡0。选有限个测区跨越有限维的对偶，给统一最小本征下界。这是真实Lorentz单顶点，不是只证单边或有限boost。

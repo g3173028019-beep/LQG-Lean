@@ -1,0 +1,52 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Free HLL evolution entangles two distinct geometries within their identical definite positive AL-volume shells
+
+Two initially independent, zero-volume trivalent sources are placed at *opposite corners* of one material plaquette. The true free Hamiltonian can emit the same face from either corner. At each endpoint the actively grasped new geometry and the ungrasped, passive face cup have orthogonal shape components inside the SAME positive volume eigenspace. A clock evolution followed by a spin-and-volume herald which does NOT resolve these shapes therefore produces a Bell pair of distinct geometric vertices, with a calculable probability. This is not the earlier unconditional entanglement of two intersecting loop algebras at one four-valent site. Both unreplaced dust clocks, β>0, fixed microscopic ħ and sufficiently large finite |λ|=|2Λ/κ| are covered.
+
+## The two sources and the physical shape qubit
+
+Use the positive-octant trivalent theta at A=(0,0,0) of canonical-dust-strong-volume-transfer.md. Its other endpoint has a missing axis. At B=(0,−1,−1) use the copy transformed by the proper π rotation (x,y,z)↦(x,−y,−z), followed by translation. The two networks have disjoint vertices and edges; their normalized spin states are independent. Their respective outward y,z face is now the SAME elementary square F in the x=0 plane. Its edges are initially all empty; the other two corners are empty. Every old volume is exactly zero; only A and B can have an active h on the input Ψ.
+
+On the spin assignment obtained by adding F, each source has one j=1 edge along +x, and two pairs of j=1/2 along ±y and ±z. Label the symmetric halves of the x spin by 0,1; the old transverse spins by 2,3 and the new ones by 4,5. The signed grasp at either end is Q=(i/4)D, up to local orientation convention. Here D represents (J₀+J₁)·[(J₂−J₄)×(J₃−J₅)] in the same magnetic commutator convention as canonical-dust-spontaneous-volume.md. Let f be the old trivalent singlet times the ungrasped new 4–5 singlet cup. Let a be the unnormalized true exterior coframe output; its new pair is a triplet. The actual six-index kernel computes, with b=−Da,
+    D f=2a,    D a=−b,   D b=64a,
+    ||f||²=24, ||a||²=192, ||b||²=12288,
+    ⟨f,a⟩=⟨a,b⟩=0,   ⟨f,b⟩=384.
+Thus both normalized a and b have Q²=4, so V=v=ν√2. Write |a⟩ and |b⟩ for these normalized orthogonal shapes. The normalized passive cup projects onto this positive shell as |b⟩/√2, while the entire active output is |a⟩. The remaining half of the passive norm lies at volume zero. The Gauss-invariant space has dimension three: four transverse half spins contain spin one with multiplicity three, which is paired with the x spin one. This independently confirms that no additional positive shape was silently removed by the volume measured here.
+
+These are two actual geometric measurables, not an externally attached qubit. Let P_v be the true AL projection on the positive shell at that node and P_s the singlet spectral projection of the new two-leg pair Casimir. In the fixed Gauss spin assignment P_s=|f_normalized⟩⟨f_normalized|. Hence P_v P_s P_v=(1/2)|b⟩⟨b|, and Z=P_v−4 P_v P_s P_v is precisely the shape Pauli Z. With local orientations known, Q/2 is the other Pauli axis, sending |a⟩ to −i|b⟩, |b⟩ to i|a⟩. Their commutator gives the third shape axis. These operators act on distinct vertex magnetic half-edge algebras and commute across the two sites. A normalized linear combination on the shell can be extended as a bounded detector outside it.
+
+## Two indistinguishable alternatives of the original proper-time Hamiltonian
+
+Let P fix the final spin assignment (exactly F added) and the two positive local volumes; all other occupied intertwiners are then unique. Its four target vectors are |aa⟩,|ab⟩,|ba⟩,|bb⟩, with the same remaining spin network. In C_AΨ projected on the one-face parity, only the original Euclidean term survives; its unprojected magnitude k is the positive calibrated exterior scalar matrix element of the single trivalent emitter. It gives |a⟩ at A and the normalized passive f at B. Although the two functions meet at B, the old B network shares NO EDGE with the added plaquette. Normalized PW contraction at that site simply tensors the two incident singlets. Similarly C_B gives passive f at A and |a⟩ at B. The two emitter norms coincide by proper cube symmetry. The Lorentz two-face words and their adjoints cannot impersonate F, as in the original parity calculation. Therefore
+    P(C_A+C_B) Ψ = (k/√2)(|ab⟩+e^(iφ)|ba⟩)
+for a fixed basis-convention phase φ. It is not an incoherent sum. Removing the phase by choosing the two local shape axes does not require a gate during free evolution.
+
+Now take G=H_λ/|λ|, ε=1/λ and scaled time τ=|λ|t/ħ. On the initial network ||GΨ||=O(sqrt|ε|), because only the two initially zero-volume emitter roots can act. On any unit vector Φ in the four-dimensional test shell, both local source volumes are v>0 and no further star can act. Thus ||(G−2v)Φ||=O(|ε|), uniformly on that shell, by the actual fourth-power spectral bound. Testing the two zero-to-positive transfers separately on Φ gives
+    P G Ψ = ε P(C_A+C_B)Ψ+O(|ε|^(3/2)).
+The estimates are for the original signed-word closures and nonpolynomial local fourth roots, as in canonical-dust-spontaneous-volume.md; conjugating a free scalar into a two-state effective Hamiltonian would not justify them. Integrating the full unitary once and replacing the testing phase on this small shell yields on bounded τ intervals
+    P e^(−iτG)Ψ
+       = [(e^(−2ivτ)−1)/(2vλ)] (k/√2)(|ab⟩+e^(iφ)|ba⟩)
+          +O_T(|λ|^(−3/2)).
+Indeed the time-integrand error is bounded by |τ| O(|ε|) ||GΨ|| in each of four components. No truncation is put on the actual intermediate dynamics or on spins elsewhere.
+
+At t=πħ/(2|λ|v) the success probability of the spin/volume herald is
+    p = k²/(λ²v²) + O(|λ|^(−5/2)) >0
+for sufficiently large finite |λ|. Conditional on that herald the two geometric vertices are O(|λ|^(−1/2)) in trace norm from the maximally entangled shape state (|ab⟩+e^(iφ)|ba⟩)/√2. The same v, and hence the same actual AL-volume reading, occurs at both vertices in BOTH coherent alternatives. Using the shape axes from the true pair Casimir and signed grasp gives the usual optimally chosen CHSH value tending to 2√2 (and >2 already at some finite couplings). The herald is defined before choosing these axes and does not test which source emitted. This is not a loophole-free spacelike Bell experiment nor an unconditioned CHSH claim. It distinguishes quantum geometries with identical volumes, rather than interpreting a difference of classical random volumes as entanglement.
+
+All constants apply on arbitrarily large enclosing graphs and in the vacuum-reference infinite operator from canonical-dust-infinite-proper-time.md, since H acts on the compact input and test by the same two local roots. If literal infinite exterior spin interrogation is undesirable, fixing the spin assignment only inside successively larger boxes gives strong convergence on the actual evolved vector to the stated herald. At a chosen finite coupling with strict Bell witness margin, a sufficiently large finite box has positive success probability and retains that margin by continuity of the normalized conditional state. No time-intermediate measurement is required.
+
+Lean verifies the passive and active six-spin magnetic calculations, the half-shell probability and the shape-axis normalization. The proper-time shell comparison, the conditional state and physical error bounds are analytic.
+
+## Unconditional spatial-cut entanglement can be certified without dropping failed trials
+
+Take two laboratories separated between A and B, each containing one of the initially disjoint emitter networks. Use the gauge-invariant vertex/intertwiner observable algebras, with edge spin as a shared classical sector label across a cut. Equivalently embed the spin-network basis isometrically into the product of the two vertex Hilbert spaces by keeping the two equal spin labels of a crossing edge; no magnetic edge-mode entropy is being used as a witness. The initial state, with empty crossing edges, is a product for this bipartition. The success condition P of the preceding experiment factorizes into local spin and invariant-tensor/AL projectors in the two labs: either end can read a boundary link's spin. All such reads are fixed independently of later shape-axis choices.
+
+Choose local axes absorbing φ, and assign score ZERO whenever either local spin/volume condition fails. On the joint positive shape block use the real observable
+    W=(I+Z⊗Z−X⊗X−Y⊗Y)/4
+      =(|u⟩⟨u|)^(T_B),   u=(|aa⟩−|bb⟩)/√2 .
+The local shape axes are the recoupling/signed-grasp operators above (the remaining axis follows from their commutator). On a product vector x⊗y, twice the expectation is |x_a conjugate(y_a)−x_b conjugate(y_b)|², hence nonnegative. Extending by the factorized zero-score filters preserves this property for all separable states, and makes it a decomposable partial-transpose witness; the two labs only compare classical records. In particular this does not mistake a correlated random boundary spin for quantum shape entanglement.
+
+On the FULL normalized state after the original free evolution the *unconditional mean score*, including every failed trial, is
+    ⟨W_full⟩=−k²/(2λ²v²)+O(|λ|^(−5/2))<0 .
+The finite-time premeasurement state is therefore NPT across the two spatial labs. In finite graph Hilbert spaces this lower-bounds the entanglement negativity by −⟨W_full⟩: the transposed witness is a positive contraction, so its negative expectation cannot exceed the negative trace weight of the partial transpose. The same finite-rank test defines a lower bound on the infinite graph without presuming its entire partial transpose is trace class. By increasing finite local test boxes in the two labs, the mean score tends to that of the infinite filter; some finite box already retains the negative sign at the chosen finite coupling. The unconditional statement is for two spatial labs, possibly containing more spins than the two central vertices. It does NOT assert an unheralded CHSH violation or NPT of the reduced state obtained by discarding every other vertex without reading its spin sector.

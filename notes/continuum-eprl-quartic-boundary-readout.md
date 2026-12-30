@@ -1,0 +1,35 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Exact nonlinear metric curvature coordinate and a genuine quartic weak-field readout
+
+The regular finite four-cell ball has one nonlinear intrinsic boundary obstruction to flat development, not merely one linearized stress. Two explicit physical preparations can consequently have exactly the same first variation, are indistinguishable in the usual 1/sqrt(λ) metric window, yet produce **distinct finite limits** of the actual EPRL amplitude on a larger λ^(−1/4) tangent window. The regular four-cell result is unconditioned internally. The twelve-cell comparison retains the physical central geometry measurement of packet 230. Neither needs a face-by-face modification of the EPRL action, an ad hoc length-only path integral, or a fixed-deficit stationary phase assumption.
+
+## Compute the true SO⁺(1,1) holonomy from nineteen measured squared lengths
+
+Put A at the origin. The two differences B−A,C−A span a spacelike plane with intrinsic Gram G. For each rim vertex i define the two covariant tangential projections
+    b_i=((s_Ai+s_AB−s_Bi)/2,(s_Ai+s_AC−s_Ci)/2).
+The scalar products of their actual tangential components are T_ij=b_i^T G^(−1)b_j. The complementary plane has Lorentzian signature (1,1); ρ_i²=s_Ai−T_ii is strictly positive at this chart. On neighboring rim vertices write
+    c_ij=σ_iσ_j [(s_Ai+s_Aj−s_ij)/2−T_ij]/(ρ_iρ_j)
+with fixed spatial sheet signs σ=(+,-,-,+). The values all exceed one on a regular open neighborhood. In oriented cycle order 12,23,34,41 the signs of rapidity difference are (−,+,−,+). The continuous real sum
+    K(s)=−arcosh(c_12)+arcosh(c_23)−arcosh(c_34)+arcosh(c_41)
+is the oriented Regge boost of the central ABC hinge, up to common transport orientation. Indeed on each real simplex normal vectors may be written σ_i ρ_i(sinh θ_i,cosh θ_i). Its endpoint difference θ_j−θ_i is precisely the signed term above. Across each physical tetrahedron ABCi a common rapidity offset aligns the two copies of the nonnull normal vector. Following around the hinge therefore accumulates exactly K. Moreover K=0 iff on this oriented branch the four intrinsic simplices have a common Minkowski development: choose the first θ, successively integrate the three differences, and the fourth closes precisely as stated. This is a local finite-geometry statement before large-spin analysis; orientations outside this connected chart are not classified by it.
+
+At the reference, d=1/4 and a=d/64=1/256. All c equal (1+a²)/(1−a²), sinh of their positive arcosh is 2a/(1−a²). Independently differentiating the above nineteen-length expression gives the complete true gradient dK=−8 ell/315 (lexicographic ell in packet 231). In particular ∂K/∂s_14=−64, hence the old physical marked derivative is K'=1/2=2d. The Python replay independently forms exact Taylor jets of G, all T and ρ, and every actual arcosh term. All nineteen rational derivatives coincide; no boost logarithm was numerically differentiated.
+
+## Same tangent, different physical experiment
+
+Move only B by p/16 in the x direction of the original Minkowski development, a spacelike displacement perpendicular to ABC at p=0. Its true linearized metric v changes just the four B-rim squared lengths by (−1/8,+1/8,+1/8,−1/8); indeed ell.v=0. The *actual flat geometric path* s_F=s_0+p v+p² q includes q=1/256 in all six B-incident edges (AB,BC and four B-rim), zero elsewhere. It remains an exact development and K(s_F)=0 for every sufficiently small p. Prepare instead a boundary coherent state for s_T=s_0+p v, using its actual intrinsic areas/normals. It is equally admissible as Dirichlet data, but omits the six physical quadratic terms. The exact four-rapidity calculation yields
+    K(s_T)=−143 p²/288+O(p³),   K(s_T)/(2d)=−143 p²/144+O(p³).
+The same coefficient follows independently from dK(q)=(-8/315)(−5005/256)=143/288, since s_F is flat. Thus this is curvature in the true discrete geometry, not an artificial quartic replacement in the microscopic action.
+
+## Uniform two-scale limit of original amplitudes
+
+Set p=κ λ^(−1/4), fixed κ. Use the true flat s_F(p) as a moving background; the *entire residual intrinsic deformation* s_T−s_F=−p²q is now precisely of order 1/sqrt(λ). This avoids a false truncation of the phase λS directly in p, for which cubic pure phases would not be small. On a fixed compact regular patch all coarse Hessian determinants or refined normal determinants, parity-selection gaps and the noncompact tail estimates are uniform. The normal susceptibility, flat measure/determinants and gradient of K are smooth in the background and tend to the previously certified values. Holonomy K and 18 bona fide local flat coordinates form a smooth chart since ∂_14 K≠0. Hence the limiting physical transverse source is −143κ²/144 in the calibrated k units of packet 228; the tangential part produces no limiting modulus loss. The on-shell phase and exterior roundoff phases need not converge; we compare moduli.
+
+One explicit comparison using genuine states: at both preparations conjugate the exterior spin packets by the exterior dihedral phases of s_F(p); these are true boundary transfers independent of the inner vertex. Choose their squeezed spin width λ^(1/4) as before. The residual phase mismatch is O(p²), the product with that width is o(1), and all unwanted parity branches still have the uniform finite phase gaps. For the refined instrument transport its four relational target readings with the centroid of s_F(p); the nearby marked data lie only O(p²) away, negligible versus meter width λ^(−1/4). More explicitly a single fixed instrument per pair uses the area combination and target of the *same moving flat reference*; the nearby distinct intrinsic state does not require externally knowing its actual interior position. The other positive coarse shape/area acceptances are fixed in a regular tube. Thus no unwanted damping at order one arises merely from mistuning the measurement while moving along the flat tangents.
+
+The full modulus ratio for s_T against s_F on this real experiment is
+    exp[−(D/2)(143/144)² κ⁴].
+For κ=4 it is in (0.86559,0.86560) on the four-cell and in (0.72148,0.72150) for the measured twelve-cell. A genuinely flat trajectory with the same tangent has no such loss. This does not compute the unrestricted twelve-cell amplitude, a finite nonshrinking curvature path integral, or a continuum critical exponent; the fourth power is the observable response of a quadratic contact with the real flat Dirichlet locus.
+
+Kernel scope: EPRLQuarticBoundaryReadout.lean checks Lorentz chord scalar arithmetic, the physical stress/normalization coefficient, and the exact rational alternating-series endpoint enclosures for the two contrast intervals. The independently replayable exact rapidity jets are in continuum-eprl-boundary-curvature-jet.py. The finite geometric equivalence, moving-background argument and asymptotic integration statements are analytic.

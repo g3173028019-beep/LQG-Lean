@@ -1,0 +1,23 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Which phases of the near-null 4-simplex are the actual signed Regge geometry?
+
+For the same real spacelike-facet first simplex the complete boundary *signed real rapidity* part of the Lorentzian Regge action can be evaluated independently of the compact or noncompact spin-foam saddle. Define S_geom(d)=Σ A_ab(d) Θ_ab(d), with true positive proper areas, and S_spin=Σ j_ab Θ_ab, same true angles and globally shared j=1+ceil(n³ A) at d=n⁻². The initial orientation is the same as the large directed K5 flow; simultaneous reversal negates both. This is the one-simplex boundary term (Barbero/units not included): discrete time-orientation/thin-wedge π phases, the quantum transport determinants, and partition-function interference are not part of this real number.
+
+The two answers are:
+n³ S_geom(n⁻²) = C_geom/n+O(n⁻⁵),
+S_spin = Δ_n (u_C−u_A) − 229/(10752 n)+O(n⁻²),
+where u_A=atanh(−15/424), u_C=atanh(15/256), and
+C_geom=−229/10752+[14956219 atanh(15/256)+41117179 atanh(15/424)]/109670400
+=−0.0000294482008552… .
+The signed-rounding charge is Δ_n=−1 for even n not divisible by three, otherwise zero. A physical EPRL Regge phase multiplies the latter by γ. Replacing j by the true SU(2) area eigenvalue sqrt(j(j+1)) changes neither the order-one branch nor the 1/n term; the seven leading big angles sum to zero and every small angle is O(n⁻²). The area spectrum and j differ by a half on each face, but that constant shift does *not* induce the order-one branch. That branch is due to the one *signed* integral imbalance. Although this simplex has diverging n² four-volume in Planck units, its rounded real boundary action need not grow; the timelike Cartan angle alone gives neither a large geometric phase nor the normalized full quantum amplitude.
+
+**Check directly against actual normal geometry.** In scaled affine coordinates the five facet time planes have gradients (P_i^x,P_i^y,C_i):
+(3/3392,−15/424,−15/424), (1/448,3/56,0), (−1/256,0,15/256), (−1/64,0,0), (1/64,0,0).
+In the physical slope replace P_i by d P_i, hence future-normal relative cosh is [1−C_i C_j−d² P_i·P_j]/sqrt[(1−C_i²−d²|P_i|²)(1−C_j²−d²|P_j|²)]. On each oriented large link use the graph A→B,A→C,B→C,C→V,C→W,V→A,W→A so that Θ_ab at d=0 is u_b−u_a. These are genuinely nonzero limiting normal differences. Its d² coefficient is exactly
+H_ab = [−P_a·P_b+(1−C_a C_b)(|P_a|²/(1−C_a²)+|P_b|²/(1−C_b²))/2]/(C_b−C_a).
+The seven leading large areas weight this coefficient to Σ A₀H=229/10752. On the three small links use the signed normal of the actual projected two-plane; for a<b it is (−1)^(a+b−1) times the spatial cross product of the ordered remaining triangle edges, normalized. Their leading signed angles Θ=d ω+O(d³) give weighted leading aω equal to −5/168,−51/1792,1/64 (edges BV,BW,VW), summing to −229/5376. In particular 2Σ A₀H+Σ aω=0 verifies the original simplex's signed Schläfli differential at this order without assuming it from continuum gravity.
+
+**Why the two coefficients differ.** Direct Lorentzian triangle Grams give A=A₀+A₂ d²+O(d⁴) on the seven large links. Their weighted angle coefficient Σ A₂(u_b−u_a) equals [14956219 atanh(15/256)+41117179 atanh(15/424)]/109670400; it nearly cancels the other geometric d² terms. In the rounded sum, by contrast, each large physical j equals n³ A₀+q_(ab,n) with bounded q, since the true shift n³(A−A₀)=O(1/n) and the leading fractions have denominator 24. The q's combine at zeroth dihedral order into precisely Δ_n(u_C−u_A) by the signed four-node balance, while the smooth A₂ term does not survive integer rounding. The three small j=n a+O(1) multiply Θ=dω+O(d³). This leaves Σ A₀H+Σ aω=−229/10752 in the 1/n coefficient. The preceding K5 soft channel's residual axial phase exp(iγ(r_A−r_C)) on the rare branch thus has a concrete classical comparison at the actual reconstructed frames; its additional transfer p(r_A−r_C) is not a classical boundary-area contribution.
+
+[Original large-spin distinction between geometric action and Hessian/transport](https://arxiv.org/abs/0907.2440). The original normal-dot finite calculation independently checks all ten actual angles along both rounding branches. The Lean kernel certificate covers the seven rational d² normal derivatives, three small weighted angles and their Schläfli cancellation; Taylor expansions and phase interpretation are analytic.

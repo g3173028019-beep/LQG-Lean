@@ -1,0 +1,40 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# All continuous local Brown rest-energy laws, entropy loss and its timing cost
+
+Model: original positive physical Hamiltonian H=Σh_v on the finite regular SU(2) cubic HLL graph with β=1, Λ=0 and the sufficiently large even periodic sizes of canonical-dust-material-total-only.md. This sharpens canonical-dust-nonlinear-material.md beyond power series: **even arbitrary continuous laws F_v:(0,∞)→ℝ give a conserved sitewise sum on all regular timelike trajectories only if F_v(h)=c h+c_v with one common c.** No limits, derivatives, growth bounds or analytic continuation of the unknown F_v are assumed. Inter-site charges are not classified, and there is no claim that a fixed smooth continuum field has this obstruction in its fine limit.
+
+## 1. The physical wall makes every analytic-on-interior solution analytic through zero
+
+Near the previously certified single-vertex wall at i take any REAL ANALYTIC transversal in the positive-volume regular Gauss chart with R_i=r as coordinate, others R_j>0, h_j=√R_j and u=√r. This chart exists since {R_i,H_reg}≠0. It is a family of initial data, not an assumption that proper-time trajectories are analytic through contact. Write Ω_ij={R_i,R_j}, c_j=Ω_ij/(4h_j), A=Σ_{j≠i}c_j and d_j=Σ_{k≠i,j} Ω_jk/(4h_j h_k). Then A(0)≠0; all these and h_j are real analytic in r near zero. The physical equations at each initial datum read \dot h_i=A/u and \dot h_j=−c_j/u+d_j. For a collection of laws analytic on the positive half-line with a conserved sum, this implies
+    A(r) F'_i(u) = Σ_{j≠i} F'_j(h_j(r)) [c_j(r)−u d_j(r)].
+The right hand side divided by A(r) is analytic as a function of u through 0, evaluated at r=u². Integration on the real line gives the same for F_i itself, including a finite additive constant. Translate to every site: analytic-on-interior generators automatically meet the prior checked-stencil classification. The proof did not differentiate F at the wall or invoke complex monodromy of an arbitrary nonsmooth law.
+
+## 2. No continuous local change of calibration can hide outside the analytic class
+
+Set G_i(x)=F_i(e^x) and allow complex-valued continuous functions for the proof. Let V be the linear subspace of all vector functions G in C(ℝ,ℂ^M), M=number of sites, satisfying for every regular physical trajectory segment z→z' the identity
+    Σ_i G_i(log h_i(z)) = Σ_i G_i(log h_i(z')).
+This is a closed subspace in the uniform-on-compacts topology, since each identity uses finitely many continuous point evaluations. It is invariant under every real translation: the actual holonomies-fixed momentum dilation δ_{s²} scales the canonical symplectic form by s², the local and total Brown generators by s, and takes Φ_t z to Φ_{s t} δ_{s²}z. All Gauss, timelike and volume regularities are retained. Thus arbitrary positive and negative log shifts occur among genuine regular physical segments.
+
+Apply the finite-vector, real-line theorem of F. Parreau and Y. Weit, Bull. Soc. Math. France 117 (1989), 319–325, specifically its theorem on p.319: https://smf.emath.fr/system/files/2017-08/smf_bull_117_319-325.pdf#page=2 . It says the vector exponential-polynomials belonging to V have dense linear span in V (this is in one real log-scale variable and finite target dimension, not a synthesis assertion in several scale variables). Each generator pulls back to F_i(h)=h^λ P_i(log h) with λ complex and P_i a polynomial. This is real analytic in h>0. Section 1 forces analytic extension through h=0 for every component; apply the prior complete Taylor-degree classification separately to real and imaginary parts. The entire generator therefore lies in the fixed finite-dimensional subspace of functions G_i(x)=c e^x+c_i. That subspace is closed and exists in V by conservation of total H. Density proves the full claim. This uses an external established theorem only for the scalar parameter log scale; the HLL kernel needed to identify its physical solution space is supplied by the actual graph calculation, not assumed.
+
+## 3. Observable consequence for informational readouts of an actual material clock
+
+On a classical positive trajectory, P_i=h_i/H. For every real α>0, α≠1, the Rényi entropy of the material-site distribution is not universally conserved (use its strictly monotone relation to Σh_i^α at fixed H). The Shannon entropy is not conserved either, since S=log H−Σ h_i log(h_i)/H. These are purely the information in the measured site label; they are not entanglement or thermodynamic entropy. For any fixed quantum ℏ>0 and t≠0 the same universal-invariance claims fail for the distribution p_i=tr(ρ B_i) of the original heat-defined positive site POVM on the nonvacuum sector. Indeed invariance at a single nonzero t for all states would persist at integer powers; the exact homogeneity and rescaling of the true U in canonical-dust-material-total-only.md and convergence of all site probabilities on fixed-time interior packets then contradict the classical change. Entropies are continuous on the finite probability simplex; α=1 is the Shannon case, not the constant first moment. This does not assert an entropy-production sign for all states.
+
+There is a measurable sign and rate on the incoming isolated wall orbit itself. Let δ=t*−t, κ=−{R_i,H_reg}_*>0, c=√κ/H, with H>0 constant. The true physical orbit is analytic in u=√R_i on the positive side, so p_i^cl=c√δ+O(δ), \dot p_i^cl=−c/(2√δ)+O(1), p_j^cl=p_j^*+O(√δ), \dot p_j^cl=O(δ^{-1/2}) and p_j^*>0 for j≠i. Consequently
+    S(t)−S(t*)=(c/2)√δ log(1/δ)+O(√δ),
+    I_Fisher(t)=Σ(\dot p_j)^2/p_j ∼ (c/4) δ^(−3/2).
+The proper-time Fisher distance to the wall is nevertheless finite. Both are strict one-sided predictions of the original timelike graph in its actual material proper time, rather than assumptions about extending the Brown chart beyond it.
+
+## 4. Quantum time resolution and necessary spectral tail
+
+Let B_i be exactly the material-site POVM effect of the original graph, U(t)=exp(−it Hhat/ℏ). At every ℏ>0, for any pure or mixed input and real energy center a, positivity and U being unitary give
+    |√p_i(t')−√p_i(t)| ≤ ||(U(t'−t)−exp(−ia(t'−t)/ℏ))ψ||
+on a purification, with the same true Hhat on the physical factor. For finite variance the bound is ≤ |t'−t|ΔHhat/ℏ, taking a equal to the spectral mean. At the two strictly timelike times with remaining intervals δ and δ/16 the ideal amplitude gap is asymptotic to (√c/2)δ^(1/4). Thus any sequence of states resolving both intensities to o(√δ) must have
+    ΔHhat ≥ (8/15−o(1)) ℏ√c δ^(−3/4).
+For finite resolution, requiring the first intensity ≥(3/4)c√δ and the second ≤(5/16)c√δ already forces ΔHhat>(16/75)ℏ√c δ^(−3/4). This is a two-time necessary bandwidth, without assuming that an exact zero-probability quantum state exists at the wall. It does not prove uniform semiclassical propagation or sharp attainability.
+
+A single fixed state cannot reproduce this classical square-root probability through arbitrarily close regular times with finite spectral moment ∫|E−a|^(1/2)dν. For any 0<s<1 with ∫|E−a|^(2s)dν finite the same norm is o((Δt/ℏ)^s), by dominated convergence for |exp(−iy)−1|²/|y|^(2s); at s=1/4 this contradicts the two-time amplitude gap above. More explicitly, for all sufficiently small δ the two-time observation would require ∫ min(4,[15δ(E−a)/(16ℏ)]²)dν ≥ C c√δ for a constant C>0. Taking R=16ℏ/(15δ) and using E[min(1,(|E−a|/R)²)] = 2R⁻²∫₀ᴿ x Pr(|E−a|>x) dx implies the tail cannot be o(R⁻¹/²). No spectral absolute continuity, independent local moment operators, or extra nonphysical regularization is used. This is an obstruction on the readings of the existing positive H, not an ultraviolet mode-count prediction.
+
+**Status:** analytic physical and functional-analytic arguments (including the cited spectral synthesis); companion core Lean verifies finite wall-partner elimination with no dropped regular terms and rational robust two-time sizing. Not a Lean proof of the continuum or of spectral synthesis.

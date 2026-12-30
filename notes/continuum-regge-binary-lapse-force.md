@@ -1,0 +1,39 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# No choice of the two neutral end clocks freezes the binary: a native edge-force test
+
+Two independent shape variations can reject *every* end-normalized maximal lapse of a neutral two-hole Brill–Lindquist solution, with a strictly positive sharp limiting normalized force. The Hamiltonian scalar and all of its conformal metric rows are already exactly solved at finite mesh. This compares directly with the previously checked static neutral single throat and extremal charged multicentre balance; an arbitrary choice of a clock failing would not distinguish them.
+
+## Exhaust the bounded normalized continuum clocks, not merely two candidate lapse profiles
+
+At time symmetry in vacuum, the scalar condition is R(g)=0, while the static ADM equation requires Hess_g N=N Ric_g. Its trace is Δ_g N=0. In the two-centre data ψ=1+u+v, u=a/|x−x₁|, v=b/|x−x₂|, this trace equation is exactly Δ(ψN)=0 away from the punctures. Let N→1 at the common asymptotic end and tend to possibly different finite constants α,β at the two puncture ends. Then q=ψN=1+αu+βv. Indeed subtract these monopoles: a harmonic residual o(1/r) near each isolated puncture is removable, and the residual decays at infinity, so it vanishes. Thus no smaller symmetric-clock ansatz or sign is being assumed.
+
+With derivatives in the marked Euclidean chart, set
+ B_ij(f,k)=f k_ij+k f_ij−3(f_i k_j+f_j k_i)+2δ_ij ∇f·∇k .
+Because both ψ,q are harmonic, the conformal Ricci and Hessian formulas give the exact symmetric identity
+ B(ψ,q)=ψ²(Hess_g N−N Ric_g).
+At K=0 this is also −ψ² ∂_t K in the standard shift-zero ADM convention. The pure monopoles B(u,u)=B(v,v)=0 (use Hess(1/r)=(3nnᵀ−I)/r³), so the tensor is (1+α)Hess u+(1+β)Hess v+(α+β)B(u,v).
+
+Near the first puncture write v=v₀+g·x+O(r²) after translating the centre; g≠0. The leading r⁻³ term requires 1+α+(α+β)v₀=0. Choose a ray n perpendicular to g and inspect its mixed ng component. After subtracting the leading term the coefficient at order r⁻² is 3a|g|(α+β): the linear term of v Hess u vanishes on the ray, Hess u has no mixed ng entry, u Hess v is O(r⁻¹), and the mixed gradients give the stated term. Hence α+β=0, then α=−1. The leading term at the other end likewise gives β=−1, contradicting α+β=0. This holds for all strictly positive a,b and distinct centres. With one centre the choice −1 gives static Schwarzschild exactly. This is a small explicit binary instance of the established nonexistence of regular static vacuum multiple-black-hole exteriors, not a new general nonexistence theorem; see [Bunting and Masood-ul-Alam (1987)](https://inspirehep.net/literature/2930502). The elementary calculation addresses bounded lapses on the given punctured initial data and does not require assuming that either lapse zero set was a horizon.
+
+## A separated pair of physical forces which cannot simultaneously vanish
+
+Scale the coordinate half-separation to one, the two centres to z=±1 and a=b=1/2. Let p=(α+β)/2. Define two normalized observations
+ X=B_zz(0)/2,   Y=27[B_zz(2 e_z)+B_zz(−2 e_z)]/56 .
+Both are unchanged by interchanging the inner clocks. On the axial line, B_zz=ψ q''+q ψ''−4ψ'q'. For the even part f=u+v they equal (1+p+2pf)f''−4p(f')² before normalization. At 0 the three f jets are (1,0,2); at 2 they are (2/3,−5/9,28/27). Consequently
+ X=1+3p,   Y=1+8p/7,   21Y−8X=13 .
+In particular inf_{α,β} max(|X|,|Y|)=13/29: the lower bound is the triangle inequality on the last identity and p=−14/29 attains the opposite bounds. Any odd lapse drops out of these two tests, even if it is arbitrarily large. The figure 13/29 uses the two specified physical-probe normalizations and length units; it is not a universal binary acceleration.
+
+## Recover both forces from the unsmoothed Regge action
+
+Use an inversion-symmetric grid-aligned box with two small grid-aligned puncture excisions and a refining Freudenthal mesh. Prescribe ψ on its boundary and take the locally unique nearby nonlinear solution y_h from continuum-regge-schwarzschild-throat.md. For each basis harmonic q in span{1,u,v} vary the metric boundary factors to ψ+tq and differentiate the actual solved family, w_h=∂_t y_h(0). It exists on a fixed complex t disk for each basis direction, by the same small-ball Hessian argument of continuum-regge-static-lapse-smarr.md. The sampled data remain harmonic, nonzero and uniformly smooth there; no charge term is needed. Thus w_h converges to q with the previous energy/strong gradient estimates, H(y_h) w_h=0 exactly on free nodes, and N_h=w_h/y_h is the actual finite variational lapse. Linear combinations after solving the three basis directions are exact, not finite differences. For these boundary traces both the scalar and the independent conformal stationarity rows vanish, but the remaining unconstrained spatial shape variation is physically necessary.
+
+Use E_N=Σ_e ε_e ℓ_e(N_i+N_j)/2 on the actual edge lengths with the true boundary term. The original face-normal jumps and hinge variations of continuum-regge-static-independent-edges.md, Eq. (1), give on each fixed smooth symmetric test S
+ 2 δE_N[S] → ∫ sqrt(g) (Hess_g N−N Ric_g)^{ij} S_ij dx.
+The raw convergence applies here: the free harmonic ψ+tq family provides the O(h²) weighted-energy and near-neighbour bounds for both y and its derivative, and the neutral geometric star/angle Taylor formulas did not use the Schwarzschild radial symmetry. Choose S_zz=ψ⁴ φ, other entries zero; the limit is then ∫B_zz φ dx, since g=ψ⁴δ. To implement S on the actual independent squared edges, integrate the prescribed covariant tensor along each reference edge in the standard Regge interpolation (average of its quadratic form on the marked edge vector). Localization is a probe, not smoothing of the original deficit angles, jump measurements or action.
+
+Replace each point in X,Y by the same compactly supported unit-integral even bump of radius ρ, with disjoint small supports, and use 2δE for each integral. Central inversion preserves the Freudenthal triangulation, excisions, exact solved metric (uniqueness in the small ball), and the two bump tests. It exchanges the puncture clocks; therefore their odd part cancels **at every mesh**. For fixed ρ the finite readouts X_{h,ρ},Y_{h,ρ} are affine in p, with coefficients converging by the preceding three fixed basis estimates. For two affine functions A+kp and B+lp with k,l>0 their minimized max norm equals |lA−kB|/(k+l); evaluate at p=−(A+B)/(k+l) and use the triangle inequality for the opposite bound. Slopes here stay positive as ρ then h are sufficiently small. This gives the *uniform*, order-of-limits statement
+ lim(ρ→0) lim(h→0) inf_{α,β} max(|X_{h,ρ}|,|Y_{h,ρ}|)=13/29 .
+In particular, at sufficiently small fixed ρ all fine grids reject the entire two-end clock family by a positive bound (>0.4 is possible). The endpoints need not have bounded clocks uniformly in h. The finite controls on the artificial boundaries are the traces of all regular, bounded-at-ends continuum candidates; arbitrary unrelated boundary oscillations on a finite box are not excluded. Nor is an exact unsteady spacetime evolution of the native four-dimensional simplicial action being claimed.
+
+The original [Brill–Lindquist construction](https://doi.org/10.1103/PhysRev.131.471) and static uniqueness are precedents. The kernel scope is the cross-multiplied monopole/axial identities, two force weights and their exact incompatible end equations. The smooth classification, native Regge convergence and uniform limits are analytic. The small rational jet replay covers symmetric and explicitly asymmetric choices including the optimizing p; no full project run or black-hole simulation is required.

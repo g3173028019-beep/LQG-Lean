@@ -1,0 +1,30 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Physical inverse-density form, exact all-site Green kernel, and the coherent inverse domain
+
+The older sLQC files QuantumDensityInverseMoments and QuantumDensityInverseDomain already prove the lowest-volume inverse-form moment and divergence of its second inverse moment in density normalized to [0,1]. QuantumDensityToroidal, SoftEdges, EndpointPolys and VolumeLaw establish the underlying Jacobi and soft-edge machinery. In the negative-exponential **coupled** model the same geometric observable enters the genuine [conditioned clock law](lqc-full-late-geometric-density-distribution.md). The results below concern its actual all-site response, selected physical-state class and coherences. Do not interpret the observable inverse as the zero-energy inverse of the Hamiltonian constraint.
+
+Let ρ=c²(2I−J) in the original orthonormal geometric volumes n≥1. For every finitely supported y,
+
+    ||ρ^{-1/2} y||²
+      = (1/c²) Σ_{k≥0} |Σ_{n>k} √n y_n|²/(k+1/2);
+    G_{nm}=<ρ^{-1/2}e_n,ρ^{-1/2}e_m>
+          = (2/c²)√(nm) H^odd_{min(n,m)}.
+
+Here H^odd_n=Σ_{r≤n}1/(2r−1). Unlike a spectral-kernel ansatz this is determined by the *actual* volume links and the correct boundary at infinity. Write f_n=√n v_n with v₀=0. Substitution into the true tridiagonal quadratic form gives exactly
+
+    <f,ρ f>/c² = Σ_{k≥0}(k+1/2)|v_{k+1}−v_k|².
+
+Against a finite y the linear functional <y,f> is the pairing of these gradients with the tail coefficients Σ_{n>k}√n y_n (complex conjugations in the first slot). Gradients of finite f have finite support and sum zero. They are dense in the weighted gradient space: compensate any finite vector's sum on a disjoint long tail by a multiple of (k+1/2)⁻¹; since Σ_{k≥N}(k+1/2)⁻¹ diverges, the required compensation has arbitrarily small weighted norm. The Hilbert-space variational characterization of ||ρ^{-1/2}y||² now gives the displayed exact inverse form: finite tests suffice by density for the bounded ρ, and truncating the harmless spectral regularization (ρ+ε)⁻¹ verifies the characterization even though zero belongs to the spectrum. This also explains why imposing a nonzero current through the upper endpoint would give a different answer.
+
+For a true sharp incident and reflected volume n the *limiting* inverse geometric density mean is exactly 2n H^odd_n/c². Consequently its high-volume growth is n log n/c². For an arbitrary matched weak trace distribution p_n at the unresolved late scalar window, the inverse moment of the limiting physical measurement is finite **if and only if** Σ p_n n log(1+n)<∞, and equals 2Σ p_n n H^odd_n/c². Volume-squared energy weighting, when defined, replaces p_n by normalized n²p_n. The upper inverse gap (4c²I−ρ)⁻¹ has the same diagonal moments by staggering. For every fixed site the density is positive but the eigenvectors of volume lie in the inverse *form* domain only, not the inverse *operator* domain.
+
+**When is this also a limit of actual measured unbounded means?** Total variation by itself does not justify it. If the displayed sum diverges, bounded monotone truncations and the actual gated trace-norm convergence give liminf of the untruncated means equal to +∞. If the matched signs have N^s h_± square-integrable for some s>1, there is convergence of the actual untruncated means to the formula. Indeed the triangle inequality and the diagonal Green value give ||ρ^{-1/2}f||≤C_s||N^sf|| by Cauchy–Schwarz since Σ n^{1−2s}H^odd_n<∞. The [true two-sided propagation and scattering](lqc-full-exponential-right-endpoint-scattering.md) is uniformly bounded on the weighted spaces and converges strongly in them (interpolate the integer energy norms where needed). Approximate the matched pair as a *right solution* by its finite sign-volume truncation, uniformly in weighted norm and thus uniformly after ρ^{-1/2}; compatible global approximants need not be asserted for this estimate on the fixed genuine wave. The remaining finite sign sums dephase under the actual window, giving the same diagonal weights without interchanging a merely weak spectral limit with an unbounded operator. The limit normalized by the true clock mass follows. For a weak trace with a finite displayed sum but lacking this extra Sobolev control, the lower bound still holds; general uniform integrability of the untruncated actual means is not established.
+
+**Coherent preparations can belong to the true operator inverse domain.** A finitely supported complex y lies in Dom(ρ⁻¹) if and only if its single signed threshold charge
+
+    Σ_n √n H^odd_n y_n = 0.
+
+Then ρ⁻¹y is itself finitely supported, exactly the vector with coefficients Σ_m G_{nm} y_m. In fact the displayed Green vector satisfies the inhomogeneous row equation including n=1, since the current carried by H^odd_min(n,m) jumps by its single normalized unit at m. Beyond the last source its generic tail is (2/c²)√n times that charge. The only homogeneous solution obeying the lower row is √n H^odd_n up to normalization; no addition of that logarithmically larger solution can make a nonzero √n tail square-integrable. If the charge vanishes the explicit finite inverse solves the equation and injectivity gives uniqueness. A concrete pair is y=e₁·4−(3/√2)e₂ up to normalization: neither basis vector alone permits applying ρ⁻¹, while this coherent combination does. For the opposite edge the charge acquires the alternating staggering sign. These are characterizations of *prepared coherent* geometric states, not a claim that every matched domain realizes every such state on a specified clock slice.
+
+Lean 4.37.1 LQCExponentialInverseDensityGreenKernel.lean proves the exact all-site/correct-start current and unit-source rows, plus the arbitrary finite charge tail and two-site cancellation in reduced rational coordinates. The energy-dual domain theorem and clock convergence are analytic.

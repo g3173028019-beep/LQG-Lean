@@ -1,0 +1,40 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# A charged slice law near *any* finite graph Gauss orbit
+
+The previous two-flower computation has a general form; it also gives an independent check from a different central stabilizer and actual charged hyperspherical harmonics. This concerns commuting *measurements of edge Casimirs* and ordinary Gauss projection of actual matter carriers. It is not a treatment of Hamiltonian/diffeomorphism physical dynamics.
+
+## The general singular-orbit limit
+
+Use the same finite connected graph, positive edge weights A, gauge at every vertex, real edge tuple U, source polarization v in a finite unitary representation M of the vertex group, and actual D_U as in all-graph-hall-area-law.md. Let H=Stab(U), F=ker D_U*, and Π the Euclidean orthogonal projection to F. The stabilizer acts orthogonally on edge tangents by T_h x_e=Ad_(h_src(e))x_e. Both F and its orthogonal complement are H-stable. Allow the *actual measurement center* to vary at heat-width scale:
+  U_(s,e)=exp(√s x_e) U_e;
+an o(√s) change in a bounded smooth local chart has the same leading formula below. Put x₀=Πx. Define a vector-valued function on the constrained flux space by normalized compact Haar integration
+  Ψ_(x,v)(P)= ∫_H D_M(h)v exp[i ⟨P,T_h x₀⟩/2] dh,  P∈F.
+If it is nonzero, then as s→0 the entire joint law of true transverse edge readings (4s J_e²)_e is the law of (|P_e|²)_e under the *positive* density
+   const · exp[−⟨P,AP⟩/2] ||Ψ_(x,v)(P)||² dP   on F.
+Only transverse perturbations of the connection enter. A gauge-tangent first displacement is invisible. Unlike substituting a dimension count, this retains coherent interference between all residual color rotations. In particular at x₀=0 and a surviving invariant source it reduces to the undeformed Gaussian. Distinct noncommuting additional vertex area tests are not asserted jointly measurable.
+
+**Exact test for a nonzero leading vector.** Put H_x=Stab_H(x₀). Then Ψ_(x,v) is not identically zero if and only if averaging v over H_x is nonzero. Indeed its defining vector measure on the compact orbit H·x₀ has value density D_M(h)Π_(H_x)v with respect to orbit Haar. This measure is nonzero for a nonzero projection, and uniqueness of the Euclidean Fourier transform of finite measures forbids all of its transform from vanishing. Being real analytic in P, a nonzero component gives strictly positive integrated squared norm. If the condition fails one must examine finer perturbations or exact stabilizers; the formula does *not* infer exact vanishing of every nonlinearly perturbed evaluation at finite s. At a fixed U (not perturbed) the exact stabilizer constraint from the previous note applies.
+
+**Proof from graph heat, not a posterior ansatz.** In the exact graph Haar integral use normal coordinates for gauge group elements near h∈H, writing exp(√s Y) h. At edge e the relative displacement in the source frame to first order in √s is (D_UY)_e + (T_h x−x)_e. The normalized Gaussian factor from the true compact parametrix is exp[−||D_UY+T_h x−x||²_(A⁻¹)/8]. Compactness of H and positivity off its tubular neighborhood justify dominated convergence just as at the fixed orbit; the finite source contributes ⟨v,D_M(h)v⟩. Integrate normal Y to obtain the previous fixed-orbit coefficient C_(U,A), multiplied by
+   ∫_H ⟨v,D_M(h)v⟩ exp[−⟨T_h x₀−x₀, A_F^(-1)(T_h x₀−x₀)⟩/8] dh ,
+where A_F is A as a quadratic form on F. Here minimizing ||y+D z||²_(A⁻¹) gives exactly ⟨Πy,A_F^(-1)Πy⟩; this is the same two-block Schur complement as before. Expand ||Ψ(P)||² as a double compact integral. Invariance of the Gaussian on F under H replaces the two group elements by their relative element. Its elementary Fourier transform with frequency (T_h x₀−x₀)/2 gives the preceding Gaussian factor and hence the displayed integral, which is manifestly nonnegative in the squared-norm formulation. Finally take ratios after a_e→a_e+2t_e with the **same** centered U_s,x. The normalizing factor independent of A cancels, giving the Laplace transform of the stated law. The fixed background ±center, U(1), and full SU(2) stabilizers are not freely interchangeable in this argument.
+
+## Central one-circle: what an actual charged source adds to the measured area
+
+Take one true circle, U=I, U_s=exp(√s X), X≠0 in the generator units iσ/2, and one static source of integer spin J≥0. Now F=R³, H=SU(2) rotates it, and H_x=U(1). Only its axial magnetic-zero polarization along X can be evaluated. Its projected color vector over H/H_x is the ordinary spin-J zonal spherical harmonic. Its elementary spherical Fourier transform is proportional to i^J j_J(|X|r/2) times the same normalized color vector oriented along P, where j_J is the spherical Bessel function. Consequently 4s J_edge² tends to R² on r≥0 with probability density
+  const · r² e^(−a r²/2) j_J(|X|r/2)² dr.
+For J=0 this reduces identically to the real side of the single-circle transition: X has length 2τ when the eigenangle is √s τ. For any fixed J, taking |X|→0 *after* s→0 gives a χ²_(2J+3)/a area-square law; the unnormalized projection has leading factor proportional to |X|^(2J). For |X|→∞ at fixed J the weak law becomes χ²₁/a by the large-argument sin/r behavior and oscillatory averaging. This is the SO(3)-orbit spherical counterpart of the U(1) cylindrical-Bessel two-flower, not an unmodified dynamics for integer or half-integer sources. A single half-integer source is forbidden by the exact center already on the graph.
+
+## Independent finite-spin derivation and spectrum at all heat times
+
+Conjugation decomposes a loop’s true edge block End(V_(d/2)) into one copy each of spins J=0,…,d. Thus the circle with a static spin J has exactly one Gauss state per doubled edge spin d≥J. In polar coordinates for U=(cosθ,sinθ n), a complete normalized equivariant radial basis is
+  [(sinθ)^J U_d^((J))(cosθ)] / sqrt(∏_(r=0)^(J−1) (d−r)(d+r+2)) · |J,n⟩,
+where U_d is the Chebyshev polynomial of the second kind and |J,n⟩ is the unit magnetic-zero vector rotated to n (equivariant zonal vector). Discrete phase choices have no effect on the measured probabilities. The lowest edge Casimir is J(J+2)/4; every radial coefficient vanishes at a central element for J>0. Multiplying its squared amplitude by e^[−2sa d(d+2)/4] and normalizing gives the exact finite-s charge/area distribution. For J=1 the radial magnitude is |∂_θ χ_d|/√[d(d+2)], a direct derivative of the ordinary Wilson character rather than an independently fitted packet.
+
+Proof of normalization: U_d obeys (1−x²)U_d''−3xU_d'+d(d+2)U_d=0. Its Jth derivative obeys the analogous equation with coefficient −(2J+3)x on its first derivative and eigenvalue (d−J)(d+J+2). Integrate by parts against the probability (2/π)(1−x²)^(J+1/2) dx to pass to the next derivative squared norm; boundary terms vanish. Starting at unit Haar character norm gives precisely the displayed product. This gives the normalizable actual eigenstate at d=J and excludes any below it without a semiclassical assumption. The explicit finite basis is also compatible with the Fourier-sphere form above through the small-angle scaling of sin[(d+1)θ]/sinθ and its derivatives.
+
+## Verification and scope
+
+Native LQG.Kinematics.ALChargedHallRadialHarmonics, source SHA-256 ede5934ac1375a427aedd71e3b6caefb25a5b1c9768337fe8bab9967a8acd327, checks all-degree ordinary Chebyshev coefficient support and leading coefficient, actual iterated monomial derivatives, vanishing below all static-spin thresholds and the first nonzero channel coefficient. ALChargedHallReducibleBoundary supplies the distinct two-flower U(1) Fourier kernel. The general compact heat/Laplace limit, Fourier pushforward on the actual stabilizer and the S³ spherical normalization are analytical arguments, not a claim that they have been kernel-checked in Mathlib. Foundations: [ALMMT](https://arxiv.org/abs/gr-qc/9412014); for published finite-graph singular coherent-state peaks, [Bahr–Thiemann](https://arxiv.org/abs/0709.4636).
+

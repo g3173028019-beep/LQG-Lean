@@ -1,0 +1,29 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Path-exchange symmetric SU(2) fermion dressing has a sharp electric tail
+
+This is a genuine non-flat **finite AL/Gauss** result on a square, not a spread inferred from a classical background. It isolates a tradeoff in the transported CAR refinement of fermion-cylindrical-lift-vs-actual-weyl-evolution.md. Two equally short paths from one site to its opposite corner have fundamental holonomies $U,V$. With independent AL Haar edge variables on the square, these two disjoint path products are independent Haar, and $H=U^{-1}V$ is Haar independent of $U$. The two gauge groups at their endpoints act by last/first factors. The observable under consideration uses only these two paths, no extra color frame.
+
+## The unique regular symmetric unitary dressing
+
+Suppose $T(U,V)\in SU(2)$ is covariant under gauge rotations at both endpoints, symmetric in its two paths, continuous away from $U=-V$, and normalized by $T(U,U)=U$. Then $T=Uk(H)$, with $k$ equivariant under conjugation. At noncentral $H$ this confines $k(H)$ to its circle centralizer. An $SU(2)$ rotation sending $H$ to $H^{-1}$ therefore sends $k(H)$ to $k(H)^{-1}$. Path interchange yields $k(H)=Hk(H^{-1})$, hence $k(H)^2=H$. Continuity and the normalization select the principal root on the connected complement of $-I$. Explicitly
+$$T(U,V)=U\,(I+H)/\sqrt{2+\operatorname{tr}H}.$$
+At $U=-V$ no covariant symmetric nonzero value exists: exchanging $(I,-I)$ is the same as endpoint multiplication by the nontrivial center, which would require $T=-T$. This set has Haar probability zero; choose an arbitrary representative there only as an $L^2$ class, not as a everywhere-covariant point function. Nonsymmetric one-path choices remain smooth. The symmetric unnormalized average is smooth too, but not a pointwise unitary transport.
+
+Couple two singly occupied endpoint fundamental spinors by the exact color section $T(U,V)\epsilon/\sqrt 2$, $\epsilon_{12}=-\epsilon_{21}=1$. It is a normalized Gauss state: intermediate endpoint gauges cancel and the spinor contraction absorbs both exterior gauges. A single microscopic link on the $V$ branch sees the group Laplacian on $H$ (up to unitary frame rotation); no integration over a graph-independent proxy is used. Choose the flux normalization $C=-\Delta_{S^3}/4$, so the spin-$j$ eigenvalue is $j(j+1)$ and the corresponding one-link area is proportional to $\sqrt C$.
+
+## Exact electric spin probabilities
+
+Write $H=\cos\theta\,I+i\sin\theta\,\mathbf n\cdot\sigma$, $0\le\theta\le\pi$. After dropping harmless unitary prefactors the spectral section has scalar $c=\cos(\theta/2)$ and vector $s\mathbf n=\sin(\theta/2)\mathbf n$. The normalized radial Haar integral is $(2/\pi)\int_0^\pi\sin^2\theta\,d\theta$ and $\chi_n=\sin((n+1)\theta)/\sin\theta$ is the unit-norm character, $n=2j$. The scalar coefficient at $k=n+1$ is
+$$ a_n=\frac{2}{\pi}\int_0^\pi\sin\theta\cos(\theta/2)\sin(k\theta)d\theta
+=\frac{2(-1)^k k}{\pi(k^2-1/4)(k^2-9/4)} .$$
+For the integral, replace $\sin\theta\cos(\theta/2)$ by $[\sin(3\theta/2)+\sin(\theta/2)]/2$. On the unit $S^3$ let $R_i$ be the three unit-speed invariant vector fields, so $R_i\theta=n_i$ and $s n_i=-2R_i c$. The Casimir commutes with each $R_i$ and $\sum_i\|R_i\chi_n\|^2=n(n+2)$. The scalar Lipschitz function $c$ has these weak derivatives, so no pointwise differentiability at $-I$ is presumed. The squared norm in spin $j$ of the **entire actual Gauss state** is therefore
+$$p_j=[1+4n(n+2)]|a_n|^2
+=\frac{4k^2(4k^2-3)}{\pi^2(k^2-1/4)^2(k^2-9/4)^2},\qquad k=2j+1.$$
+This includes the singlet $j=0$ and summation over each complete single-link Casimir eigenspace; the other three magnetic components have not been triple-counted. It is normalized because the original spin transport is unitary pointwise almost everywhere.
+
+In particular $p_j\sim16/[\pi^2(2j+1)^4]$, so $\Pr(j\ge J)\sim2/(3\pi^2J^3)$. Moments $\langle(1+C)^s\rangle$ exist **iff** $s<3/2$. The state belongs to the form domain of $C$ but not its operator domain. The mean Casimir is exactly $9/16$: the normalized unit-sphere Dirichlet integrand of the spin transport is $1/4+2\sin^2(\theta/2)/\sin^2\theta$, whose two Haar means are $1/4$ and $2$, followed by the $1/4$ normalization of $C$. Thus finite expected electric energy coexists with infinite variance. The mean and second moment of the dimensionless one-puncture area are finite, its third moment is logarithmically infinite. The same threshold can be read locally from $T\sim i\mathbf n\cdot\sigma$ near $H=-I$: an angular derivative costs one inverse geodesic radius in three Haar dimensions.
+
+This is a sharp price for the simultaneous requirements of path exchange symmetry, endpoint covariance, and a pointwise unitary fundamental transport depending only on the two path matrices. It is **not** an area-spectrum modification or a claim that every symmetric observable produces this tail. For example, an unnormalized linear combination on this square has finite Peter–Weyl support but lacks that unitary property. Higher valence, other measure classes and other choices of matter representation require new analysis. General AL projective Haar framework: [Ashtekar–Lewandowski](https://arxiv.org/abs/gr-qc/9411046).
+
+Verification split: ALHaarPolarFermion.lean checks midpoint quaternion norm and square, antipodal obstruction, scalar/vector Casimir multiplier and rational tail polynomial. Non-Abelian equivariance uniqueness, the endpoint Gauss Hilbert construction, Haar Fourier integral, exact spectral weights and Sobolev conclusions are established in the accompanying analytic argument, not all kernel formalized.

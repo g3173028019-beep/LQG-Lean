@@ -1,0 +1,28 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Continuum #119: the two huge virtual spins of the true Regge tetrahedron lock together, with sharp width
+
+Each of the two large faces of #112 individually needs virtual shifts of order J≈n³/2 (#117). This emphatically does **not** mean independent two-dimensional shell sampling. For every invariant incoming tetrahedral state on that actual family and a common real boost r>0, (ℓ₁/J,ℓ₂/J) tends to (U,U) with the nontrivial marginal U of #117. The difference has root-mean-square order √J, and its leading positive coefficient is the same for all of these intertwiners. This is a genuine joint measurement on the actual Lorentzian EPRL carrier before conditioning on outgoing intertwiners or phase-weighted Haar sewing.
+
+**A simple finite-spin bound already detects the locking.** For two equal big incoming spins J and two small ones h,s, Gauss closure forces the big pair's coupled angular momentum ≤K=h+s. Put β=γJ/(J+1). On the minimal type, Kboost_i−β L_i leaves that type, with summed squared norm (J+1)(1+β²) per leg by the Lorentz Casimirs (#106). Off-type vectors created on distinct tensor factors are orthogonal even on an entangled state. The two-leg marginal is rotationally invariant. Thus, writing X=⟨(L₁+L₂)²⟩≤K(K+1), the total boosted angular Casimir has exact expectation
+[1+(2/3)(1+β²)sinh²r]X+(4/3)(J+1)(1+β²)sinh²r .
+The coupled angular quantum number after the boost is at least |ℓ₁−ℓ₂|, so this expression bounds E[(ℓ₁−ℓ₂)²]. In #112, K=O(n)=o(√J). Both big spins are indeed equal at all sufficiently large even n: the ABV and BCV squared areas each exceed 1/4 by O(d²) with positive leading corrections (respectively proportional to ζ²−e² and 1+(ζ+y−1)²−e²), and λd²→0. They receive identical integer rounding. Odd n also gives equality eventually by the half-integer margin λ/2. Thus the upper bound applies on the real spin targets, not a hypothesized exactly singlet pair.
+
+**Actual one-leg conditional variance, needed for a sharp width.** Let c=cosh r, s_r=sinh r, ρ=γJ, and condition initially on magnetic m along the common boost axis. For the measured virtual Casimir Q=ℓ(ℓ+1) the true Hermitian boost K_z in this fixed-m sector is tridiagonal, with
+B_l=ρ J m/[l(l+1)],   b_l²=[(l²−J²)(l²+ρ²)(l²−m²)]/[l²(4l²−1)]
+as its diagonal and squared offdiagonal to l−1. Basis signs do not affect the statement. Write b₁=b_(J+1), b₂=b_(J+2). In the incoming frame the boosted Q equals L²+s_r²(L²−L_z²+Kboost²−K_z²) plus or minus i c s_r[K_z,L²]. Starting in the lowest l=J, the only offdiagonal pieces are: to J+1, −s_r²(B_J+B_(J+1))b₁ plus the 90-degree-phase commutator ±i 2(J+1)c s_r b₁; to J+2, −s_r² b₁ b₂ after a real tridiagonal phase choice. Consequently
+Var(Q|m)=b₁²{4c²s_r²(J+1)²+s_r⁴[(B_J+B_(J+1))²+b₂²]}.
+Also E(Q|m)=J(J+1)+s_r²[J(J+1)−m²+J+1+ρ²−B_J²−b₁²].
+
+For x=m/(J+1), λ=(1+γ²)s_r² and u(x)=sqrt[1+λ(1−x²)], these exact formulas give E(Q|m)=J²u²+O(J) and
+Var(Q|m)/J³=2λ(1−x²)(c²+γ² s_r² x²)+O(1/J),
+uniformly in |m|≤J. To pass to the angular label itself put f(Q)=sqrt(Q+1/4)−1/2. All actual Q≥J(J+1); Taylor's second-derivative remainder is bounded by C|Q−EQ|²/J³. Uniformly E[(Q−EQ)^4]=O(J⁶): Q is five-diagonal and on the first four l=J+p levels its centered diagonal differences are O(J) by the two Casimirs and the above rational B_l,b_l coefficients, its first offdiagonals O(J^(3/2)) and the next O(J); use the squared norm of (Q−EQ)² applied to the initial ket. The Taylor remainder therefore has bounded second moment, giving uniformly
+E(ℓ|m)=J u(x)+O(1),
+Var(ℓ|m)/J=λ(1−x²)(c²+γ² s_r² x²)/(2u(x)²)+O(J^(−1/2)).
+This is the magnetic-conditioned law; no coherent-state independence assumption enters.
+
+**Joint outcome and universal width on the true tetrahedron.** In the common z frame the measurement of each outgoing virtual index commutes with its incoming magnetic number. Thus its joint probabilities on the two big legs are an exact classical mixture over their incoming (m₁,m₂) diagonal, with independently drawn one-leg outcomes conditional on that pair. This does not discard any measurable interference for these particular two K-type labels. The original Gauss state gives each m_i a uniform marginal (Schur), and |m₁+m₂|≤K. The smooth function u is even and Lipschitz, so the two conditional means differ by O(K+1). With K=o(√J), this contributes o(J) to the mean squared pair difference. Averaging the *two conditional variances* instead gives the sharp universal limit
+E[(ℓ₁−ℓ₂)²]/J → λ ∫₀¹ (1−x²)(c²+γ²s_r²x²)/[1+λ(1−x²)] dx  >0.
+At exp r=2, γ=4/3 the coefficient is about 0.85919349. Both marginals have macroscopic width but their joint law concentrates on the diagonal, not the product of the marginals. Restricting to |ℓ₁−ℓ₂|≤J^(1/2+ε) retains probability tending to one for this measurement; the RMS width is genuinely order √J, not order J or necessarily bounded by the initial K. No uniform whole-vertex truncation or speedup is inferred.
+
+Independent finite original-shell test: J=3/2,m=1/2,ρ=2, exp r=2 has E Q=669/80 and Var Q=3398121/89600 exactly. Direct Jacobi quadrature of the original CP¹ coefficients through 22 extra shells gave mass 1.0000000000000013 and both moments to 10⁻¹¹. Lean verifies the rational Casimir moments, paired Gauss expectation arithmetic and conditional variance identity; all representation-theoretic reductions, moment bounds and large-spin limit are analytic.

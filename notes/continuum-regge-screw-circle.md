@@ -1,0 +1,34 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# A non-hypersurface-orthogonal circle on the same original vacuum Regge graph
+
+The earlier circle/prism results restricted the fibre to be orthogonal to the base. Here two primitive, freely acting discrete circle markings on the **same** four-dimensional length-Regge vacuum, with the **same** parent Lorentz holonomy, give distinguishable, gauge-invariant circle transport. One has trivial transport, the other has a ring on which a unit charge acquires exactly the phase −1 at every resolution. The smooth nonflat continuation below shows explicitly how genuine four-dimensional circular gravitational polarization becomes a time-dependent reduced electric field. These are statements about marked reductions, not independent electromagnetic matter or a new continuum vacuum solution.
+
+## One original mesh, two primitive cyclic actions
+
+Take a polygonal disk with N regular sectors, concentric similar rings and ordinary triangulation between them; include the central triangulated fan if desired. Extrude in z at h=L/N and periodically identify after L with *no rotation*. Extrude in Minkowski time and subdivide the product prisms with consistent staircase simplices. On each ring/z square choose the positive angular/z diagonal. The cyclic angular orientations can be used on the cover, equivalently choose in each fan triangle centre < left < right; shared-edge orders agree locally. Select a generic proper time subdivision avoiding the finite accidental null subfaces. The straight embedded simplices tile the flat solid cylinder, including the axis, so every interior original squared-edge vacuum row vanishes (every geometric deficit vanishes). The full Lorentz parallel transport for the spatial deck loop is the identity. This construction involves no curved geometry merely sampled as putative Regge solution.
+
+Let S rotate by one sector and Z translate by one z layer. Both Z and SZ have order N, act freely, and lift after N steps to the same deck translation, not to distinct four-dimensional Lorentz rotations. Their generator edges are both present in the very same graph. Even their orbits are freely homotopic in the solid cylinder. On a ring of radius r the three original squared rods (one angular edge, one z strut, and one joint diagonal) are
+   u=4r² sin²(α/2),   h²,   h²+u,       α=2π/N, c=α/h=2π/L.
+The intrinsic two-torus traced by this polygon and z is an *exactly flat* product; its developed angular arclength per radian is sqrt(G)=sqrt(u)/α. A Z fibre has metric length coefficient 1 and mixed coefficient 0. With φ=old polygon angle−cz the SZ fibre instead has g_zz=D=1+c²G and g_zφ=cG. These follow directly by the two cosine laws using the same three actual rods. On this intrinsic torus straight pitched lines join along the actual marked diagonal edges. Its continuous translation is an intrinsic isometry of this ring surface; only the cyclic subgroup is asserted to preserve the entire triangulation.
+
+The exact horizontal (metric-orthogonal) lift at fixed r has dz=−A dφ, A=cG/D. Thus unit-charge fibre holonomy around the base ring is exp(−2π i cA). The measured annular flux 2π[A(r₂)−A(r₁)] is nonzero on every pair of distinct positive rings. Select the original physical ring by 4r² sin²(α/2)=h². Its unit-charge holonomy for SZ is −1 EXACTLY, versus +1 for Z on the same lengths. There is no ambient curvature flux being smuggled in: the two connections are different horizontal lifts of different marked circle actions. On rings to infinity the net SZ flux tends to L; the base plane is noncompact and this does not imply a nontrivial bundle Chern class.
+
+As another finite operational check, label a scalar intrinsic-ring Fourier harmonic by old angular and z integers (j,n). The helical fibre charge is Q=n+j. Using its horizontal connection and base inverse metric D/G gives identically
+   (D/G)(j−c Q A)²+c²Q²/D = j²/G+c² n² .
+Thus the reduced gauge potential and fibre mass exactly give back the SAME parent propagation spectrum, while the two definitions of the charge-zero subspace differ. This is a probe on the genuine polygonal worldtube, not a full bulk Regge gravitational spectrum.
+
+## Smooth four-to-three vacuum reduction and a real spin-two excitation
+
+As N→∞, G→r² with O(N⁻²) error on fixed rings. The smooth four-dimensional quotient is flat with ordinary periodic z and screw generator K=∂_z+c∂_oldφ. In adapted coordinates λ=K²=1+c²r², A_φ=cr²/λ. Its Einstein-frame three-metric and twist potential (orientation fixes the overall sign of the latter) are
+   g₃=λ(−dt²+dr²)+r²dφ²,  ω=2ct,  λ² *_3 dA=±dω.
+Directly R_tt=2c²/λ², R_rr=2c⁴r²/λ², with R_φφ=0 and no off-diagonal Ricci. Hence R_ab=(λ_a λ_b+ω_a ω_b)/(2λ²) exactly. The twist contribution to R_tt would be lost entirely by the earlier orthogonal-circle reduction. Twisted reductions of flat space are classic, e.g. [Dowker et al.](https://arxiv.org/abs/hep-th/9507143) in the five-to-four-dimensional setting. The contribution here is the same-graph original-rod comparison and its specified dimensional reduction, not a new magnetic universe.
+
+The twist is sensitive to a genuine, nonpure-gauge gravitational wave. In smooth 4D take a circular vacuum Brinkmann wave
+   ds²=−dt²+dz²+dx²+dy²+ f (dt−dz)²,
+   f=b Re[exp(2ic(t−z))(x+iy)²] .
+Its transverse flat Laplacian is zero, so Ricci vanishes identically, while R_titj=−f_,ij/2 is nonzero for b≠0. The z deck of length L is still a symmetry. The original straight continuous ∂_z ceases to be Killing, but the screw K is exactly Killing since the graviton's helicity-two rotation cancels its longitudinal phase. On a finite cylinder choose |b|r_max²<1 for a regular positive circle and time coordinate. In adapted coordinates f=br² cos(2φ+2ct), D=1+c²r²+f. The *full nonlinear* KK connection is A_t=−f/D, A_φ=cr²/D, A_r=0. Directly from rf_r=2f and f_t=c f_φ,
+   F_rφ=2cr/D²,     F_tr=2f/(rD²),     F_tφ=f_φ/D² .
+The electric response is therefore not an arbitrary Maxwell input; it is fixed, with its phase, by the vacuum spin-two curvature. This last construction is an exact **smooth** nonflat vacuum test of the reduction; the finite all-raw-edge stationary statement above is for the flat parent, not this smooth circular wave. The existing null-soldered constructions do not automatically make every original edge of this wave stationary.
+
+ReggeScrewCircle checks the two chord prescriptions, annular flux, identical parent dispersion and the three cleared smooth-wave field identities. continuum-regge-screw-circle.py checks the 3D Ricci and full wave-connection derivatives independently, and the exactly calibrated finite-ring readout. The full simplicial flat embedding, intrinsic horizontal lifting and smooth reductions are analytic arguments.

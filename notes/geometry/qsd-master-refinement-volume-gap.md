@@ -1,0 +1,24 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# A hard quantitative obstruction to approximate matching for additive physical volume
+
+This evaluates the obstruction in qsd-master-physical-refinement.md using the exact actual spin-3/2 AL volume, not a generic noncommuting matrix. It also gives a stability bound if exact boundary-pair matching is weakened. All operators refer to the previous calibrated true Master point-sector geometry on the closed 10→11-active-star graph. Set the common nonzero volume factor c=1 during the calculation; dimensions and ratios restore c afterward.
+
+The exact scaled square X=6400 q², in the positive diagonal similarity chart, obeys (X−10800 I)(X−126000 I)=0. Both eigenvalues occur (trace is twice their sum), and the actual orthonormal parity blocks separately have this same nontrivial characteristic polynomial. Consequently q² has eigenvalues λ_-=27/16 and λ_+=315/16, each of multiplicity two. For V=√|q|=(q²)^(1/4) write v_±=λ_±^(1/4). Functional calculus on the actual two-point spectrum gives
+     V=v_- I + ((v_+−v_-)/18)(q²−λ_- I).
+No perturbation of the small eigenvalue or numerical eigenvector is involved. The old pair basis divides into even r=(0,2) and odd r=(1,3); its only off-diagonal positive-volume entries arise from the corresponding off-diagonal q² entries. The largest magnitude is the odd bond,
+     b = sqrt(2786918400)/6400 * (v_+−v_-)/18
+       = 0.4429881692021...
+because the two squared off-diagonal rational-chart opposite-entry products are 2786918400 and 1843200000. Opposite-entry products give the actual squared orthonormal matrix elements under the positive diagonal similarity. The operator norm is v_+=2.1064329653... . Directed rational inequalities in QSDRefinementVolumeGap.lean establish 0.442<b<0.444 and 0.209<b/v_+<0.211 without relying on these decimal evaluations.
+
+**Sharp best possible additive error at exact matching.** Let R be *any* isometry preserving both fine exterior-pair spectral PVMs on the old visible sector, and allow arbitrary local additive operators on the two fine stars for the volume proxy W. Its compression R* W R has no matrix element between r=1 and r=3, including if unchanged spectator states are mixed, because the single untouched factor in each summand forces equality of the two matching labels. Hence
+     ||V_old − R* W R|| ≥ b.
+In fact this is attained by the canonical refinement I_phys and the calibrated rescaling W=(V_A+V_B)/2: the compressed operator is exactly diag(V_old), and the norm of V_old−diag(V_old) is the maximum magnitude of the two disjoint off-diagonal bonds, namely b. Thus even allowing arbitrary local coefficient renormalization there is an optimal **~21.03% relative operator-norm gap**. For the literally unscaled physical AL sum the inequality is still valid, though the error generally also has a diagonal portion. This is a true selected finite-spin obstruction, not an asymptotic lower bound for all higher-spin refinement schemes.
+
+**Approximate matching cannot hide the gap at small tolerance.** Let R be any isometry of the old normalized visible states into the fine visible sector; it need not exactly intertwine the pair PVMs. At the input eigenstates e_r (tensor any fixed normalized spectator state), require squared norm outside the prescribed (r,r) pair sector at most η. In particular put u=R e_1 and w=R e_3 and decompose each into its correct (1,1)/(3,3) block plus error. The correct-correct matrix element of an additive W is exactly zero. Expanding only one remaining error per term using Cauchy–Schwarz gives
+     |<u,Ww>| ≤ 2 ||W|| √η.
+It follows without any assumptions on their correlated amplitudes that
+     ||V_old − R* W R|| ≥ max(0, b−2||W||√η).
+For W=(V_A+V_B)/2, exact matching of the old volume would require η≥(b/v_+)²/4≈0.01106; for the unrescaled total W=V_A+V_B the corresponding necessary bound is η≥(b/v_+)²/16≈0.002764. Here η is the joint wrong-(r,r)-outcome probability for each of the two indicated input eigenstates, not a lattice spacing or single-site marginal tolerance. These are necessary conditions, not existence of an approximate matching map at the threshold. There is no claim that approximate matching is physically forbidden: the prior correlated two-star observable preserves the old volume exactly with η=0, because it is not additive.
+
+The kernel-checked new leaf verifies the exact spectral polynomial, both actual squared off-diagonal magnitudes and strict rational root/error bounds; the stability estimate and its physical meaning are analytic. This is a quantitative distinction between physical graph matching and additive geometry in the actual selected Master zero sector, rather than a claim of LQG's universal continuum failure.

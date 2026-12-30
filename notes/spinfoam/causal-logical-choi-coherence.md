@@ -1,0 +1,104 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Actual unmeasured geometric logical Choi coherence: sharp population and coherent scales, stay/flip decoherence, and ordinary endpoint-conditioned phase readout
+
+This strengthens the preceding true whole unobserved EPRL scale on the two-dimensional same-seam source/output spans. We determine a useful structure of the ACTUAL unrestricted logical Choi matrix, not just a selected coherent Kraus lower. At fixed 0<|gamma|<=.3 and fixed small nonzero real bend, all four original whole normalized LS population coefficients have scale Theta(J^-141). The actual history correlations between diagonal (stay) and antidiagonal (flip) transitions are superalgebraically small because their true cut radial area centers differ. Within each of those two groups the full unmeasured cross coefficient reduces to TWO genuine geometric orientation saddle contributions, each of nonzero leading magnitude of the same scale. Their sum may have destructive phase interference at one specified integer color. A genuine physical one-source-colour three-integer sieve resolves this: for each sufficiently large J there is one choice among 0,1,2 ordinary unit integer increments at the source nonseam edge (1,3), retaining the exact h, seam colours, and the same real semiclassical geometric targets, for which BOTH actual within-group coherence coefficients have scale Theta(J^-141) simultaneously. This means the endpoint-conditioned geometrical logical output really can distinguish coherent input phases at nonsmall conditional scale, not merely contain a formal CP lower component. Its total amplitude relative to the original whole norm is nevertheless small. No intermediate cut test, local label projection, or altered dynamics occurs in this result.
+
+## 1. Original full history Gram of the real same-seam logical states
+
+Use the true P±,Q± pairs of reflected-causal-logical-kraus.md with beta=b(alpha) odd by the true cut extrinsic boost reflection and ordinary full Regge force uniqueness. Their two diagonal full mirror doubles are causally regular genuinely curved and real length stationary, opposite curvature. The other two pairings are nearby true embedded flat R halves with legitimate intrinsic exterior data but need not be on-shell full doubles. The actual U=span{u+,u-}, V=span{v+,v-} are the respective ordinary normalized coherent two-dimensional spans in their ONE common physical incoming and ONE common outgoing seam color blocks; the two basis vectors of each are exactly orthogonal by their true internal color distinctions. Fix the actual integer h and exterior colours as in the preceding full asymptotic. We will subsequently consider a bounded integer perturbation of only u+ at one nonseam edge; this is still an orthonormal source span and does not change its real semiclassical target.
+
+Let
+
+    a_ij(xi) = <v_i,A_(t,s,xi) u_j> ,     i,j in {+,-},
+
+be the actual complete unrestricted half-history vectors in the one genuine shared-data space. All true four unshared radial spin sums, fifteen internal side identities and twelve full Lorentzian vertices are in each component, with its original split weights. The actual endpoint finite logical channel C(X)=P_V Phi_h(X) P_V on U has
+
+    C(X)_ii' = sum_(j,j') G_(ij,i'j') X_jj',
+    G_(ij,i'j') = sum_xi a_ij(xi) conjugate(a_i'j'(xi)).
+
+This is the EXACT Choi Gram of the original fully unmeasured positive transfer at the two endpoint spans, not of a two-Kraus selected compression. Its four diagonal entries B_ij=||a_ij||² are Theta(J^-141) by causal-mirror-full-asymptotic.md after ordinary LS normalization. The physical cap integer seam phases leave the actual mirror rephasing trivial. The same conclusions apply to bounded O(1) spin shifts preserving integer parity and genuine strict admissibility: the physical leading stationary exponent and norm asymptotic are unchanged, with smooth saddle coefficients and bounded phase perturbation. We make no claim that every possible shape state in those exterior color blocks is governed by this 2x2 preparation.
+
+## 2. Exact stay/flip separation in the original shared data yields unmeasured Choi block covariance
+
+The actual shared radial centers are those of the true two possible body lengths
+
+    q_d=Q0²+(beta-alpha)² g(nu,nu),
+    q_o=Q0²+(beta+alpha)² g(nu,nu).
+
+Both diagonal (i=j) histories use the same cut metric q_d; both off-diagonal use q_o. They genuinely differ for fixed small nonzero alpha; the actual physical cut radial triangle at v7 has nonzero q-area derivative near reference (101/1120 for its squared area), while all cut spokes are fixed across the four sign choices. Thus their true normalized v7 radial area centers are separated by a fixed nonzero amount, not by a width shrinking with J. Let disjoint fixed small ratio windows at these centers be W_d,W_o in the actual shared v7 spin variable r7/J.
+
+The complete exterior-only localization in causal-mirror-full-asymptotic.md also holds after restricting to the complement of the corresponding window in the positive actual squared shared history sum: every nonrapid configuration must have the actual real cut shapes and radial areas at the reconstructible metric q. Its uniform noncompact, closure and radial phase proof gives arbitrarily rapid complement squared norm, with the same full ordinary domains and summation order. In particular the actual vectors a_++ and a_-- are rapidly small in Hilbert norm outside W_d, and a_+- and a_-+ outside W_o. Bounded source slice spin jitter does not alter these fixed strict localization margins. The spin windows here are only used to estimate the original full inner product; they are not kept in its definition. Cauchy splitting each full history inner product across the disjoint windows now yields
+
+    G_(ij,i'j') = O_N(J^-N) for every N
+       whenever (i=j) != (i'=j').
+
+This is a real *unmeasured* cross-group coherence loss from different actual macroscopic cut area support, not an artificial dephasing of the cut data. Within each of the two parity groups no such support separation holds, and we do not assume their inner products vanish.
+
+Consequently in the actual fixed true geometric logical basis the Choi Gram has, up to superalgebraically small coefficients, two 2x2 blocks on the sets {++,--} and {+-,-+}. Equivalently writing Z=diag(1,-1) on the respective U,V, the true C obeys
+
+    C(Z X Z) = Z C(X) Z + O_N(J^-N) ||X||,
+
+in any fixed finite-dimensional norm, with the natural matching identification of the two logical signs. In particular logical populations cannot produce leading logical coherences, nor vice versa across these two Choi parity groups. This is a genuine structural coarse channel result in the original full dynamics on these coherent states, but not a claim that the full unbounded transfer is globally covariant under this ad hoc Z or that the Perron area-only process is Markov.
+
+## 3. Two complete matching geometric branches for the within-group cross history
+
+For the diagonal group its key overlap is g_d=G_(++,--). For the off-diagonal group use g_o=G_(-+,+-) (so u+ is in the first, unconjugated action in both definitions). They are actual ordinary full scalar matrix elements of Phi_h on the coherent input off-diagonal density, retaining the full countable shared xi sum. They are NOT selected-history complex test amplitudes. By the preceding full exterior-only R rigidity, in each half exactly the two homogeneous local orientation branches can survive. Within a given group the two half geometries have IDENTICAL intrinsic cut tetra data and same radial areas. Their real cut exterior boost sums are actual opposite signs, by reflection of the flat half boundary in the spacelike H while keeping the true inner link fixed in each R. Thus precisely the two opposite half-orientation pairings (before taking the conjugate) have matching true cut spin phases; the other two pairings' shared v7 radial phase difference is fixed away from alias at the chosen nonzero bend. All geometrically wrong or phase wrong contributions are rapid by the true complete half/domain and shared-phase estimates from the previous note. For this cross product the complement of the genuine matched charts can also be estimated by Cauchy against the actual squared-norm localization of the two individual half vectors, so no cancellation of unknown separately unbounded half errors is presupposed.
+
+In fact these mixed full geometric configurations (unreflected R from either sign, physically H-reflected S from the opposite sign) have a particularly simple real interpretation. The actual H reflection maps the other half's P,Q apices BACK to the first half's P,Q, fixes all six common link points, and maps its four inner link points to the required mirrored S inner points. The full original 24-cell mirror-reference geometry thus embeds into one Minkowski ambient space with its original mirrored link, and the same slightly displaced two apices; the finite piecewise-affine injectivity margin of its flat reference persists. The shared cut bending is now only an internal surface, not a physical curvature seam of this mixed metric: its two real normal-plane angles cancel exactly. All true radial hinges of this actual mixed full geometry are flat. In particular the globally homogeneous physical orientation uses the opposite one-half signs in the CP convention above. This is a real ordinary flat full bulk joining the two distinct curved mirrored preparations in the *coherent cross* amplitude, not a flat replacement of their curved diagonal population geometries.
+
+The same true full stationary Hessian argument works for the mixed full charts. Each half's H_xx is nonsingular. Each real shared effective Hessian Re K_i is positive definite by the actual v5 q derivative and the complete shared-Schur proof of the preceding note. For the two different half geometries the full shared Schur matrix is K_1+conj K_2, whose real part is their positive definite sum. Thus it is nonsingular, with a nonzero complex Gaussian prefactor even though it is not generally a positive real coefficient as in the diagonal population case. The true full stationary dimensions, face measures and raw exterior coherent norm losses are identical to the diagonal case. There are two geometric orientation pairings as described above, and each contributes a nonzero complex leading term of order J^-141 after ordinary external unit ray normalization.
+
+There is no leading half-parity cancellation in either matching pairing. In these globally flat mixed embedded geometries choose the actual continuous Spin lift of the flat development; the internal closed transport lift is trivial, with the conventional thin/thick signed time-normal wedge phase retained. The exact original R facet-sign replay gives 14 same-sign and 22 opposite-sign true radial wedge incidences. Under actual physical H reflection the time signs all reverse but their comparisons remain identical, so the full original mirror geometry has 28 and 44 incidences of the two types. These are each divisible by four. The ordinary two allowed radial parity cosets differ by shifting every one of the fourteen true radials by 1/2, giving relative phase exp(i pi*28/2)=1 or exp(i pi*44/2)=1 in the two possible thin/thick naming conventions. Real flat radial curvature contributes zero. The true oriented compact magnetic sign similarly gives (-1)^(sum actual degrees/2)=(-1)^36=+1. Exterior and shared ray phase sections are consistently the actual geometric ones; their paired internal contributions cancel. Bounded integer source jitter preserves this exterior parity and gives only subleading curvature-width shifts. Thus the two cosets add within EACH selected homogeneous full orientation contribution, not cancel it. This is the real flat mixed lift calculation, not a positivity claim for arbitrary wrong orientations.
+
+It follows that for each group, after restoring the ordinary normalized LS caps,
+
+    J^141 g_group
+        = C_(group,+,J) exp(i theta_(group,+,J))
+          + C_(group,-,J) exp(i theta_(group,-,J)) + o(1) ,
+
+with the two branch magnitudes uniformly bounded above and below away from zero at the fixed geometry and gamma, and all spin rounding effects included in their bounded phase offsets or chosen actual boundary sections. These two complex contributions can in principle cancel at a specific integer preparation; stationarity alone does not guarantee their total is nonzero. We next remove that specific issue by a real allowed integer choice, without making an exterior spin packet or observing the cut.
+
+## 4. A physical source-colour three-integer sieve makes BOTH actual total coherence coefficients nonzero at the same scale
+
+Keep the same nominal h, same six true input and output common seam labels and all other exterior labels fixed as above. Vary the one actual INNER-to-R source slice spin on edge (1,3) of u+ by adding t=0,1,2 to its ordinarily rounded integer value. This actual color belongs to the two genuine P cap tetra incident there; it is neither a seam color nor an equator h. All actual polygon constraints retain strict macro margins and integer parity. Use the same target coherent spinor rays as before, with their ordinary exact projected physical normalization; the extra finite closure defect is subcritical and does not change the real semiclassical intrinsic cap. The other source u- is untouched, and its color still differs by order J on that edge at the fixed bend. This is a choice among three ordinary intrinsic physical boundary preparations, not a superposition or phase observation.
+
+For each cross group's two actual homogeneous full orientation saddle terms, the linear change in relative phase under t is the usual true signed boost step phase difference from these two incident actual Pxy wedges. This follows directly from the CP1 coherent action being linear in the actual spin and from stationarity in all internal variables; the common discrete thin/thick and fixed spinor-section phases cancel in the RELATIVE orientation step. Keeping the same target ray representatives avoids an unnecessary closure-gauge dependence in the comparison. The small bounded exterior label shifts enter the scaled Gaussian as O(J^-1/2) so the leading determinant changes only by o(1), uniformly for these three choices. More precisely each branch at fixed t differs from its t=0 leading term by the corresponding finite ordinary spin-step phase exp(i t omega_(group,±)), with error o(1) in the J^141 scaled amplitude. One can include the usual rounding phase offsets in the two t=0 complex coefficients.
+
+The exact boost gap needed for this sieve is derived from the ACTUAL P,1,3 triangle in R at the flat reference. Its two joined cells have additional link vertex 7 or 11. In its projected real Lorentz normal plane their pairs (a,b,c) are exactly
+
+    (5/53, 867/3392, -81/424),
+    (5/53, 2483/3392, 121/424).
+
+The signed exterior real boost sum w is obtained as the sum of signed arcosh(|c|/sqrt(ab)). The exact rational square-root interval multiplication certifies
+
+    3/4 < exp(w) < 4/5 .
+
+So w is nonzero with magnitude <1. At the chosen sufficiently small fixed bend, for each of the two cross groups the true P+ exterior boost sum remains strictly separated from zero, with the same bounded sign and magnitude margin. The relative orientation phase increment delta_group=omega_(group,+)-omega_(group,-) equals twice gamma times this actual signed real boost sum (up to the irrelevant common discrete integer phase). For the scope 0<|gamma|<=.3 it is separated from zero modulo 2pi, and so is twice that increment, by the fixed sign and bounded magnitude. Hence for n=1,2,
+
+    |exp(i n delta_group)-1| >= d_group >0 .
+
+The lower depends on fixed gamma and geometry, not on J. This is a physical exterior slice-spin arithmetic certificate, not a generic phase assumption or an added h packet.
+
+After factoring a harmless single phase the J^141 scaled actual total for each group at t is of the form
+
+    a_J exp(i t delta_group) + b_J + o(1),   t=0,1,2,
+
+where |a_J|>=a>0 and |b_J|>=b>0 for all large J. If two of these three scaled totals were both smaller than a d_group/3 in modulus for all sufficiently large J, subtracting their phase-removed forms would contradict |a_J| times the stated nonzero step difference. With a fixed smaller threshold to absorb the uniform o(1), at most ONE t is bad for each group. There are two groups and three choices of t. Thus for each sufficiently large J at least one common integer t_J simultaneously makes BOTH actual unmeasured coherence coefficients have modulus >=c J^-141. The ordinary whole stationary upper gives the matching upper. In the same selected preparation all four diagonal B_ij retain their Theta(J^-141) scale and all cross-group coefficients remain rapid. No claim is made that the original exactly nominal nonseam spin at t=0 avoids cancellation for all J. The h sector remains exactly its original nominal reflected integer h throughout, and t_J is bounded, so every exterior ray still converges to its same original actual real geometric target.
+
+## 5. True conditional logical phase readout at nonvanishing scale, with rare absolute transmission
+
+In that legitimate selected sequence the complete 2x2 output logical channel therefore has positive population coefficients all of order J^-141, actual within-group coherences g_d,g_o both of this order, and rapid parity-cross coefficients. For example consider an unknown-phase pure coherent input psi_phi=(u_+ + exp(i phi)u_-)/sqrt(2). Its actual V-compressed output is positive, with diagonal entries
+
+    (B_(i,+)+B_(i,-))/2 + O_N(J^-N),
+
+and trace Theta(J^-141), uniformly in phi. The off-diagonal output entry is
+
+    [ g_d exp(-i phi) + conjugate(g_o) exp(i phi) ]/2
+          + O_N(J^-N)
+
+(up to an equivalent consistent convention for the two cross coefficients). This follows directly from the exact Gram coefficients, not CP-order dominance of one artificial Kraus term. For phi among 0,pi/2 at least one has a true off-diagonal modulus comparable to J^-141, since the sum of squares of the sum and difference of two complex numbers equals twice their individual squared moduli. Its actual conditioned logical output density (divide the true positive finite V compression by its trace) thus has an off-diagonal entry bounded away from zero independently of J. In addition the orthogonal input psi_(phi+pi) changes the sign of this leading off-diagonal, with the same leading diagonal and normalization. The two actual conditioned logical outputs have a trace distance bounded below by a fixed positive constant at the selected phi for all sufficiently large J. This is genuine dependence of the original unmeasured output on a coherent phase, not just a nonzero population transition or a postulated coherent summand. Conditioning here is only on the stated finite output span, a final readout, and all intermediate spin-foam histories are still unobserved.
+
+The absolute normalized transfer to this logical output is nevertheless of order J^-141/rho_h <= C J^-93, by the actual full positive pressure lower. Thus conditional phase preservation at significant relative scale within V does NOT establish appreciable unconditioned transmission or continuum-time persistence. Nor does this Choi block statement by itself prove non-entanglement-breaking or high qubit entanglement fidelity: those require quantitative comparison of the actual within-group coherences with the other group's population weights, which is not claimed from their matching power category. No rank-one preserving approximation to the full normalized T is inferred. What is proved is both genuine stay/flip group decoherence induced by all actual shared history geometry and surviving within-group signal coherence in the original wholly unmeasured physical dynamics on this explicit same-seam geometric logical span.
+
+Verification: causal-logical-choi-coherence-replay.py checks the exact real R q/inner-mask certificates of the complete asymptotic, the genuine P13 projected boost interval, and actual mirror side parity totals 28,44. CausalLogicalChoiCoherence.lean checks finite cleared interval/parity/three-choice and relative power arithmetic. The complete matching full mixed geometry, mixed shared Schur nonsingularity, Gaussian stationary contributions, actual bounded integer phase sieve and Choi readout arguments are the analytical consequences as described. The full source-free Perron and arbitrary unconditioned continuum limit remain open; no additional noncompact numerical computation or physical projection was inserted.

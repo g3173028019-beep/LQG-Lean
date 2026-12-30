@@ -1,0 +1,41 @@
+[Research notes · CP18](../../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Completing the semiclassical Dirac pair test for the graph-preserving AL setting
+
+The previous HH result controlled the actual divided commutator of two full Euclidean/Lorentzian cubical scalar constraints, including the quantum metric structure-function estimator, on the whole-growing-graph smooth Gauss state family. We now check the remaining scalar–spatial and spatial–spatial brackets in the same setting, with the exact internal Gauss commutation. This yields the full **semiclassical Dirac set of pair tests** for these graph-preserving estimators on that specified state class, not exact finite-regulator operator closure, a group representation of arbitrary spatial diffeomorphisms, or a graph-changing QSD construction.
+
+## Actual graph spatial constraint estimator and its local gradients
+
+For a fixed smooth spatial shift S^i, take the true covariant momentum graph expression from the preceding result
+    Dcov,h[S]=−(κγ h)^(-1)Σ_(v,i,j) S^i(v)
+                   Tr[(U_ij(v)−U_ij(v)^(-1)) P_j(v)^a τ_a] .
+Here P_j is the actual outgoing source flux (or the averaged signed axis pair), and one may use the same signed elementary-rectangle orientation averaging. All quantities are at the base vertex, so this is exactly internally Gauss invariant. Its continuum limit on smooth arrays is
+    Dcov[S]=(κγ)^(-1) ∫ S^a F_ab^i E_i^b .
+The calibration is the true SU(2) pure matrix trace of the previous HH leaf. In the continuum this differs from the ADM spatial diffeomorphism generator D[S] by an internal Gauss term with phase-dependent smearing A·S (convention-dependent sign). On exact Gauss data they have the same value, and their Poisson brackets with any gauge-invariant functional agree there, up to Gauss terms. In particular {Dcov[S],Dcov[T]} and {Dcov[S],H[N]} reduce on Gauss to the ordinary Dirac relations
+     {D[S],D[T]}=D[[S,T]],      {D[S],H[N]}=H[ L_S N ] .
+Although q, A enter the Gauss smearing, its extra Poisson variations still multiply G and vanish on Gauss. This is the correct continuum relation to use with the graph covariant estimator; no claim that Dcov itself exactly transports an embedded graph.
+
+The fixed-stencil classical approximation also converges under arbitrary smooth first variations at fixed A or E: expansion of the actual elementary plaquette and the normalized true source face flux is smooth and can be differentiated once uniformly on the compact nondegenerate geometry class. Each local term has overall scale h in normalized flux and group variables (since P~h² and the explicit factor h⁻¹). Its derivative expansions are precisely of the same forms as the prior H:
+ D_(P,e)=h⁻¹(D₀+hD₁+h²D₂+...),     D_(g,e)=h(G₀+hG₁+...) .
+The smooth-variation Riemann testing used in the HH proof makes D₀,D₁,G₀ vanish, and identifies the surviving coefficients with δDcov/δE and δDcov/δA. The true source T*SU(2) bracket thus converges to the continuum brackets above (canonical h³ density and subleading h⁴ Lie-Poisson contribution). This gives nontrivial off-scalar-shell values on smooth Gauss initial data, not just vanishing on fully constrained vacuum. The spatial Lie bracket and scalar Lie derivative are the usual ones of the actual external shift fields; the scalar second-derivative terms cancel by Hessian symmetry, a finite algebra check included here.
+
+## Direct quantum divided commutators on entire growing AL state
+
+Quantize D̂cov,h[S] by the actual loop matrices and true link source flux operators in symmetric order, or the same bounded Casimir-window localized expression for analysis. There are no inverse volumes or nested volume commutators in this fixed-external-shift estimator. It is exactly internally gauge invariant; its local normalized symbol has scale h.
+
+All terms of Ĥ_h and D̂cov,h have supports in fixed bounded neighborhoods of edges. Hence only O(V) pairs in either two-constraint commutator fail to commute exactly; their fixed-size local smooth commutator symbols in ε_sc=|κγ|η/h² have overall scale h² ε_sc/η=O(1) and equal the true finite graph Poisson bracket to principal order, with uniform local operator-norm remainder O(ε_sc). The actual global WKB local-symbol estimate then yields O(V e_h) norm deviation from the central discrete bracket values, with e_h=O(√η/h⁴), and total calculus remainder O(V ε_sc). Both vanish under η=o(h²⁰) as previously.
+
+For completeness the potentially dangerous true Lorentzian square-root-volume tails in [D,H]/η are easier than in [H,H]/η: one genuine H term may have five h³ volume factors and seven 1/η factors, the D local term has normalized bounded flux symbol with overall h, and the divided commutator adds one 1/η. On the fixed-size overlapping supports the same high normalized Q/C moments and exact normalized flux/holonomy commutator counting permit a word replacement error O_m(h^16 e_h^m/η⁸) per pair. Summing O(h⁻³) pairs gives O_m(h^13 e_h^m/η⁸), vanishing for the previously adopted m=48, η=o(h²⁰). The D-D commutator has no unbounded square-root volume tails; true normalized fluxes are bounded on enlarged Casimir windows. All fundamental matrix multipliers shift a bounded number of half spins and all high-moment projections remain valid. The global state projection error times the smooth O(h⁻³) commutator norm also vanishes. This controls the actual divided commutators themselves, not a division of two individual scalar residuals.
+
+Using the classical bracket limits and the individual constraint consistency results gives the actual state-norm pair tests on the specified entire Gauss-invariant AL packets:
+ ||( [D̂cov,h[S],Ĥ_h[N]]/(iη) − Ĥ_h[L_S N] )ψ_h||→0,
+ ||( [D̂cov,h[S],D̂cov,h[T]]/(iη) − D̂cov,h[[S,T]] )ψ_h||→0.
+Here L_S N and [S,T] are the smooth external continuum Lie operations evaluated as graph smearing functions, not an invented exact finite lattice differential depending on q. The corresponding expressions with the actual smooth Dirac classical values instead of the estimators are also true. Together with prior HH comparison using the actual quantum metric structure function Ŝ_h, this covers all scalar–scalar, scalar–spatial and spatial–spatial brackets at the selected semiclassical level.
+
+## Exact internal Gauss pairs and precise meaning of closure
+
+The actual finite graph Gauss operators are generators of the compact vertex SU2 action in the ordinary AL representation. On the smooth finite-spin core their own commutators are exactly the SU2 Lie algebra at each vertex (distinct vertices commute), with the conventional generator normalization. The traced scalar and covariant momentum estimators are exactly invariant under the same action, including all true volume/structure-function operations; hence their commutators with every vertex Gauss generator vanish on the common invariant core. No Gauss anomaly is introduced by the above local regularization. On the actual chosen state family Gauss vanishes exactly.
+
+This is a full **set of Dirac pair consistency tests in the specified semiclassical norm topology** for one graph-preserving regulator, with the genuine nonconstant-lapse structure function and the remaining external shift pairs. It does not establish an exact finite-h Dirac algebra, a spatial generator whose exponent literally moves embedded graphs, closure on all polymer states, a fixed-η continuum constraint algebra, or exact nonlinear physical state/kernel construction. Divided commutators are directly controlled on smooth Gauss packets by actual local operator algebra and high-moment volume tails; these restrictions are essential. In particular the covariant graph momentum estimator is not interchangeable with a graph-changing generator of spatial diffeomorphisms at finite regulator. The result supplies a concrete complete classical/semiclassical target for further genuine physical constraint work.
+
+**Grade:** finite scalar-Lie derivative Hessian cancellation and exact directional derivative pairing in Lean; real first-variation/stencil argument, local divided-commutator tail bounds, continuum Dirac identities on Gauss and exact SU2 Gauss covariance analytical.

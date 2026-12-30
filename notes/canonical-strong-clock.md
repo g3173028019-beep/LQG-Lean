@@ -1,0 +1,13 @@
+[Research notes · CP18](../docs/guide.md) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Strong-coupling limit of the actual signed ZLM clock
+Let A_g=H_g−g d₀, d₀=√3/2; P projects onto ALL ordered histories of terminal s=1, not only bare spine, Q=1−P. P A_g P is direct sum of free half-line chains hopping b=1/(2√3), starting at each return to s=1 plus root. Q A_g Q≥G_g=g(√2−√3/2)−2√2−1 by archived sharp form. V=Q A_g P bounded with V*V=(1/24)P+(4/3)P_entry, P_entry just-returned low histories with newest parent s=2. Every low ket has outgoing plus to s=3 (weight² 1/24); only P_entry also has Q parent s=2 (weight² 4/3); s=3 and s=2 targets disjoint and each appears exactly once. Schur complement at Im z=η>0, Re z<G_g gives ‖P(z−A_g)^−1P−(z−P A_g P)^−1‖≤(11/8)/(η²(G_g−Re z)). Thus shifted bare law tends semicircle ρ_sc(e)=√(4b²−e²)/(2πb²), but finite-g variance 1/8 differs from limiting 1/12; exactly 1/24 second moment escapes. For square-root clock t_g=2√(g d₀)t in project Fourier cycles remove vacuum phase e^(−2πi t_g√(g d₀)); 2√(g d₀)(√(g d₀+e)−√(g d₀))→e compact-uniform and spectral tightness gives bare amplitude J₁(4π b t)/(2π b t). No exchange with t→∞.
+
+The missing finite-g variance is not spread diffusely at infinity. In shifted energy e, for every bounded continuous F,
+∫e²F(e/g)dμ_g→(1/12)F(0)+(1/24)F(Δ₃), Δ₃=(√15−√3)/2.
+Reason A_g/g→D−d₀ in strong resolvent sense by convergence on common finite word core; A_g|bare⟩=b|−⟩−(1/√24)|+⟩ independently of g. Thus for ANY fixed interval J containing Δ₃ but not 0 with endpoints avoiding both, g²μ_g(e/g∈J)→1/(24Δ₃²). Other such windows not containing Δ₃ have zero leading satellite weight.
+
+The true low chains start communicating: in Σ(z)=V*(z−Q A_g Q)^−1V the first diagonal shift is −g⁻¹(P/(24Δ₃)+4P_entry/(3Δ₂)), Δ₂=√2−d₀. At order 1/g² the off-diagonal between low ket p and r=(−,−,+)::p (newest-first) is exactly −5/(8√3 Δ₃Δ₂ g²)+O(g⁻³), the unique signed virtual 1→3→2→1 route. Uniform expansion for fixed z follows factoring Q block with W=D−d₀≥Δ₂: W^(-1/2)(Q T Q−z)W^(-1/2) bounded by original form estimate, norm Neumann remainder applies. The −z term diagonal in these entries. Free chains are leading order only. Uniform-in-g density bound and weak semicircle convergence give liminf_g ⟨B⟩(+∞)≥8/(3π) via lower-semicontinuity of ∫ρ_g², NOT exchange of the two limits.
+
+ChangingSpinLowBlock core receipt f3aa672aad5b22686befdfe290aebe4f89a6df69727f4145d5fe6918e0bed941; standard Hilbert analysis remains analytic.
+ChangingSpinVirtualReturn core receipt aae8bdc0e10263dbaccf78f4919a60acbedaad986882f880dfccc4b3dbe7dc8d.

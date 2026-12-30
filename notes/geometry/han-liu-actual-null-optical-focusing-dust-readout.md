@@ -1,0 +1,34 @@
+[Research notes · CP18](../../docs/guide.md) · [Geometry correction and restricted recovery](../../docs/guide.md#geometry) · Companion analysis, separate from the Lean proofs. Historical references may point to scripts in the original archive.
+
+# Actual optical focusing measures the original local material density
+
+The original resolved finite-background Han–Liu response now has local scalar/TT null fronts and common leading geometric-optical transport along an actual noncaustic null ray tube. Here the true scalar principal response (or either tensor screen polarization with a nonzero amplitude) measures the actual physical reference-dust energy density from optical focusing, when combined with the independent background scalar readout. This is an additional concrete matter–geometry dictionary in that genuine physical tangent sector, using no phenomenological photon stress or fitted gravitational coefficient.
+
+On the original regular material solution the Gaussian reference current vanishes exactly, though its unrestricted linear variations were retained when resolving the commutator. The true covariant Einstein equations for the background are
+    G_ab=κ_E[(∇_a φ ∇_b φ−g_ab (∇φ)^2/2)+ρ U_a U_b],
+with κ_E=8πG, actual unit timelike U and actual strictly positive reference density ρ in this regular background family. For a real affinely parametrized null ray with tangent k, contraction gives the exact original coefficient
+    R_ab k^a k^b=κ_E[(∇_k φ)^2+ρ(U·k)^2].
+All trace terms vanish because k²=0. This is an identity on the actual coupled source solution; ρ was the genuine normal Einstein-scalar constraint residual in the original material chart, not an independently assigned test medium. At one event normalize the affine ray so k^t=1 in the true proper material time. Then U·k=−1 there and
+    Ric(k,k)=κ_E[(∇_k φ)^2+ρ].
+The affine normalization is fixed at that event only, not forced along the ray by reparametrization.
+
+For a smooth null eikonal congruence before caustic, use a parallel two-dimensional screen basis. Its optical matrix B_AB=E_A^a E_B^b ∇_b k_a is symmetric (zero twist). Write B=(θ/2)I+σ, trace σ=0. With the convention in the previous original GR curvature calculation, the geodesic-deviation equation for transverse Jacobi fields gives B'=−B²−R_screen. One can see this locally from the Jacobi matrix D, satisfying D''=−R_screen D with B=D'D^-1; differentiating gives exactly the matrix equation. The prime is differentiation along the affine k. Trace yields
+    θ'=−θ²/2−tr(σ²)−Ric(k,k).
+The genuine background is Lorentzian, screen positive, so tr(σ²)≥0.
+
+Use any of the nonzero actual principal null-branch responses of the preceding actual geometric-optics theorem, with amplitude A(s) in the physical material scalar detector or in the frozen parallel TT screen. The common transport is 2A'+θA=0. On any small regular segment where A is nonzero, its positive intensity I=|A|² therefore has
+    (log I)'=−θ,
+    (log I)''=θ²/2+tr(σ²)+Ric(k,k).
+Thus an arbitrary regular twist-free ray pencil's actual physical principal amplitude density and independently measured shear determine a null Ricci contraction on that same actual geometry. This relation is unaffected by constant source/canonical normalization and does not assume geometrically flat propagation.
+
+For density reconstruction at an event p there is no need to fit a general shear. Pick a future null direction with unit proper-time normalization at p, and a real small smooth spacelike screen through p whose second fundamental form vanishes at p in that null direction. Such a local screen is realized by the spacelike coordinate two-plane orthogonal to the two null directions in Riemann normal coordinates at p. Its coordinate second derivatives vanish there and all Christoffel coefficients at p vanish; the chosen smooth normalized null normal therefore has ∇_screen k screen projection zero there. Launch the null normal geodesics from that screen, choosing their affine scale smoothly with the prescribed value at p. Their local null hypersurface is smooth before focal points and its twist is zero. The optical matrix at p is zero, so θ(p)=0 and σ(p)=0. The actual causal optical theorem is local on precisely such a noncaustic smooth eikonal tube: the smooth initial screen can be used to define the normal eikonal covector, and an eikonal extends off it locally by the null Hamilton–Jacobi equation with a transverse hypersurface (its characteristic flow is regular on a sufficiently small tube). This is a genuine choice of compact local beam profile/phase, not a modified background or a new independent optical geometry.
+
+At p its resolved leading physical intensity obeys
+    (log I)''(p)=κ_E[(∇_k φ)^2+ρ](p)>0.
+The independently resolved original scalar configuration field yields its local smooth background derivative ∇_k φ through compact smears and their derivative limit in the regular material chart; the null direction and affine normalization are those of the physical causal metric measured in the previous local response dictionary. The actual zero-background-current density is therefore recovered from these two physical reads:
+    ρ(p) = (log I)''(p)/κ_E − (∇_k φ(p))².
+This strictly identifies the reference density in the original chosen background; if the physical scalar happens to have zero derivative in this direction, the optical second derivative measures it alone. The measured κ_E can independently be normalized from the earlier tensor/scalar canonical amplitude ratio with κ=2κ_E, rather than tuning the optical answer.
+
+More generally, setting u(s)=sqrt(J_ray(s)) with screen-area Jacobian J_ray, one has u''/u=−[tr(σ²)+Ric(k,k)]/2. Hence with ρ>0 on the regular true null segment, u is strictly concave while positive. This is the actual optical focusing sign of the chosen original source and is compatible with the same physical local scalar/tensor propagation speed. No assertion about the global extent of the material chart, a focal point beyond its regular tube, or full nonperturbative physical quantum density measurement at fixed graph is made. Intensity derivatives here are those of the leading actual geometric-optics amplitudes after the already controlled quantum continuum response operation; subleading scattering can alter finite-wavelength beam shapes. The local optical Ricci contraction and density decomposition are new physical consequences of that resolved original source, not standalone assumptions of an optical scalar substitute.
+
+**Verification.** HanLiuActualNullFocusingDustReadout.lean checks null-curvature contraction/physical affine normalization, shear norm, intensity/expansion elimination, initially parallel pencil density inference and strict focusing sign. The actual Jacobi/screen differential identities, local pencil realization and material measurement statement are proved analytically above.
