@@ -27,7 +27,7 @@ theorem twistLog_jet {B c d : ℝ → ℂ} {b u v : ℂ}
     (hd : HasDerivAt d v 0) (hc0 : c 0 = 1) (hd0 : d 0 = 1) :
     HasDerivAt (twistLog B c d) (b + (2*u - 2*v)) 0 := by
   have hquot : HasDerivAt (fun t => c t / d t) (u - v) 0 := by
-    simpa [hc0,hd0] using hc.div hd (by simp [hd0])
+    simpa [hc0,hd0] using! hc.div hd (by simp [hd0])
   have hexp : HasDerivAt (fun t => Complex.exp ((B t - B 0)/2)) (b/2) 0 := by
     simpa using ((hb.sub_const (B 0)).div_const (2:ℂ)).cexp
   have hmul : HasDerivAt
@@ -78,7 +78,7 @@ theorem twist_kernel_direct_jet (gamma : ℝ) (D : ℝ → EndData)
   let K := actualKernel gamma (D 0)
   have he : actualKernel gamma (D 0) / K = 1 := div_self h0
   have hquot : HasDerivAt (fun t => c t / d t) (u - v) 0 := by
-    simpa [hc0,hd0] using hc.div hd (by simp [hd0])
+    simpa [hc0,hd0] using! hc.div hd (by simp [hd0])
   have hr : HasDerivAt (fun t => actualKernel gamma (D t) / K) (k / K) 0 :=
     hk.div_const K
   have hprod : HasDerivAt
@@ -169,7 +169,7 @@ theorem actual_key_kernel_ratio (f : Fin 24) (i : Fin 10) (gamma : ℝ)
   have hc : HasDerivAt c (deriv c 0) 0 := hk'.2.2.1
   have hd : HasDerivAt d (-(deriv (referencePhaseCurve (A l) (u0 l)) 0)) 0 := hl'.2.2.2.1
   have hcK : ContinuousAt (fun t => actualKernel gamma (F t)) 0 :=
-    ((actualKernel_smooth gamma (F 0) ha hb).continuousAt).comp 0 hF.continuousAt
+    ((actualKernel_smooth gamma (F 0) ha hb).continuousAt).comp hF.continuousAt
   have he : (fun t => actualKernel gamma (G t) / actualKernel gamma (F t)) =ᶠ[𝓝 0]
       (fun t => c t * d t) := by
     filter_upwards [hcK.eventually_ne hk] with t ht
@@ -181,7 +181,7 @@ theorem actual_key_kernel_ratio (f : Fin 24) (i : Fin 10) (gamma : ℝ)
   unfold actualIntrinsicPhaseRegister c
   ring
 
-/-- Exact two-sided cancellation, even where one physical kernel vanishes. -/
+/- Exact two-sided cancellation, even where one physical kernel vanishes. -/
 include hU hA hA0 hAU in
 theorem actual_shared_key_product (k : PhaseKey) (gamma : ℝ) (F B : ℝ → EndData) :
     let c := referencePhaseCurve (A k) (u0 k)
@@ -254,7 +254,7 @@ theorem liveWedge_jet (g:ℝ) (r:Fin 40) (f:Fin 24) (i j:Fin 10)
   let S := actual_original_wedge_source g (realRow r) (actual_row_mem r) F hf a b
   have hd := S.choose_spec.choose_spec.choose_spec.choose_spec (fun _ => hingeArea r)
   unfold liveWedge
-  simp only [dif_pos h]
+  simp only [dite_eq_left h]
   apply hd.congr_deriv
   rw [hingeGram_area_join]
   unfold localWedgeCoeff
@@ -480,10 +480,10 @@ theorem liveRow_jet (g : ℝ) (q : Torus) (x : Rods) (r : Fin 40)
     apply HasDerivAt.fun_sum
     intro i _
     by_cases h : globalSlot f (.inl i) = .inr (.inl r)
-    · simp only [D, if_pos h]
+    · simp only [D, ite_eq_left h]
       exact twistLog_jet (localLogJet_deriv g q x r f i h)
         (hu _) (hu _) (hu0 _) (hu0 _)
-    · simp only [D, if_neg h,mul_zero,add_zero]
+    · simp only [D, ite_eq_right h,mul_zero,add_zero]
       exact hasDerivAt_const _ _
   apply hd.congr_deriv
   unfold D localCoeff

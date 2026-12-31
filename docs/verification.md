@@ -1,3 +1,9 @@
+# EPRL internal face agreement · 31 December 2026
+
+[Theorems and limitations](han.md) · [Compiler output and SHA-256](HanAgreement.log)
+
+Three targeted modules compiled with Lean 4.37.1. Their 45 named axiom reports contain only propext, Classical.choice and Quot.sound. A fresh import of the final module rechecked five endpoints. Eight linter warnings concerned unused tactics or deprecated names. This check used the local dependency closure of the EPRL targets. No aggregate library build is claimed.
+
 # Common phases in the Lorentzian EPRL cell
 
 [Source](../LQG/Continuum/EPRLSharedPhase.lean) · [Local Lean 4.37.1 output and source hashes](EPRLSharedPhase.log) · [Continuum index](modules/Continuum.md)
@@ -17,7 +23,7 @@ To reproduce this target from the repository root, use `lake build +LQG.Continuu
 
 491 source and log hash pairs matched the supplied ledger. 471 new files and 20 replacements bring the library to 6,613 modules. Two unverified drafts are excluded. Previous CP18 counts below are historical. There was no full rebuild.
 
-[Face-jet draft](../research/EPRLNativeFaceJet.lean) is outside the default imports. Its imports were checked statically. It has no Lean receipt. The register calculation uses a single phase per shared key. LocalAgreement remains a required chart identification for the physical matrix. No unconditional inverse or Schwarzschild theorem is claimed.
+The [former draft](../LQG/Continuum/EPRLNativeFaceJet.lean) was subsequently repaired and verified. The [Han proof and counterexample](han.md) supersede the earlier draft status.
 
 # Verification record · CP18
 

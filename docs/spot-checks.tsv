@@ -10,3 +10,6 @@ LQG/SpinFoam/CurvedStarAreaPeel.lean	timeout	4.37.1	040b39044a7e758505081620c34e
 LQG/SpinFoam/CurvedStarBoundaryJet.lean	timeout	4.37.1	a92e16b3d2fbfed7d74a3de903a8c82ccb9e1d602ac05079f0f11055774f9304
 LQG/SpinFoam/SeparatedMacroPressure.lean	timeout	4.37.1	d8a0e3700e4ba2956ca9088650b32eebb03ef96e1a3aa49ab6ee6ebefe97a75f
 LQG/Continuum/EPRLSharedPhase.lean	pass	4.37.1	a9d2d171407516b32de7b363eeff2bd3e87720dd208159b80e8e67260b66e592
+LQG/Continuum/EPRLNativeFaceJet.lean	pass	4.37.1	d05664247a9bee5e1edc8f4dd4df6d1902253b2e1d4345fcec9f5771ceb9e3e7
+LQG/Continuum/EPRLHanAgreement.lean	pass	4.37.1	bb1c115556ae6dc879423109b8c9eacb922e3261d52c91ca7b4ecee5dae6f5e0
+LQG/Continuum/EPRLHanObstruction.lean	pass	4.37.1	643aa7cbdcd94db6ea39cc2170c53e004b0466518528230d905055d6f40aa690

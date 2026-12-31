@@ -1,0 +1,128 @@
+Lean 4.37.1 · local target build · 2026-12-31
+Imports: CP18 + 05:40 increment + EPRLSharedPhase
+
+LQG/Continuum/EPRLNativeFaceJet.lean d05664247a9bee5e1edc8f4dd4df6d1902253b2e1d4345fcec9f5771ceb9e3e7
+LQG/Continuum/EPRLNativeFaceJet.lean:176:4: warning: Unused tactic linter: `change actualKernel gamma (G t) / actualKernel gamma (F t) = c t * d t` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'LQG.Continuum.EPRLNativeSewnIncidence.liveWedge_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.forty_native_spin_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.live_physical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.spin_inverse_of_agreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+LQG/Continuum/EPRLHanAgreement.lean bb1c115556ae6dc879423109b8c9eacb922e3261d52c91ca7b4ecee5dae6f5e0
+'LQG.SpinFoam.HanGeometry.loop_eigen_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanGeometry.all_spacelike' depends on axioms: [propext, Classical.choice]
+'LQG.SpinFoam.HanGeometry.native_plane_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanSpinor.loop_log_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanSpinor.loop_eigen_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanSpinor.tangent_plane_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanSpinor.sign_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.phase_potential_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.phase_jet_of_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.walk_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.walk_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.walk_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.walk_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.SharedPhase.Cell.walk_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanHinge.transport_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanHinge.closed_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.SpinFoam.HanHinge.loop_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+LQG/Continuum/EPRLHanAgreement.lean:790:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'LQG.Continuum.EPRLNativeSewnIncidence.localAgreement_iff_defect_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LQG/Continuum/EPRLHanAgreement.lean:855:41: warning: This simp argument is unused:
+  List.filterMap_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LQG/Continuum/EPRLHanAgreement.lean:874:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LQG/Continuum/EPRLHanAgreement.lean:874:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LQG/Continuum/EPRLHanAgreement.lean:875:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+LQG/Continuum/EPRLHanAgreement.lean:875:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+LQG/Continuum/EPRLHanAgreement.lean:893:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'LQG.Continuum.EPRLNativeSewnIncidence.defect_sum_is_sewn_discrepancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.localAgreement_iff_sewn_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeFullChart.physical_spin_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeFullChart.physical_Schur_spin_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeFullChart.zero_loss_stationary_directions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.schur_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.actual_angular_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.gram_column_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.read_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.actual_boost_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.han_local_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.han_physical_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LQG/Continuum/EPRLHanObstruction.lean 643aa7cbdcd94db6ea39cc2170c53e004b0466518528230d905055d6f40aa690
+'LQG.Continuum.EPRLNativeFullChart.oriented_chart_freedom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeFullChart.twistedChart_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeFullChart.twistShift_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeFullChart.twistShift_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeFullChart.spin_shape_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.optical_shape_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.exists_chart_not_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.unilateral_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.unilateral_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.unilateral_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.local_data_insufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+import LQG.Continuum.EPRLHanObstruction
+open LQG.Continuum.EPRLNativeSewnIncidence
+#print axioms localAgreement_iff_defect_sum_zero
+#print axioms localAgreement_iff_sewn_spin
+#print axioms han_local_agreement
+#print axioms han_physical_inverse
+#print axioms local_data_insufficient
+
+audit.lean 1fef472db79814c273cc39a83863568f79c6f6f61cbdabdd7a17e043cbf5c72d
+'LQG.Continuum.EPRLNativeSewnIncidence.localAgreement_iff_defect_sum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.localAgreement_iff_sewn_spin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.han_local_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.han_physical_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LQG.Continuum.EPRLNativeSewnIncidence.local_data_insufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

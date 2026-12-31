@@ -38,6 +38,8 @@ Colouring and parity cancellations are finite. Passing to the complete norm-squa
 
 ## Continuum
 
+[Han holonomy, the native Schur rows and the one-sided counterexample](han.md)
+
 [Phase pairing](../LQG/Continuum/EPRLSharedPhase.lean#L426) · [Mixed spin derivative](../LQG/Continuum/EPRLSharedPhase.lean#L450) · [All 50 faces](../LQG/Continuum/EPRLSharedPhase.lean#L482) · [Schur response](../LQG/Continuum/EPRLSharedPhase.lean#L529)
 
 A phase on a shared ket enters the dual with the opposite orientation. In the fixed-reference chart the logarithm can be taken consistently near the original kernels. The proof cancels phase terms around each face before differentiating. For background see [Riello, Eq. (2.13)](https://arxiv.org/abs/1302.1781) on the internal coherent resolution and [Barrett et al., §6.1](https://arxiv.org/abs/0907.2440) on Regge boundary states. These two uses of phase choice have distinct roles. See the [verification record](verification.md) for the exact scope.

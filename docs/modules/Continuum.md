@@ -170,8 +170,10 @@ CP18 evidence is for the original sources. “Current” means a timestamp match
 | [EPRLGaussianSpectralWeight](../../LQG/Continuum/EPRLGaussianSpectralWeight.lean) | 62 | current |  |  |
 | [EPRLGeneratedMetricBell](../../LQG/Continuum/EPRLGeneratedMetricBell.lean) | 66 | current |  |  |
 | [EPRLGeometricSpinGradient](../../LQG/Continuum/EPRLGeometricSpinGradient.lean) | 83 | — |  | matched |
+| [EPRLHanAgreement](../../LQG/Continuum/EPRLHanAgreement.lean) | 1568 | — | pass |  |
 | [EPRLHanBalancedShear](../../LQG/Continuum/EPRLHanBalancedShear.lean) | 49 | prior |  |  |
 | [EPRLHanExtensiveSchwarzschild](../../LQG/Continuum/EPRLHanExtensiveSchwarzschild.lean) | 77 | prior |  |  |
+| [EPRLHanObstruction](../../LQG/Continuum/EPRLHanObstruction.lean) | 545 | — | pass |  |
 | [EPRLHanPureIntegralHessian](../../LQG/Continuum/EPRLHanPureIntegralHessian.lean) | 25 | current |  |  |
 | [EPRLHanTransverseHermite](../../LQG/Continuum/EPRLHanTransverseHermite.lean) | 61 | prior |  |  |
 | [EPRLInertialVacuumSlab](../../LQG/Continuum/EPRLInertialVacuumSlab.lean) | 46 | current |  |  |
@@ -230,6 +232,7 @@ CP18 evidence is for the original sources. “Current” means a timestamp match
 | [EPRLNativeCubeMetricLayer](../../LQG/Continuum/EPRLNativeCubeMetricLayer.lean) | 54 | current |  |  |
 | [EPRLNativeEigenprojector](../../LQG/Continuum/EPRLNativeEigenprojector.lean) | 90 | — |  | matched |
 | [EPRLNativeExplicitBoundaryMetric](../../LQG/Continuum/EPRLNativeExplicitBoundaryMetric.lean) | 72 | — |  | matched |
+| [EPRLNativeFaceJet](../../LQG/Continuum/EPRLNativeFaceJet.lean) | 570 | — | pass |  |
 | [EPRLNativeFaceSinhJet](../../LQG/Continuum/EPRLNativeFaceSinhJet.lean) | 173 | — |  | matched |
 | [EPRLNativeFiveGramChart](../../LQG/Continuum/EPRLNativeFiveGramChart.lean) | 315 | — |  | matched |
 | [EPRLNativeFiveGramRegularity](../../LQG/Continuum/EPRLNativeFiveGramRegularity.lean) | 232 | — |  | matched |

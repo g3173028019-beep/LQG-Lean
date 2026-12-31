@@ -6181,3 +6181,6 @@ import LQG.SpinFoam.RepairSourceColorHarmonic
 import LQG.SpinFoam.RepairSphericalCollisionHaar
 import LQG.SpinFoam.RepairTagNetworkFrobenius
 import LQG.SpinFoam.RepairTwoMarginal
+import LQG.Continuum.EPRLNativeFaceJet
+import LQG.Continuum.EPRLHanAgreement
+import LQG.Continuum.EPRLHanObstruction
